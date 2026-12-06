@@ -45,7 +45,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Etkileşim videosu (her gün, SADECE Instagram, 20:30)
 - Amaç yorum toplamak. Videoda değerli bir bilginin ÖZETİ verilir, tam hali "Yoruma LİSTE yaz, sana mesajla göndereyim" ile DM'den gider.
-- Anahtar kelime HER ZAMAN `LİSTE` (Göktuğ'un otomasyon aracında [LinkDM/ManyChat] tek kural kurulu: yorumda LİSTE geçerse DM ile https://github.com/goktu78/tugpiksel/blob/main/LISTE.md linki gider). Kelimeyi değiştirme.
+- Anahtar kelime HER ZAMAN `LİSTE` (CreatorFlow'da tek kural canlı: TÜM gönderilerde yorumda LİSTE/LISTE/liste geçerse DM ile https://github.com/goktu78/tugpiksel/blob/main/LISTE.md linki gider). Kelimeyi değiştirme.
 - Konu fikirleri: 5 hazır prompt (farklı alanlar), ücretsiz yapay zekâ siteleri, telefonda gizli ayarlar listesi, Windows/Mac kısayol listesi, dolandırıcılık mesajı örnekleri, ücretsiz kurs/kaynak listesi, uygulama önerileri…
 - Senaryo 15–22 sn (~40–50 kelime): kanca → listenin maddelerinin SADECE adları → "…tam haliyle istiyorsan, yoruma LİSTE yaz, sana mesajla göndereyim." (Seslendirmede "liste" küçük; altyazıda LİSTE.) sonra_cta YOK.
 - Sahne akışı: photo → slam → steps (madde adları) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
