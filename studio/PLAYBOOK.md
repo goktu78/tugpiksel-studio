@@ -14,7 +14,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Adımlar
 0. Bu adımları iki konu için uygula (2–9), sonra log'a iki satır yaz.
-1. **Konu seç** — `log.md`'ye bak, tekrar etme. ÇIKTA: Göktuğ'un net isteği — "herkesin bildiği şeyler DEĞİL; insanların bilmediği, gerçekten kullanabileceği, çok yararlı şeyler TANITIYORUZ." Örnek ton: Claude'a ses dinleten audio-transcriber skill'i.
+1. **Konu seç** — `log.md`'ye bak, tekrar etme. ÇİZGİ: Göktuğ'un net isteği — "herkesin bildiği şeyler DEĞİL; insanların bilmediği, gerçekten kullanabileceği, çok yararlı şeyler TANITIYORUZ." Örnek ton: Claude'a ses dinleten audio-transcriber skill'i.
    - EVET: az bilinen yapay zekâ araçları/siteleri ve ne işe yaradıkları; Claude/ChatGPT skill'leri, GPT'ler, eklentiler; işe yarar açık kaynak GitHub projeleri (yıldızı yüksek, gerçekten çalışan); telefonda/bilgisayarda çoğu kişinin bilmediği güçlü özellikler (ör. iPhone Kısayollar otomasyonları, Android geliştirici seçenekleri, Windows PowerToys, gizli tarayıcı özellikleri); ücretsiz alternatifler (pahalı yazılımın bedava muadili); somut iş/okul hack'leri (tek tıkla PDF→Excel, ekran görüntüsünden metin vb.).
    - HAYIR: herkesin bildiği genel tavsiyeler (şarj %80, ekmek saklama, "şifreni güçlü yap", "uçak modunu aç" vb.), belirsiz "5 ipucu" listeleri, doğrulanmamış iddialar.
    - Test: "Ortalama bir Türk telefon/bilgisayar kullanıcısı bunu muhtemelen BİLMİYOR ve izledikten sonra 5 dakika içinde KULLANABİLİR mi?" İkisi de evet değilse konuyu değiştir.
