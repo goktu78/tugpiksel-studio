@@ -1,0 +1,20 @@
+{"audio":"voice_ses.mp3","script":"ses.txt","topic":"Claude'a ses dinletme","tail":1.8,
+ "keywords":["skill","LİSTE"],
+ "beats":[
+  {"at":"^","type":"chat","pose":"shrug","title":"Claude","msgs":[
+     {"from":"me","file":"toplanti.mp3","meta":"42:18 · 38 MB","at":0.1},
+     {"from":"me","text":"Bunu dinleyip özetler misin?","at":"sesleri"},
+     {"from":"ai","text":"Ses dosyalarını dinleyemiyorum.","at":"sanıyorsun","bad":true}]},
+  {"at":"bir skill","type":"big","pose":"fists","lines":[["Bir skill ile",null],["duyabiliyor","hl"]],"hl_at":"duyabiliyor","sub":"audio-transcriber"},
+  {"at":"ses kaydını","type":"flow","pose":"point","tool":"audio-transcriber",
+   "inputs":[["kayit.m4a","ses"],["toplanti.mp3","toplantıyı"],["podcast.wav","podcasti"],["video.mp4","videoyu"]],"go_at":"ver"},
+  {"at":"konuşanları","type":"transcript","pose":"point","title":"toplanti.mp3 → metin","lines":[
+     ["00:04","Ayşe","Bütçeyi bu hafta kapatalım.","konuşanları"],
+     ["00:11","Mert","Tamam, cuma teslim ediyorum.","zamanları"],
+     ["00:19","Ayşe","Sunumu da ben hazırlarım.","yazıya"]]},
+  {"at":"toplantı notu","type":"checklist","pose":"thumbs","title":"Çıktılar","items":[
+     ["Toplantı notu","toplantı notu","notlar.md"],["Özet","özet","özet.md"],["Altyazı dosyası","altyazı","altyazi.srt"]]},
+  {"at":"kurulumu","type":"terminal","pose":"point","cmd":"npx skills add https://github.com/ericgandrade/claude-superskills --skill audio-transcriber","type_at":"kurulumu","cps":60,
+   "out":[["audio-transcriber kuruldu",null]],"badge":"1 satır"},
+  {"at":"yoruma","type":"comment_cta","pose":"wave","keyword":"LİSTE","type_at":"liste","dm_at":"mesajla","dm_text":"Kurulum adımları burada","link":"LISTE.md"}
+ ]}

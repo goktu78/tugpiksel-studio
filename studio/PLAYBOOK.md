@@ -1,7 +1,7 @@
 # tugpiksel — günlük "pratik bilgi" videosu
 
 Her gün 2 normal video + 1 etkileşim videosu (sadece Instagram), iki günde bir story. Ana alan TEKNOLOJİ (Göktuğ'un tercihi): Göktuğ'un pixel art avatarı altta ortada konuşur, arkada konuyla ilgili gerçek stok
-fotoğraflar ve kodla çizilmiş hareketli grafikler oynar. Ses, Göktuğ'un ElevenLabs klonu. Videolar 13:00 ve 19:00'da
+kodla çizilmiş arayüz kartları (sohbet, terminal, tarayıcı, liste) oynar; stil v2 = kraliyet mavisi, açık zemin, piksel motif. Ses, Göktuğ'un ElevenLabs klonu. Videolar 13:00 ve 19:00'da
 tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Sabitler
@@ -25,23 +25,25 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `work/script.txt` = altyazı metni (doğru yazım: Ayarlar'a, Sonra'ya, %80 yerine "yüzde seksen" yaz — sayıları yazıyla yaz).
    - Seslendirme metni = aynı metin ama kesme işaretleri kaldırılmış: Ayarlar'a→Ayarlara, Pil'e→Pile, Sonra'ya→Sonraya. Kelime sayısı aynı kalmalı.
 3. **Seslendir** — creative_generate_speech (yukarıdaki ses/model, 1 take). creative_get_generations ile preview_url'i al, `curl` ile `work/voice.mp3`'e indir.
-4. **Stok görsel** — `python3 scripts/stock.py "<ingilizce sorgu>" work/q1 8` (Wikimedia Commons, CC0/PD/CC BY/BY-SA). `sheet.jpg`'ye bakıp en iyi 1–3 görseli seç; `credits.json`'dan yazar + lisansı not et. Logo/marka baskın, kötü ya da alakasız görsel kullanma. Yeterli görsel yoksa grafik sahneleriyle devam et.
-5. **Spec yaz** (`work/spec.json`, örnek: `example_spec.json`). Alanlar: `audio`, `script`, `topic` (sol üst başlık, kısa), `tail` 2.2, `beats`.
-   Sahne tipleri (`at` = sahnenin başladığı kelime, sırayla):
-   - `photo` {path, pan:[a,b], py, zoom, chip}
-   - `slam` {lines:[[metin, renk|null]], size, icon:"warn", sfx}  — kanca/vurgu
-   - `range` {mode:"ends"|"ideal", title, head}  — pil barı tarzı aralık
-   - `question` {lines, answer_at, answer, answer_color, answer_sfx}  — damga (varsayılan "HAYIR" kırmızı/wrong; olumlu cevap için örn. "DONDUR", [61,220,151], "confirm")
-   - `bars` {title, head, items:[[etiket, alt etiket, 0–1 değer, "bad"|"good"|null, at_kelime|null]], tags:{bad, good}}  — karşılaştırma çubukları
-   - `steps` {title, head, items:[[metin, at_kelime]]}  — numaralı adımlar, söylendikçe açılır
-   - `keys` {title, head, keys:[[tuş, at_kelime]], result}  — klavye kısayolu, tuşlar söylendikçe basılır
-   - `capture` {select_at, copy_at, window, lines}  — ekranda alan seçme + 'Panoya kopyalandı' (ekran/OCR/kopyalama araçları için)
-   - `phone` {label, steps:[{title, rows, tap, tap_at}, {title, rows:[[ad,"toggle"]], toggle, toggle_at}]}
-   - `chart` {hold_at, top_at}  — gece şarj eğrisi (konuya özel; gerekirse engine.py'ye yeni tip ekle)
-   - `cta` {lines, save_at}
-   - `sonra_cta` {more_at, save_at, cat_at, category}  — HER videonun son sahnesi. category: İzle / Git / Oku / Satın Al / Dinle / Yap (pratik bilgi için genelde "Yap" ya da "Oku").
-   Her 2–4 sn'de sahne değişsin. Konu yeni bir grafik istiyorsa (karşılaştırma, sayaç, liste) engine.py'ye aynı tasarım diliyle yeni Beat sınıfı ekle (renkler INK/PAPER/YEL/RED/GRN, Inter Display, her olaya bağlı bir sfx) ve repo'ya geri yaz.
-6. **Render** — `STUDIO=$PWD python3 scripts/engine.py work/spec.json work/out.mp4` (~1 dk). Kelime zamanları `work/out.mp4.json`'da.
+4. **Görseller (opsiyonel)** — v2'de ana görsel dil kodla çizilen arayüz kartları. Stok fotoğraf sadece gerçekten gerekiyorsa: `python3 scripts/stock.py "<ingilizce sorgu>" work/q1 8` (Wikimedia, CC0/PD/CC BY/BY-SA), `credits.json`'dan kredi notu al, `photo` sahnesinde çerçeveli kullan.
+5. **Spec yaz** (`work/spec.json`, örnek: `example_spec_v2.json`). Alanlar: `audio`, `script`, `topic` (sol üst, kısa), `tail` 2.0, `keywords` (altyazıda mavi piksel kapsül olacak 1–3 kelime: araç adı, LİSTE…), `beats`.
+   **STİL v2 (Göktuğ onaylı kimlik — eski koyu/sarı engine.py KULLANILMAZ):** kraliyet mavisi (35,72,230) tek ana renk, açık zemin + ince ızgara, beyaz kartlar, piksel köşeli kapsüller/piksel süsler, altyazı ÜSTTE cümle düzeninde kelime kelime, sol üst konu kapsülü, sağ üst sahne ilerleme kareleri + @tugpiksel, alt ortada avatar POZLARI ile konuşur.
+   Her sahnede `pose`: `point` (anlatırken/karta gösterirken, varsayılan), `shrug` (sorun/kanca), `fists` (büyük açıklama, "işte bu"), `thumbs` (sonuç/çıktı), `wave` (kapanış/CTA). Poz her sahnede değişebilir; aynı poz 2'den fazla sahne üst üste olmasın.
+   Sahne tipleri (`at` = başladığı kelime, sırayla; `*_at` alanları kelime ya da sahne başından saniye):
+   - `chat` {title, msgs:[{from:"me"|"ai", text|file, meta, at, bad}]}  — kanca: yapay zekâya sorulan, başaramadığı şey
+   - `big` {lines:[[metin, null|"hl"]], hl_at, sub, sfx}  — büyük vurgu; "hl" satırı mavi piksel kutuyla açılır, sub = mono araç adı
+   - `flow` {inputs:[[dosya/girdi, at]], tool, go_at, tool_sub, done}  — girdiler araca akar
+   - `transcript` {title, lines:[[zaman, konuşmacı, metin, at]]}  — yazıya dökme/çıktı örneği
+   - `checklist` {title, items:[[metin, at, mono_etiket]]}  — özellikler/çıktılar, n/N sayacı
+   - `terminal` {cmd, type_at, cps, out:[[metin, at]], badge}  — kurulum komutu (resmi sayfadan BİREBİR)
+   - `browser` {url, type_at, title, lines:[[metin, at]]}  — site tanıtımı
+   - `repo` {owner, name, desc, stars, lang, star_at}  — GitHub projesi (yıldız sayısını repo sayfasından al)
+   - `keys` {keys:[[tuş, at]], result}  — kısayollar
+   - `photo` {path, pan, chip}
+   - `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text, link:"LISTE.md"}  — etkileşim videosu sonu
+   - `sonra_cta` {more_at, save_at, cat_at, category}  — normal videoların son sahnesi
+   Her 1.5–3 sn'de bir şey değişsin (yeni kart, satır, tik). Yeni ihtiyaç olursa engine2.py'ye aynı stilde Beat ekle (renk sabitleri RB/INK/WHITE, `card`, `pxbox`, `pill`, her olaya bir sfx) ve repoya geri yaz.
+6. **Render** — önce kontrol kareleri: `PREVIEW=1.0,4.2,9.5 STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/pv` (work/pv_*.png), bak; sonra `STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/out.mp4` (~30 sn). Fontlar: Inter (sistem) + `fonts/JetBrainsMono-*`. Pozlar: `poses/<poz>_<0|1|2>.png`.
 7. **Kontrol** — en kalabalık 4–6 anı ffmpeg ile kare olarak al, gerçekten bak: taşan yazı, üst üste binen öğe, yanlış zamanlanmış sahne yok. Sorun varsa düzelt, tekrar render.
 8. **Yükle** — `cp work/out.mp4 ../videos/YYYY-MM-DD-1.mp4`, commit, `git -c push.negotiate=true push`. raw URL'nin 200 döndüğünü kontrol et. Buffer'a commit SHA'lı adresi ver (`https://raw.githubusercontent.com/goktu78/tugpiksel-studio/<git rev-parse HEAD>/videos/<dosya>`) — main adresi push sonrası birkaç dakika önbellekten 404 dönebiliyor. Push reddedilirse: `git fetch --depth=50 origin main && git rebase origin/main` sonra tekrar push.
 9. **Paylaş** — her video 3 kanala aynı anda `customScheduled`: 1. video 13:00, 2. video 19:00 (+03:00); saat geçtiyse sıradaki boş saat ya da şimdi+15 dk. `isAiGenerated: false` (Göktuğ'un tercihi: AI etiketi yok). Buffer ücretsiz plan en fazla 10 zamanlanmış gönderi tutar.
@@ -54,7 +56,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - Anahtar kelime HER ZAMAN `LİSTE` (CreatorFlow'da tek kural canlı: TÜM gönderilerde yorumda LİSTE/LISTE/liste geçerse DM ile https://github.com/goktu78/tugpiksel/blob/main/LISTE.md linki gider). Kelimeyi değiştirme.
 - Konu fikirleri: 5 hazır prompt (farklı alanlar), ücretsiz yapay zekâ siteleri, telefonda gizli ayarlar listesi, Windows/Mac kısayol listesi, dolandırıcılık mesajı örnekleri, ücretsiz kurs/kaynak listesi, uygulama önerileri…
 - Senaryo 15–22 sn (~40–50 kelime): kanca → listenin maddelerinin SADECE adları → "…tam haliyle istiyorsan, yoruma LİSTE yaz, sana mesajla göndereyim." (Seslendirmede "liste" küçük; altyazıda LİSTE.) sonra_cta YOK.
-- Sahne akışı: photo → slam → steps (madde adları) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
+- Sahne akışı (v2): chat/big kanca → checklist ya da flow (madde adları) → (terminal/browser) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
 - `goktu78/tugpiksel` deposundaki LISTE.md'nin EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
 - Dosya `videos/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
