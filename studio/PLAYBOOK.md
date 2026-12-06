@@ -34,6 +34,8 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `question` {lines, answer_at, answer, answer_color, answer_sfx}  — damga (varsayılan "HAYIR" kırmızı/wrong; olumlu cevap için örn. "DONDUR", [61,220,151], "confirm")
    - `bars` {title, head, items:[[etiket, alt etiket, 0–1 değer, "bad"|"good"|null, at_kelime|null]], tags:{bad, good}}  — karşılaştırma çubukları
    - `steps` {title, head, items:[[metin, at_kelime]]}  — numaralı adımlar, söylendikçe açılır
+   - `keys` {title, head, keys:[[tuş, at_kelime]], result}  — klavye kısayolu, tuşlar söylendikçe basılır
+   - `capture` {select_at, copy_at, window, lines}  — ekranda alan seçme + 'Panoya kopyalandı' (ekran/OCR/kopyalama araçları için)
    - `phone` {label, steps:[{title, rows, tap, tap_at}, {title, rows:[[ad,"toggle"]], toggle, toggle_at}]}
    - `chart` {hold_at, top_at}  — gece şarj eğrisi (konuya özel; gerekirse engine.py'ye yeni tip ekle)
    - `cta` {lines, save_at}

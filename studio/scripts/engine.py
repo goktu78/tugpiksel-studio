@@ -587,6 +587,79 @@ class CommentCTA(Beat):
             d.text((x1 - 110, by + 30), 'şimdi', font=F(MED, 28), fill=(120, 120, 130))
         return im
 
+class Keys(Beat):
+    """keycaps pressed in sync. keys: [[label, at_word], ...]"""
+    def setup(self):
+        self.sfx.append((self.t0, 'whoosh_1', -10))
+        self.ts = []
+        for lab, at in self.s['keys']:
+            i = find_word(self.words, at, self.ctx['anchor_idx']); tt = self.words[i][1]
+            self.ts.append(tt); self.sfx.append((tt, 'click', -4))
+        self.sfx.append((self.ts[-1] + .25, 'confirm', -10))
+    def render(self, t):
+        im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0; e = ease_out(u / .4)
+        d.text((110, 260 + (1 - e) * 30), tr_upper(self.s.get('title', 'Kısayol')), font=F(SEMI, 34), fill=MUTE)
+        d.text((110, 305 + (1 - e) * 30), self.s.get('head', ''), font=F(BLACK, 70), fill=PAPER)
+        n = len(self.s['keys']); kw = [300 if len(l) > 3 else 220 for l, _ in self.s['keys']]
+        gap = 70; total = sum(kw) + gap * (n - 1); x = (W - total) / 2; y = 560
+        for k, (lab, _) in enumerate(self.s['keys']):
+            on = t >= self.ts[k]; held = on and t < self.ts[-1] + .6
+            dy = 14 if held else 0
+            col = YEL if on else (52, 56, 78)
+            rrect(d, (x, y + 24, x + kw[k], y + 244), 36, fill=(8, 9, 14))
+            rrect(d, (x, y + dy, x + kw[k], y + 220 + dy), 36, fill=col)
+            rrect(d, (x + 14, y + 12 + dy, x + kw[k] - 14, y + 190 + dy), 28, fill=tuple(min(255, c + 18) for c in col))
+            f = F(BLACK, 76 if len(lab) > 1 else 110); tw = text_w(d, lab, f)
+            d.text((x + (kw[k] - tw) / 2, y + 60 + dy - (8 if len(lab) == 1 else 0)), lab, font=f, fill=INK if on else MUTE)
+            if k < n - 1:
+                d.text((x + kw[k] + gap / 2 - 18, y + 70), '+', font=F(BLACK, 80), fill=MUTE)
+            x += kw[k] + gap
+        if t >= self.ts[-1] + .2:
+            a = ease_out((t - self.ts[-1] - .2) / .3); s2 = self.s.get('result', 'Seçim modu açıldı')
+            f = F(HEAVY, 44); tw = text_w(d, s2, f)
+            rrect(d, ((W - tw) / 2 - 30, 880 + (1 - a) * 20, (W + tw) / 2 + 30, 952 + (1 - a) * 20), 36, fill=GRN)
+            d.text(((W - tw) / 2, 890 + (1 - a) * 20), s2, font=f, fill=INK)
+        return im
+
+class Capture(Beat):
+    """screen with uncopyable text; drag-select box draws, then 'copied' toast"""
+    def setup(self):
+        self.sel = self.sub_t('select_at', .1); self.cp = self.sub_t('copy_at', .55)
+        self.sfx += [(self.t0, 'whoosh_2', -10), (self.sel, 'scroll', -12), (self.cp, 'shutter', -8), (self.cp + .1, 'ding', -12)]
+        self.img = grade_photo(Image.open(self.s['path']).convert('RGB')) if self.s.get('path') else None
+    def render(self, t):
+        im = BG.copy(); d = ImageDraw.Draw(im); u = t - self.t0; e = ease_out(u / .4)
+        x0, y0, x1, y1 = 90, 250 + (1 - e) * 60, 990, 980 + (1 - e) * 60
+        rrect(d, (x0, y0, x1, y1), 30, fill=(236, 236, 240))
+        rrect(d, (x0, y0, x1, y0 + 64), 30, fill=(210, 212, 220)); d.rectangle((x0, y0 + 34, x1, y0 + 64), fill=(210, 212, 220))
+        for k, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
+            d.ellipse((x0 + 28 + k * 40, y0 + 20, x0 + 52 + k * 40, y0 + 44), fill=c)
+        d.text((x0 + 170, y0 + 16), self.s.get('window', 'fatura_2026.pdf'), font=F(SEMI, 30), fill=(70, 70, 80))
+        lines = self.s.get('lines', ['IBAN: TR12 0006 4000 0011 2345 6789 01', 'Alıcı: Örnek Ltd. Şti.', 'Tutar: 4.250,00 TL', 'Açıklama: Aralık faturası'])
+        ty = y0 + 140
+        for k, l in enumerate(lines):
+            d.text((x0 + 60, ty + k * 92), l, font=F(SEMI, 44), fill=(30, 30, 40))
+        # lock badge
+        rrect(d, (x1 - 300, y1 - 90, x1 - 30, y1 - 30), 30, fill=(255, 77, 77))
+        d.text((x1 - 276, y1 - 82), 'Kopyalanamaz', font=F(HEAVY, 32), fill=PAPER)
+        if t >= self.sel:
+            v = ease_out((t - self.sel) / max(self.cp - self.sel - .1, .3))
+            sx0, sy0 = x0 + 40, ty - 24; sx1 = sx0 + (x1 - x0 - 80) * v; sy1 = sy0 + (len(lines) * 92 + 10) * v
+            ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+            od.rectangle((sx0, sy0, sx1, sy1), fill=(255, 210, 63, 60), outline=YEL, width=6)
+            im.paste(ov, (0, 0), ov); d = ImageDraw.Draw(im)
+            # cursor crosshair
+            d.line((sx1 - 26, sy1, sx1 + 26, sy1), fill=INK, width=5); d.line((sx1, sy1 - 26, sx1, sy1 + 26), fill=INK, width=5)
+        if t >= self.cp:
+            if t - self.cp < .12:
+                ov = Image.new('RGB', (W, H), (255, 255, 255)); im = Image.blend(im, ov, .5 * (1 - (t - self.cp) / .12)); d = ImageDraw.Draw(im)
+            a = ease_out((t - self.cp) / .3); s2 = 'Panoya kopyalandı'
+            f = F(HEAVY, 46); tw = text_w(d, s2, f); by = 1040 - (1 - a) * 30
+            rrect(d, ((W - tw) / 2 - 90, by, (W + tw) / 2 + 40, by + 84), 42, fill=GRN)
+            icon_check(d, (W - tw) / 2 - 46, by + 42, 18, INK, 8, clamp((t - self.cp) / .35))
+            d.text(((W - tw) / 2, by + 14), s2, font=f, fill=INK)
+        return im
+
 class SonraCTA(Beat):
     """Share sheet -> ••• -> Sonra'ya Kaydet -> auto category toast -> logo + store badges"""
     def setup(self):
@@ -678,7 +751,7 @@ class SonraCTA(Beat):
                     paste_scaled(im, bb, x0 + k * (bw + gap) + bw / 2, 820 + (1 - a3) * 30, 1, a3)
         return im
 
-TYPES = {'comment_cta': CommentCTA, 'bars': Bars, 'steps': Steps, 'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
+TYPES = {'keys': Keys, 'capture': Capture, 'comment_cta': CommentCTA, 'bars': Bars, 'steps': Steps, 'sonra_cta': SonraCTA, 'photo': Photo, 'slam': Slam, 'range': Range, 'question': Question, 'phone': Phone, 'chart': Chart, 'cta': CTA}
 
 # ======================= main =======================
 def main():
