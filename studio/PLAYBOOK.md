@@ -58,10 +58,12 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - `goktu78/tugpiksel` deposundaki LISTE.md'nin EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
 - Dosya `videos/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
-## Story (iki günde bir, sadece Instagram) — ayrı görev çalıştırır
-- 3 kare, `scripts/stories.py SPEC OUTDIR` (spec örneği: `stories/2026-12-06/spec.json`; tipler cover / question / link).
-  - Kare 1 `cover`: günün videosunun stok fotoğrafı + merak cümlesi (tag "BUGÜN 19:00").
-  - Kare 2 `question`: günün konusuna bağlı tek soru + "Yanıtla — …" (DM'e yanıt iste; Buffer anket çıkartması ekleyemez).
-  - Kare 3 `link`: dönüşümlü — çift sayılı story gününde LISTE.md (en son liste başlığı), diğerinde sonra. uygulaması (App Store https://apps.apple.com/tr/app/id6819872471 / Google Play https://play.google.com/store/apps/details?id=com.goktug.sonra) "Kaydettiklerin kaybolmasın" mesajıyla. Buffer `metadata.instagram.link`.
-- Kareleri `stories/YYYY-MM-DD/` altına push et, SHA'lı raw URL ile 19:30 / 19:31 / 19:32'ye zamanla (type story, shouldShareToFeed false). Her kareye bak; yazılar y=250–1600 arasında, emoji yok (font çizemiyor).
+## Story (İKİ GÜNDE BİR, sadece Instagram) — ayrı görev çalıştırır
+- İçerik: SON İKİ GÜNÜN yayınlanmış videoları (log.md'den, İPTAL olanlar hariç). Bugünün videosu değil — geçmiş videoları hatırlatıp izlenmeyenlere geri çağırmak amaç.
+- 3 kare, `scripts/stories.py SPEC OUTDIR` (spec örneği: `stories/2026-12-06/spec.json`; tipler cover / question / link):
+  - Kare 1 `cover`: son iki günün en güçlü videosunun stok fotoğrafı + "Bunu kaçırdıysan…" tarzı merak cümlesi (tag "KAÇIRDIYSAN").
+  - Kare 2 `question`: o videoların konusuyla ilgili tek soru + "Yanıtla — …" (DM'e yanıt iste).
+  - Kare 3 `link`: dönüşümlü — bir story gününde LISTE.md (en son liste başlığı), diğerinde sonra. uygulaması (App Store https://apps.apple.com/tr/app/id6819872471 / Google Play https://play.google.com/store/apps/details?id=com.goktug.sonra). Buffer `metadata.instagram.link`.
+- SIRA ÖNEMLİ: Buffer kareleri aynı dakikada atınca sıra karışıyor (6 Aralık'ta 3. kare 2.'den önce çıktı). Kareleri 3'er dakika arayla zamanla: 19:30 / 19:33 / 19:36. Zamanladıktan sonra list_posts ile üç gönderinin dueAt sırasını kontrol et.
+- Kareleri `stories/YYYY-MM-DD/` altına push et, SHA'lı raw URL ile zamanla (type story, shouldShareToFeed false). Her kareye bak; yazılar y=250–1600 arasında, emoji yok (font çizemiyor).
 - Buffer ücretsiz plan en fazla 10 zamanlanmış gönderi; dolarsa story'yi bir sonraki boş zamana kaydır ve raporda söyle.
