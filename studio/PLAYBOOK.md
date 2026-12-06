@@ -4,6 +4,19 @@ Her gün 2 normal video + 1 etkileşim videosu (sadece Instagram), iki günde bi
 kodla çizilmiş arayüz kartları (sohbet, terminal, tarayıcı, liste) oynar; stil v2 = kraliyet mavisi, açık zemin, piksel motif. Ses, Göktuğ'un ElevenLabs klonu. Videolar 13:00 ve 19:00'da
 tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
+## Instagram skill'leri (HEPSİ bu sayfa için kullanılır — Göktuğ: "bu sayfa bizim için çok çok önemli")
+- Kalıcı dosyalar `instagram/` klasöründe: `voice.md` (kimlik, ton, temalar — ig-* skill'leri "voice.md" istediğinde bu), `log.md` (her gönderi + kanca formülü + skor), `swipe.md` (ig-viral), `plan/hafta-YYYY-WW.md` (ig-plan). Skill'ler `~/.claude/instagram/` dese de BU klasörü oku/yaz, sonunda push et. Soru sorma; cevaplar voice.md'de.
+- Günlük videolar: `ig-reel` (3 kanca yaz, hookscore ile puanla, en iyisini seç; senaryo + beat sheet), `ig-human` (senaryo ve açıklamadaki yapay zekâ kokusunu temizle), `ig-caption` (açıklama: "... devamı" kesiminden önce kanca, tek çağrı, en fazla 5 hashtag, arama kelimeleri). Haftalık plan dosyası varsa günün konusu/formatı ondan.
+- Story: `ig-story` + `ig-human`.
+- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → `ig-carousel` (haftada 1 carousel, pazar 12:30 Instagram) → `ig-profile` önerileri raporda.
+- Yorum/DM: CreatorFlow LİSTE DM'i otomatik. Göktuğ yorum ekran görüntüsü atarsa `ig-reply`; DM metni değişecekse `ig-dm`; başka hesaplara yorum için `ig-comment` (yalnız taslak, otomatik yorum YOK).
+
+## KANCA KURALI
+- Her gün en az 1 normal video (tercihen 13:00) İDDİALI LİSTE KANCASIYLA açılır. Göktuğ'un örnekleri: "Başından kalkamayacağınız 5 website", "Claude'un illegal özelliklerini kullandığınızı hissedeceğiniz 3 skill". Kalıp: [abartılı ama doğru sonuç] + [sayı] + [araç/site/skill].
+- İddia videoda KARŞILANMALI: maddeler gerçekten iyi, doğrulanmış ve ücretsiz/kolay. Liste videosunda her madde 1–2 cümle (ad + ne işe yarar), sahne: `checklist` ya da her madde için `browser`/`repo`. 3 madde ≈ 30 sn, 5 madde için kısa tut.
+- Diğer video: yanlış inanç / "bunu bilmiyordun" / sonuç-önce kancası. ig-reel'in 26 formülünden seç; aynı formülü üst üste kullanma (instagram/log.md).
+- "İllegal", "yasak" gibi kelimeler sadece abartı; içerik yasal ve güvenli olmalı.
+
 ## Sabitler
 - ElevenLabs ses: `Göktuğ` — voice_id `QS6dpDGyikBW7Tj1qltx`, model `eleven_v4`, generations_count 1. Tek seslendirme ≈ 500–600 kredi (günde 2); görsel/video ÜRETME (kredi yetmez).
 - Buffer (tugpiksel konnektörü): organizasyon `6b153cb2ce16925a772d1601`
@@ -62,10 +75,10 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Story (İKİ GÜNDE BİR, sadece Instagram) — ayrı görev çalıştırır
 - İçerik: SON İKİ GÜNÜN yayınlanmış videoları (log.md'den, İPTAL olanlar hariç). Bugünün videosu değil — geçmiş videoları hatırlatıp izlenmeyenlere geri çağırmak amaç.
-- 3 kare, `scripts/stories.py SPEC OUTDIR` (spec örneği: `stories/2026-12-06/spec.json`; tipler cover / question / link):
-  - Kare 1 `cover`: son iki günün en güçlü videosunun stok fotoğrafı + "Bunu kaçırdıysan…" tarzı merak cümlesi (tag "KAÇIRDIYSAN").
-  - Kare 2 `question`: o videoların konusuyla ilgili tek soru + "Yanıtla — …" (DM'e yanıt iste).
-  - Kare 3 `link`: dönüşümlü — bir story gününde LISTE.md (en son liste başlığı), diğerinde sonra. uygulaması (App Store https://apps.apple.com/tr/app/id6819872471 / Google Play https://play.google.com/store/apps/details?id=com.goktug.sonra). Buffer `metadata.instagram.link`.
+- 3 kare, `STUDIO=$PWD python3 scripts/stories2.py SPEC OUTDIR` (v2 stili; spec örneği `example_story_v2.json`; eski stories.py KULLANILMAZ). Önce `ig-story` + `ig-human` skill'leriyle kare metinlerini yaz:
+  - Kare 1 `cover` {video: "../videos/<dosya>.mp4", t: kancanın en güçlü saniyesi, tag "KAÇIRDIYSAN", text, hl}: son iki günün en güçlü videosundan kare, telefon kartında + merak cümlesi.
+  - Kare 2 `question` {text, hl, sub, pose}: o videoların konusuyla ilgili tek soru + "Yanıtla, …" (DM'e yanıt iste).
+  - Kare 3 `link` {tag, text, hl, sub, kind: "liste" (items: LISTE.md'deki son başlıklar) | "sonra"}: dönüşümlü — bir story gününde LISTE.md, diğerinde sonra. (App Store https://apps.apple.com/tr/app/id6819872471 / Google Play https://play.google.com/store/apps/details?id=com.goktug.sonra). Buffer `metadata.instagram.link`.
 - SIRA ÖNEMLİ: Buffer kareleri aynı dakikada atınca sıra karışıyor (6 Aralık'ta 3. kare 2.'den önce çıktı). Kareleri 3'er dakika arayla zamanla: 19:30 / 19:33 / 19:36. Zamanladıktan sonra list_posts ile üç gönderinin dueAt sırasını kontrol et.
 - Kareleri `stories/YYYY-MM-DD/` altına push et, SHA'lı raw URL ile zamanla (type story, shouldShareToFeed false). Her kareye bak; yazılar y=250–1600 arasında, emoji yok (font çizemiyor).
 - Buffer ücretsiz plan en fazla 10 zamanlanmış gönderi; dolarsa story'yi bir sonraki boş zamana kaydır ve raporda söyle.
