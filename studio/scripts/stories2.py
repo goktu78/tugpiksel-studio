@@ -29,7 +29,7 @@ def head(im, text, y, size=92, hl=None, maxw=920):
         w = V.tw(ln, f); x = (W - w) / 2
         if hl and hl in ln:
             pre = ln[:ln.index(hl)]; hx = x + V.tw(pre, f); hw = V.tw(hl, f)
-            V.pxbox(d, (hx - 18, y + 4, hx + hw + 18, y + lh - 2), fill=V.RB, step=10)
+            V.pxbox(d, (hx - 10, y + 4, hx + hw + 10, y + lh - 2), fill=V.RB, step=8)
             d.text((x, y + 6), pre, font=f, fill=V.INK); d.text((hx, y + 6), hl, font=f, fill=V.WHITE)
             d.text((hx + hw, y + 6), ln[ln.index(hl) + len(hl):], font=f, fill=V.INK)
         else: d.text((x, y + 6), ln, font=f, fill=V.INK)
@@ -93,9 +93,16 @@ for k, fr in enumerate(spec['frames']):
                 V.icon_check(d, 216, yy + 26, 16, V.WHITE, 5)
                 d.text((262, yy), it, font=V.F(V.SEMI, 38), fill=V.INK)
             cy1 = cy0 + hh
-        d = ImageDraw.Draw(im); ay = min(cy1 + 50, 1420)
-        for i in range(4): d.rectangle((W / 2 - 10, ay + i * 34, W / 2 + 10, ay + i * 34 + 20), fill=V.RB if i % 2 == 0 else V.RB_L)
-        d.polygon([(W / 2 - 34, ay + 136), (W / 2 + 34, ay + 136), (W / 2, ay + 176)], fill=V.RB)
-        f2 = V.M(30, 'Medium'); s = 'linke dokun'; d.text(((W - V.tw(s, f2)) / 2, ay + 190), s, font=f2, fill=V.RB)
+        d = ImageDraw.Draw(im); ay = min(cy1 + 70, 1380)
+        if fr.get('kind', 'liste') == 'sonra':  # no link: tell them where to find it
+            f2 = V.F(V.BOLD, 40); s2 = fr.get('cta', "App Store / Google Play'de 'sonra.' ara")
+            w2 = V.tw(s2, f2) + 60; V.pxbox(d, ((W - w2) / 2, ay, (W + w2) / 2, ay + 90), fill=V.RB, step=8)
+            d.text(((W - w2) / 2 + 30, ay + 20), s2, font=f2, fill=V.WHITE)
+        else:  # comment CTA: write LİSTE under any video
+            V.card(im, (150, ay, 930, ay + 120), 60); d = ImageDraw.Draw(im)
+            d.text((200, ay + 30), 'Videoya yaz:', font=V.F(V.SEMI, 42), fill=(150, 156, 175))
+            V.pill(d, 470, ay + 24, 'LİSTE', V.M(44, 'ExtraBold'), fill=V.RB, padx=22, h=72)
+            d.ellipse((826, ay + 18, 910, ay + 102), fill=V.RB); d.polygon([(850, ay + 42), (892, ay + 60), (850, ay + 78), (858, ay + 60)], fill=V.WHITE)
+            f2 = V.M(30, 'Medium'); s2 = fr.get('cta', "DM'den otomatik gelir"); d.text(((W - V.tw(s2, f2)) / 2, ay + 150), s2, font=f2, fill=V.RB)
     im.convert('RGB').save(f'{od}/s{k+1}.jpg', quality=93)
 print('ok')
