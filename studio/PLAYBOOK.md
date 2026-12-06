@@ -14,7 +14,11 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
 ## Adımlar
 0. Bu adımları iki konu için uygula (2–9), sonra log'a iki satır yaz.
-1. **Konu seç** — `log.md`'ye bak, tekrar etme. Alan: TEKNOLOJİ — telefon (iPhone/Android gizli ayarlar, pil, depolama, güvenlik), yapay zekâ araçları ve promptlar, bilgisayar/Windows/Mac kısayolları, internet güvenliği ve dolandırıcılıklar, uygulamalar, Wi-Fi/modem, sosyal medya ayarları, e-Devlet/dijital işlemler. Teknoloji dışı konu yok. Bilgiyi web aramasıyla doğrula; yanlış ya da abartılı iddia yok.
+1. **Konu seç** — `log.md`'ye bak, tekrar etme. ÇIKTA: Göktuğ'un net isteği — "herkesin bildiği şeyler DEĞİL; insanların bilmediği, gerçekten kullanabileceği, çok yararlı şeyler TANITIYORUZ." Örnek ton: Claude'a ses dinleten audio-transcriber skill'i.
+   - EVET: az bilinen yapay zekâ araçları/siteleri ve ne işe yaradıkları; Claude/ChatGPT skill'leri, GPT'ler, eklentiler; işe yarar açık kaynak GitHub projeleri (yıldızı yüksek, gerçekten çalışan); telefonda/bilgisayarda çoğu kişinin bilmediği güçlü özellikler (ör. iPhone Kısayollar otomasyonları, Android geliştirici seçenekleri, Windows PowerToys, gizli tarayıcı özellikleri); ücretsiz alternatifler (pahalı yazılımın bedava muadili); somut iş/okul hack'leri (tek tıkla PDF→Excel, ekran görüntüsünden metin vb.).
+   - HAYIR: herkesin bildiği genel tavsiyeler (şarj %80, ekmek saklama, "şifreni güçlü yap", "uçak modunu aç" vb.), belirsiz "5 ipucu" listeleri, doğrulanmamış iddialar.
+   - Test: "Ortalama bir Türk telefon/bilgisayar kullanıcısı bunu muhtemelen BİLMİYOR ve izledikten sonra 5 dakika içinde KULLANABİLİR mi?" İkisi de evet değilse konuyu değiştir.
+   - Tanıtılan araç/skill/site için: adı, ne yaptığı, nasıl kurulduğu/kullanıldığı, ücretli mi, güvenlik notu (kaynağı, denetimleri). Kurulum komutlarını resmi sayfadan birebir al.
 2. **Senaryo (25–32 sn, ~60–75 kelime — kredi için kısa tut)**
    - 0–2 sn güçlü kanca (izleyicinin hatası / şaşırtıcı sonuç), sonra "Sebebi şu:", ortada merak sorusu ("Peki …?"), net uygulanabilir adım, en sonda:
      "Hemen … . Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin."
