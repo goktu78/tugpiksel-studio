@@ -1,0 +1,166 @@
+{
+ "audio": "work/voice.mp3",
+ "script": "work/script.txt",
+ "episode": "001",
+ "beats": [
+  {
+   "at": "^",
+   "type": "photo",
+   "path": "work/stock/a.jpg",
+   "pan": [
+    0.08,
+    0.22
+   ],
+   "chip": "Her gece %100?"
+  },
+  {
+   "at": "bataryanı",
+   "type": "slam",
+   "lines": [
+    [
+     "Bataryanı",
+     null
+    ],
+    [
+     "yaşlandırıyorsun",
+     [
+      255,
+      77,
+      77
+     ]
+    ]
+   ],
+   "size": 118
+  },
+  {
+   "at": "sebebi",
+   "type": "photo",
+   "path": "work/stock/b.jpg",
+   "pan": [
+    0.3,
+    0.5
+   ],
+   "chip": "Lityum iyon pil",
+   "py": 0.35
+  },
+  {
+   "at": "yüzde sıfıra",
+   "type": "range",
+   "mode": "ends",
+   "title": "Pil en çok nerede yıpranır?",
+   "head": "İki uç tehlikeli"
+  },
+  {
+   "at": "ideal",
+   "type": "range",
+   "mode": "ideal",
+   "title": "Pilin sevdiği aralık",
+   "head": "%20 – %80"
+  },
+  {
+   "at": "peki",
+   "type": "question",
+   "lines": [
+    "Her gece",
+    "fişi sen mi",
+    "çekeceksin?"
+   ],
+   "answer_at": "hayır"
+  },
+  {
+   "at": "ayarlar'a",
+   "type": "phone",
+   "label": "Ayarlar › Pil",
+   "steps": [
+    {
+     "title": "Ayarlar",
+     "rows": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Ekran",
+      "Pil",
+      "Ses"
+     ],
+     "tap": "Pil",
+     "tap_at": "pil'e"
+    },
+    {
+     "title": "Pil",
+     "rows": [
+      [
+       "Pil sağlığı",
+       "›"
+      ],
+      [
+       "Şarj optimizasyonu",
+       "toggle"
+      ],
+      [
+       "Düşük güç modu",
+       "toggle"
+      ]
+     ],
+     "toggle": "Şarj optimizasyonu",
+     "toggle_at": "aç"
+    }
+   ]
+  },
+  {
+   "at": "telefon gece",
+   "type": "chart",
+   "hold_at": "seksende",
+   "top_at": "uyanmadan"
+  },
+  {
+   "at": "bu ayar",
+   "type": "slam",
+   "icon": "warn",
+   "lines": [
+    [
+     "Bazı telefonlarda",
+     null
+    ],
+    [
+     "kapalı geliyor",
+     [
+      255,
+      210,
+      63
+     ]
+    ]
+   ],
+   "size": 104,
+   "sfx": "glitch",
+   "y": 820
+  },
+  {
+   "at": "hemen",
+   "type": "cta",
+   "lines": [
+    [
+     "Hemen",
+     null
+    ],
+    [
+     "kontrol et",
+     [
+      255,
+      210,
+      63
+     ]
+    ]
+   ],
+   "save_at": "kontrol"
+  },
+  {
+   "at": "bu videoyu",
+   "type": "sonra_cta",
+   "more_at": "videoyu",
+   "save_at": "kaydet",
+   "cat_at": "otomatik",
+   "category": "Yap"
+  }
+ ],
+ "topic": "Telefonunu böyle şarj etme",
+ "tail": 2.2
+}
