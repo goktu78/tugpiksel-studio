@@ -45,8 +45,10 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - Test: "Ortalama bir Türk telefon/bilgisayar kullanıcısı bunu muhtemelen BİLMİYOR ve izledikten sonra 5 dakika içinde KULLANABİLİR mi?" İkisi de evet değilse konuyu değiştir.
    - Tanıtılan araç/skill/site için: adı, ne yaptığı, nasıl kurulduğu/kullanıldığı, ücretli mi, güvenlik notu (kaynağı, denetimleri). Kurulum komutlarını resmi sayfadan birebir al.
 2. **Senaryo (25–32 sn, ~60–75 kelime — kredi için kısa tut)**
-   - 0–2 sn güçlü kanca (izleyicinin hatası / şaşırtıcı sonuç), sonra "Sebebi şu:", ortada merak sorusu ("Peki …?"), net uygulanabilir adım, en sonda:
+   - 0–2 sn güçlü kanca (izleyicinin hatası / şaşırtıcı sonuç), sonra "Sebebi şu:", ortada merak sorusu ("Peki …?"), net uygulanabilir adım, en sonda kapanış.
+   - **KAPANIŞ KURALI (Göktuğ: her videoda söylenince bayıyor):** "Sonra'ya kaydet" kapanışı ve `sonra_cta` sahnesi GÜNDE TEK VİDEODA, YALNIZ 19:00 videosunda olur:
      "Hemen … . Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin."
+     13:00 videosu ve etkileşim videosu sonra'dan HİÇ bahsetmez (ne seslendirmede ne altyazıda ne sahnede). 13:00 videosu kısa bir kapanışla biter (kancayı yankılayan tek cümle ya da "Kaydet, lazım olacak."), son sahnesi `big` (pose `wave`).
    - `work/script.txt` = altyazı metni (doğru yazım: Ayarlar'a, Sonra'ya, %80 yerine "yüzde seksen" yaz — sayıları yazıyla yaz).
    - Seslendirme metni = aynı metin ama kesme işaretleri kaldırılmış: Ayarlar'a→Ayarlara, Pil'e→Pile, Sonra'ya→Sonraya. Kelime sayısı aynı kalmalı.
 3. **Seslendir** — creative_generate_speech (yukarıdaki ses/model, 1 take). creative_get_generations ile preview_url'i al, `curl` ile `work/voice.mp3`'e indir.
@@ -66,7 +68,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `keys` {keys:[[tuş, at]], result}  — kısayollar
    - `photo` {path, pan, chip}
    - `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text, link:"LISTE.md"}  — etkileşim videosu sonu
-   - `sonra_cta` {more_at, save_at, cat_at, category}  — normal videoların son sahnesi
+   - `sonra_cta` {more_at, save_at, cat_at, category}  — YALNIZ 19:00 videosunun son sahnesi (13:00 videosu `big` + pose `wave` ile biter; etkileşim videosu `comment_cta` ile)
    Her 1.5–3 sn'de bir şey değişsin (yeni kart, satır, tik). Yeni ihtiyaç olursa engine2.py'ye aynı stilde Beat ekle (renk sabitleri RB/INK/WHITE, `card`, `pxbox`, `pill`, her olaya bir sfx) ve repoya geri yaz.
 6. **Render** — önce kontrol kareleri: `PREVIEW=1.0,4.2,9.5 STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/pv` (work/pv_*.png), bak; sonra `STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/out.mp4` (~30 sn). Fontlar: Inter (sistem) + `fonts/JetBrainsMono-*`. Pozlar: `poses/<poz>_<0|1|2>.png`.
 7. **Kontrol** — en kalabalık 4–6 anı ffmpeg ile kare olarak al, gerçekten bak: taşan yazı, üst üste binen öğe, yanlış zamanlanmış sahne yok. Sorun varsa düzelt, tekrar render.
