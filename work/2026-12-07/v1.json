@@ -1,0 +1,12 @@
+{"audio":"v1.mp3","script":"v1.txt","topic":"Program kurmadan 5 site","tail":2.0,
+ "keywords":["Squoosh.","Excalidraw.","iLovePDF.","Remove.bg.","Wormhole."],
+ "beats":[
+  {"at":"^","type":"big","pose":"fists","lines":[["Program kurmana",null],["gerek yok","hl"]],"hl_at":"gerek","sub":"5 site · hepsi tarayıcıda"},
+  {"at":"Bir:","type":"browser","pose":"point","url":"squoosh.app","type_at":"Squoosh","title":"Squoosh","lines":[["Fotoğrafı kaliteyi bozmadan küçültür","fotoğrafın"],["Google'ın ücretsiz aracı","google'ın"]]},
+  {"at":"İki:","type":"browser","pose":"thumbs","url":"excalidraw.com","type_at":"Excalidraw","title":"Excalidraw","lines":[["Elle çizilmiş gibi şemalar","elle"],["Akış ve fikir haritası","akış"]]},
+  {"at":"Üç:","type":"checklist","pose":"point","title":"iLovePDF","items":[["PDF birleştir","birleştir","merge"],["Sıkıştır","sıkıştır","compress"],["Word'e çevir","word'e",".docx"]]},
+  {"at":"Dört:","type":"browser","pose":"thumbs","url":"remove.bg","type_at":"Remove.bg","title":"Remove.bg","lines":[["Arka planı 5 saniyede siler","arka"],["Ücretsiz sürüm: önizleme kalitesi","siler"]]},
+  {"at":"Beş:","type":"browser","pose":"point","url":"wormhole.app","type_at":"Wormhole","title":"Wormhole","lines":[["10 GB'a kadar dosya","10"],["Uçtan uca şifreli link","uçtan"],["24 saat sonra kendiliğinden silinir","linkle"]]},
+  {"at":"Hepsi","type":"big","pose":"thumbs","lines":[["Hepsi",null],["tarayıcıda","hl"]],"hl_at":"tarayıcıda","sub":"kurulum yok · ücretsiz"},
+  {"at":"Kaydet,","type":"sonra_cta","pose":"wave","more_at":"daha","save_at":"Sonra'ya","cat_at":"kategorilesin","category":"Teknoloji"}
+ ]}
