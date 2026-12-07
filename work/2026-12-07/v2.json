@@ -5,5 +5,5 @@
   {"at":"Windows'ta","type":"keys","pose":"point","keys":[["Win","Win"],["V","tuşuna"]],"result":"Pano geçmişi açılır"},
   {"at":"Son","type":"checklist","pose":"point","title":"Son 25 kopyaladığın","items":[["Yazı","yazı","metin"],["Link","link","url"],["Ekran görüntüsü","ekran","görsel"],["Tıkla, yapıştır","tıkla","tek tık"]]},
   {"at":"Sık","type":"checklist","pose":"thumbs","title":"İki ipucu","items":[["Sık kullandığını sabitle","sabitle","kalıcı"],["İlk seferde Aç'a bas","ilk","bir kere"]]},
-  {"at":"Kaydet,","type":"sonra_cta","pose":"wave","more_at":"daha","save_at":"Sonra'ya","cat_at":"kategorilesin","category":"Teknoloji"}
+  {"at":"Kaydet,","type":"sonra_cta","pose":"wave","more_at":"daha","save_at":"Sonra'ya","cat_at":"kategorilesin","category":"Yap"}
  ]}

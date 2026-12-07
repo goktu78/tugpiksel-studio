@@ -8,5 +8,5 @@
   {"at":"Dört:","type":"browser","pose":"thumbs","url":"remove.bg","type_at":"Remove.bg","title":"Remove.bg","lines":[["Arka planı 5 saniyede siler","arka"],["Ücretsiz sürüm: önizleme kalitesi","siler"]]},
   {"at":"Beş:","type":"browser","pose":"point","url":"wormhole.app","type_at":"Wormhole","title":"Wormhole","lines":[["10 GB'a kadar dosya","10"],["Uçtan uca şifreli link","uçtan"],["24 saat sonra kendiliğinden silinir","linkle"]]},
   {"at":"Hepsi","type":"big","pose":"thumbs","lines":[["Hepsi",null],["tarayıcıda","hl"]],"hl_at":"tarayıcıda","sub":"kurulum yok · ücretsiz"},
-  {"at":"Kaydet,","type":"sonra_cta","pose":"wave","more_at":"daha","save_at":"Sonra'ya","cat_at":"kategorilesin","category":"Teknoloji"}
+  {"at":"Kaydet,","type":"sonra_cta","pose":"wave","more_at":"daha","save_at":"Sonra'ya","cat_at":"kategorilesin","category":"Yap"}
  ]}

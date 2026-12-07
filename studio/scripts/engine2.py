@@ -379,50 +379,71 @@ class CommentCTA(Beat):
             L.alpha_composite(B, (0, int(yy)))
         return L
 
+SONRA_CATS = ('İzle', 'Git', 'Oku', 'Satın Al', 'Dinle', 'Yap')   # the ONLY categories in the sonra. app
+
 class SonraCTA(Beat):
-    """more_at, save_at, cat_at, category"""
+    """REAL save flow of the app: Paylaş → ••• (Diğer) → Sonra'ya Kaydet → toast with the real category.
+    more_at (tap •••), save_at (tap Sonra'ya Kaydet), cat_at, category (one of SONRA_CATS: İzle | Git | Oku | Satın Al | Dinle | Yap)"""
     def __init__(s, *a):
         super().__init__(*a); b = s.b
-        s.m = s.at(b.get('more_at'), s.t0 + .5); s.sv = max(s.at(b.get('save_at'), s.m + .8), s.m + .4)
-        s.ct = max(s.at(b.get('cat_at'), s.sv + .8), s.sv + .5)
-        s.fx(s.t0, 'whoosh_1', -12); s.fx(s.m, 'click', -6); s.fx(s.sv, 'confirm', -6); s.fx(s.ct, 'ding', -6)
+        if b.get('category') not in SONRA_CATS:
+            raise ValueError(f"sonra_cta category {b.get('category')!r} uygulamada yok; yalnız {', '.join(SONRA_CATS)}")
+        s.m = s.at(b.get('more_at'), s.t0 + .5); s.sw = s.m + .4
+        s.sv = max(s.at(b.get('save_at'), s.sw + .5), s.sw + .45); s.tt = s.sv + .3
+        s.ct = max(s.at(b.get('cat_at'), s.tt + .6), s.tt + .5)
+        s.fx(s.t0, 'whoosh_1', -12); s.fx(s.m, 'click', -6); s.fx(s.sv, 'click', -6); s.fx(s.tt, 'confirm', -6); s.fx(s.ct, 'ding', -6)
         logo = Image.open(f'{ROOT}/assets/logo-transparent.png').convert('RGBA'); s.logo = logo.resize((150, 150), Image.LANCZOS)
         s.badges = [Image.open(f'{ROOT}/assets/badge-{k}.png').convert('RGBA').resize((300, 91), Image.LANCZOS) for k in ('appstore', 'googleplay')]
+    def ring(s, d, t, ta, cx, cy):
+        q = clamp((t - ta + .25) / .4)
+        if 0 < q < 1: r = 40 + 80 * q; d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=RB + (int(200 * (1 - q)),), width=6)
     def render(s, t):
         L = s.layer(); top, bot = 60, 600
         d = card(L, (70, top, 1010, bot), 34)
         d.rounded_rectangle((480, top + 18, 600, top + 28), 5, fill=LINE)
-        d.text((112, top + 56), 'Paylaş', font=F(BOLD, 42), fill=INK)
-        apps = [('Mesajlar', (52, 199, 89)), ('Mail', (10, 132, 255)), ('Notlar', (255, 204, 0)), ('sonra.', None)]
-        for i, (nm, col) in enumerate(apps):
-            cx = 190 + i * 235; cy = top + 240; hl = col is None and t >= s.m
-            if col is None:
-                sc = 1 + (.12 * back((t - s.m) / .3) if hl else 0) - (.08 if s.sv - .08 < t < s.sv + .08 else 0)
-                r = 72 * sc
-                if hl: pxbox(d, (cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14), outline=RB, width=5, step=8)
-                d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), int(30 * sc), fill=WHITE, outline=LINE, width=2)
-                lg = s.logo.resize((int(130 * sc), int(130 * sc)), Image.LANCZOS); L.alpha_composite(lg, (int(cx - lg.size[0] / 2), int(cy - lg.size[1] / 2)))
-            else:
-                d.rounded_rectangle((cx - 72, cy - 72, cx + 72, cy + 72), 30, fill=col)
-                d.rounded_rectangle((cx - 30, cy - 20, cx + 30, cy + 20), 8, fill=(255, 255, 255, 120))
-            f = F(SEMI, 30); d.text((cx - tw(nm, f) / 2, cy + 92), nm, font=f, fill=RB if hl else INK)
-        if s.m <= t < s.sv + .3:  # tap ring
-            q = clamp((t - s.sv + .25) / .4); cx, cy = 190 + 3 * 235, top + 240
-            if q > 0:
-                r = 40 + 80 * q; d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=RB + (int(200 * (1 - q)),), width=6)
-        if t >= s.sv:  # toast
-            u = back((t - s.sv) / .35, 1.8); B = Image.new('RGBA', (W, 200), (0, 0, 0, 0)); card(B, (110, 20, 970, 170), 30, fill=INK2)
-            bd = ImageDraw.Draw(B); bd.ellipse((142, 55, 222, 135), fill=GRN); icon_check(bd, 182, 95, 28, WHITE, 8, clamp((t - s.sv) / .3))
+        if t < s.sw:   # step 1: share sheet row, sonra. is under ••• (Diğer)
+            d.text((112, top + 56), 'Paylaş', font=F(BOLD, 42), fill=INK)
+            apps = [('Mesajlar', (52, 199, 89)), ('Mail', (10, 132, 255)), ('Notlar', (255, 204, 0)), ('Diğer', None)]
+            for i, (nm, col) in enumerate(apps):
+                cx = 190 + i * 235; cy = top + 240; hl = col is None and t >= s.m
+                if col is None:
+                    sc = 1 + (.1 * back((t - s.m) / .3) if hl else 0); r = 72 * sc
+                    if hl: pxbox(d, (cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14), outline=RB, width=5, step=8)
+                    d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), int(30 * sc), fill=(232, 234, 240))
+                    for k in (-1, 0, 1): d.ellipse((cx + k * 30 - 9, cy - 9, cx + k * 30 + 9, cy + 9), fill=INK)
+                else:
+                    d.rounded_rectangle((cx - 72, cy - 72, cx + 72, cy + 72), 30, fill=col)
+                    d.rounded_rectangle((cx - 30, cy - 20, cx + 30, cy + 20), 8, fill=(255, 255, 255, 120))
+                f = F(SEMI, 30); d.text((cx - tw(nm, f) / 2, cy + 92), nm, font=f, fill=RB if hl else INK)
+            s.ring(d, t, s.m, 190 + 3 * 235, top + 240)
+        else:          # step 2: the action list that ••• opens, with "Sonra'ya Kaydet"
+            u = eo((t - s.sw) / .25)
+            d.text((112, top + 56), 'Diğer', font=F(BOLD, 42), fill=INK + (int(255 * u),))
+            rows = [('Kopyala', None), ("Sonra'ya Kaydet", 'logo'), ('Yer İşaretlerine Ekle', None)]
+            for i, (nm, kind) in enumerate(rows):
+                y = top + 140 + i * 128 + (1 - u) * 30; hl = kind == 'logo' and t >= s.sv
+                if hl: pxbox(d, (100, y - 8, 980, y + 112), fill=RB_XL, outline=RB, width=4, step=8)
+                if kind == 'logo':
+                    d.rounded_rectangle((126, y + 8, 214, y + 96), 22, fill=WHITE, outline=LINE, width=2)
+                    lg = s.logo.resize((80, 80), Image.LANCZOS); L.alpha_composite(lg, (130, int(y) + 12))
+                else:
+                    d.rounded_rectangle((126, y + 8, 214, y + 96), 22, fill=(232, 234, 240))
+                d.text((244, y + 30), nm, font=F(SEMI if kind else MED, 40), fill=RB if hl else INK)
+                if i < len(rows) - 1 and not hl: d.line((244, y + 118, 960, y + 118), fill=LINE, width=2)
+            s.ring(d, t, s.sv, 170, top + 140 + 128 + 52)
+        if t >= s.tt:  # toast with the real category
+            u = back((t - s.tt) / .35, 1.8); B = Image.new('RGBA', (W, 200), (0, 0, 0, 0)); card(B, (110, 20, 970, 170), 30, fill=INK2)
+            bd = ImageDraw.Draw(B); bd.ellipse((142, 55, 222, 135), fill=GRN); icon_check(bd, 182, 95, 28, WHITE, 8, clamp((t - s.tt) / .3))
             bd.text((246, 50), "Sonra'ya kaydedildi", font=F(BOLD, 38), fill=WHITE)
             if t >= s.ct:
                 q = back((t - s.ct) / .3, 2); fm = M(28)
                 bd.text((246, 104), 'kategori:', font=fm, fill=(160, 168, 200))
-                cat = s.b.get('category', 'Teknoloji'); w = tw(cat, fm) + 28
+                cat = s.b['category']; w = tw(cat, fm) + 28
                 pxbox(bd, (400, 100, 400 + w * q, 140), fill=RB, step=4)
                 if q > .6: bd.text((414, 104), cat, font=fm, fill=WHITE)
             else:
                 bd.text((246, 104), 'kategorileniyor...', font=M(28), fill=(160, 168, 200))
-            blit(L, B, 0, 610 + (1 - u) * 120, alpha=clamp((t - s.sv) / .15))
+            blit(L, B, 0, 610 + (1 - u) * 120, alpha=clamp((t - s.tt) / .15))
         if t >= s.ct + .4:  # logo + badges
             u = eo((t - s.ct - .4) / .4)
             blit(L, s.badges[0], 230, 840 + (1 - u) * 40, alpha=u, center=True)
