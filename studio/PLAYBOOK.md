@@ -78,6 +78,13 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text, link:"LISTE.md"}  — etkileşim videosu sonu
    - `sonra_cta` {more_at, save_at, cat_at, category}  — YALNIZ 19:00 videosunun son sahnesi (13:00 videosu `big` + pose `wave` ile biter; etkileşim videosu `comment_cta` ile)
    Her 1.5–3 sn'de bir şey değişsin (yeni kart, satır, tik). Yeni ihtiyaç olursa engine2.py'ye aynı stilde Beat ekle (renk sabitleri RB/INK/WHITE, `card`, `pxbox`, `pill`, her olaya bir sfx) ve repoya geri yaz.
+5b. **KAPAK (her video, zorunlu — Göktuğ: profil ızgarası düzenli olsun)** — Her videonun (13:00, 19:00, etkileşim) kendine özel kapağı aynı şablonla yapılır: `STUDIO=$PWD python3 scripts/cover.py work/cover.json work/cover.png`.
+   - cover.json: `tag` (kategori: YAPAY ZEKÂ / WINDOWS / iPHONE / ANDROID / SİTE / GITHUB / MAC), `lines` (videonun kancasının kısaltılmış hali, 2–4 kısa satır, en önemli 1 kelime/ifade `hl`), liste videosunda `number`, TEK görsel: `image` (o videoda kullanılan GERÇEK ekran görüntüsü + `url`) > `keys` (kısayol) > `items` (2–5 kısa madde), `pose`, etkileşim videosunda `kind: "liste"`.
+   - Kapağa bak: yazı taşmıyor, rozet başlığa binmiyor, önemli her şey ortadaki 1080x1350 alanda (ızgara kırpması).
+   - Videoya göm: render ve süre kontrolünden SONRA `STUDIO=$PWD python3 scripts/cover.py --embed work/out.mp4 work/cover.png work/final.mp4` (kapak ilk 0,1 sn; izleyici fark etmez). Yüklenen dosya final.mp4.
+   - Buffer: Instagram ve TikTok video varlığında `metadata.thumbnailOffset: 33` (kapak karesini seçer). YouTube Shorts kapağı API ile seçilemiyor; dosya aynı.
+   - covers/YYYY-MM-DD/<1|2|e>.png + .json olarak da push et.
+
 6. **Render** — önce kontrol kareleri: `PREVIEW=1.0,4.2,9.5 STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/pv` (work/pv_*.png), bak; sonra `STUDIO=$PWD python3 scripts/engine2.py work/spec.json work/out.mp4` (~30 sn). Fontlar: Inter (sistem) + `fonts/JetBrainsMono-*`. Pozlar: `poses/<poz>_<0|1|2>.png`.
 7. **Kontrol** — en kalabalık 4–6 anı ffmpeg ile kare olarak al, gerçekten bak: taşan yazı, üst üste binen öğe, yanlış zamanlanmış sahne yok. Sorun varsa düzelt, tekrar render.
 8. **Yükle** — `cp work/out.mp4 ../videos/YYYY-MM-DD-1.mp4`, commit, `git -c push.negotiate=true push`. raw URL'nin 200 döndüğünü kontrol et. Buffer'a commit SHA'lı adresi ver (`https://raw.githubusercontent.com/goktu78/tugpiksel-studio/<git rev-parse HEAD>/videos/<dosya>`) — main adresi push sonrası birkaç dakika önbellekten 404 dönebiliyor. Push reddedilirse: `git fetch --depth=50 origin main && git rebase origin/main` sonra tekrar push.
