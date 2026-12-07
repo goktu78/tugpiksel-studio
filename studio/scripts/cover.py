@@ -87,14 +87,20 @@ def make(spec, out, base='.'):
         m = Image.new('L', (bw, vh), 0); ImageDraw.Draw(m).rounded_rectangle((0, -30, bw - 1, vh - 1), 26, fill=255)
         im.paste(crop, (bx, vy + 70), m); d = ImageDraw.Draw(im)
     elif spec.get('keys') and vh > 200:
-        fk = F(BOLD, 74); x = 70; ky = vy + 40
-        for i, k in enumerate(spec['keys']):
-            w = max(200, tw(k, fk) + 90)
-            d.rounded_rectangle((x, ky + 22, x + w, ky + 222), 30, fill=RB_D)
-            d.rounded_rectangle((x, ky, x + w, ky + 200), 30, fill=WHITE)
-            d.text((x + (w - tw(k, fk)) / 2, ky + 52), k, font=fk, fill=INK); x += w
-            if i < len(spec['keys']) - 1:
-                fp = F(BLACK, 90); d.text((x + 22, ky + 40), '+', font=fp, fill=WHITE); x += 44 + tw('+', fp)
+        ks = spec['keys']; sc = 1.0
+        for _ in range(12):   # keep the keys row inside 640 px (left of the avatar)
+            fk = F(BOLD, int(74 * sc)); fp = F(BLACK, int(90 * sc))
+            tot = sum(max(200 * sc, tw(k, fk) + 90 * sc) for k in ks) + (len(ks) - 1) * (44 * sc + tw('+', fp))
+            if tot <= 640: break
+            sc *= .92
+        x = 70; ky = vy + 40; kh = 200 * sc
+        for i, k in enumerate(ks):
+            w = max(200 * sc, tw(k, fk) + 90 * sc)
+            d.rounded_rectangle((x, ky + 22 * sc, x + w, ky + kh + 22 * sc), int(30 * sc), fill=RB_D)
+            d.rounded_rectangle((x, ky, x + w, ky + kh), int(30 * sc), fill=WHITE)
+            d.text((x + (w - tw(k, fk)) / 2, ky + 52 * sc), k, font=fk, fill=INK); x += w
+            if i < len(ks) - 1:
+                d.text((x + 22 * sc, ky + 40 * sc), '+', font=fp, fill=WHITE); x += 44 * sc + tw('+', fp)
     elif spec.get('items') and vh > 200:
         its = spec['items'][:5]; fi = F(SEMI, 44); cw = 640; ch = 60 + 82 * len(its)
         d.rounded_rectangle((70, vy, 70 + cw, vy + ch), 30, fill=WHITE)
