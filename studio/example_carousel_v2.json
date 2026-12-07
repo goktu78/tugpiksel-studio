@@ -1,0 +1,89 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WINDOWS",
+   "title": "PowerToys'un kimsenin açmadığı 5 özelliği",
+   "hl": "5 özelliği",
+   "sub": "Microsoft'un ücretsiz aracı. Kaydet, sonra dene.",
+   "pose": "point"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "name": "Metin Çıkarıcı",
+   "tag": "Win + Shift + T",
+   "what": "Resimdeki, videodaki ya da kopyalanamayan PDF'teki yazıyı seçip panoya alır.",
+   "steps": [
+    "Win + Shift + T'ye bas",
+    "Yazının olduğu alanı fareyle seç",
+    "Ctrl + V ile istediğin yere yapıştır"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "name": "Her Zaman Üstte",
+   "tag": "Win + Ctrl + T",
+   "what": "Seçtiğin pencereyi diğerlerinin üstüne sabitler. Video izlerken not almak için ideal.",
+   "steps": [
+    "Sabitlemek istediğin pencereye tıkla",
+    "Win + Ctrl + T'ye bas, kenarı renklenir",
+    "Kaldırmak için aynı kısayol"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "name": "Renk Seçici",
+   "tag": "Win + Shift + C",
+   "what": "Ekrandaki herhangi bir pikselin rengini HEX ya da RGB olarak kopyalar.",
+   "steps": [
+    "Win + Shift + C'ye bas",
+    "Rengini istediğin yere tıkla",
+    "Kod otomatik panoya kopyalanır"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "name": "Peek",
+   "tag": "Ctrl + Space",
+   "what": "Dosya Gezgini'nde dosyayı açmadan önizler: PDF, resim, video, kod.",
+   "steps": [
+    "Dosya Gezgini'nde bir dosya seç",
+    "Ctrl + Space'e bas",
+    "Ok tuşlarıyla diğer dosyalara geç"
+   ]
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "name": "Awake",
+   "tag": "görev çubuğu",
+   "what": "Bilgisayarın uyku ayarlarını değiştirmeden ekranı açık tutar. Uzun indirmelerde işe yarar.",
+   "steps": [
+    "Görev çubuğunda PowerToys simgesine sağ tıkla",
+    "Awake > Süresiz açık tut'u seç"
+   ],
+   "pro": "Bilgisayarı kapatmadan uzun bir indirme bırakacaksan Awake'i 'Süreli' moda al, iş bitince kendiliğinden kapansın."
+  },
+  {
+   "type": "tip",
+   "kicker": "KURULUM",
+   "title": "Tek komutla kur",
+   "hl": "Tek komutla",
+   "body": "Microsoft Store'da 'PowerToys' arat ya da Terminal'e şunu yapıştır:",
+   "cmd": "winget install Microsoft.PowerToys --source winget",
+   "items": [
+    "Ücretsiz ve açık kaynak, Microsoft'un kendi aracı.",
+    "Her özelliği PowerToys ayarlarından tek tek açıp kapatabilirsin."
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Kaydet, lazım olacak",
+   "hl": "Kaydet"
+  }
+ ]
+}

@@ -8,14 +8,26 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - Kalıcı dosyalar `instagram/` klasöründe: `voice.md` (kimlik, ton, temalar — ig-* skill'leri "voice.md" istediğinde bu), `log.md` (her gönderi + kanca formülü + skor), `swipe.md` (ig-viral), `plan/hafta-YYYY-WW.md` (ig-plan). Skill'ler `~/.claude/instagram/` dese de BU klasörü oku/yaz, sonunda push et. Soru sorma; cevaplar voice.md'de.
 - Günlük videolar: `ig-reel` (3 kanca yaz, hookscore ile puanla, en iyisini seç; senaryo + beat sheet), `ig-human` (senaryo ve açıklamadaki yapay zekâ kokusunu temizle), `ig-caption` (açıklama: "... devamı" kesiminden önce kanca, tek çağrı, en fazla 5 hashtag, arama kelimeleri). Haftalık plan dosyası varsa günün konusu/formatı ondan.
 - Story: `ig-story` + `ig-human`.
-- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → `ig-carousel` (haftada 1 carousel, pazar 12:30 Instagram) → `ig-profile` önerileri raporda.
+- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → `ig-carousel` (haftada 3 carousel: çarşamba/cuma/pazar 12:30, CAROUSEL bölümü) → `ig-profile` önerileri raporda.
 - Yorum/DM: CreatorFlow LİSTE DM'i otomatik. Göktuğ yorum ekran görüntüsü atarsa `ig-reply`; DM metni değişecekse `ig-dm`; başka hesaplara yorum için `ig-comment` (yalnız taslak, otomatik yorum YOK).
+
+## CAROUSEL (haftada 3: çarşamba, cuma, pazar 12:30 — Instagram) — haftalık görev üretir
+- Script: `STUDIO=$PWD python3 scripts/carousel.py SPEC OUTDIR` (1080x1350, v2 stili). Örnek: `example_carousel_v2.json`. Slayt tipleri: `cover` {kicker, title, hl, sub, pose}, `item` {n, name, tag, what, steps[], cmd, pro, url}, `tip` {kicker, title, hl, body, cmd, items[]}, `end` {title, hl, rows}.
+- KALİTE (Göktuğ: "reels kadar kaliteli, baştan savma bilgi YOK"):
+  - Her `item` gerçek, doğrulanmış bir araç/özellik/skill: ad + tek cümlede NE işe yaradığı + 2–4 adımlık NASIL (gerçek menü adları, gerçek kısayol, gerçek komut). "Verimliliği artırır", "çok faydalı" gibi boş cümle yasak; her cümle somut bir şey söylesin.
+  - Kısayollar `tag`'e "Win + Shift + T" biçiminde (slaytta büyük tuşlar çizilir); kısayol yoksa `pro` ile kullanıcıların bilmediği bir ipucu ver.
+  - Kurulum komutu/sayfası resmi kaynaktan birebir (`tip.cmd`). Ücretli/ücretsiz ve platform (Windows/Mac/iPhone/Android/web) açıkça yazsın.
+  - Kapak = iddialı liste vaadi (KANCA KURALI), 7–9 slayt, son slayt `end`. Konu o haftanın videolarından birinin DERİN versiyonu ya da yeni bir liste olabilir; son 14 günün carousel konularını tekrar etme.
+  - Render sonrası HER slayta bak: taşma, boş kalan büyük alan, okunmayan yazı varsa düzelt. Açıklama ig-caption + ig-human.
 
 ## KANCA KURALI
 - Her gün en az 1 normal video (tercihen 13:00) İDDİALI LİSTE KANCASIYLA açılır. Göktuğ'un örnekleri: "Başından kalkamayacağınız 5 website", "Claude'un illegal özelliklerini kullandığınızı hissedeceğiniz 3 skill". Kalıp: [abartılı ama doğru sonuç] + [sayı] + [araç/site/skill].
 - İddia videoda KARŞILANMALI: maddeler gerçekten iyi, doğrulanmış ve ücretsiz/kolay. Liste videosunda her madde 1–2 cümle (ad + ne işe yarar), sahne: `checklist` ya da her madde için `browser`/`repo`. 3 madde ≈ 30 sn, 5 madde için kısa tut.
 - Diğer video: yanlış inanç / "bunu bilmiyordun" / sonuç-önce kancası. ig-reel'in 26 formülünden seç; aynı formülü üst üste kullanma (instagram/log.md).
 - "İllegal", "yasak" gibi kelimeler sadece abartı; içerik yasal ve güvenli olmalı.
+
+## ElevenLabs kredi koruması
+- Günde ~1.350 kredi (2 normal ~500 + etkileşim ~350). Her gün başta account_get_usage: kalan kredi < (sıfırlamaya kalan gün × 1.350) ise o gün etkileşim videosunu ATLA (normal videolar öncelikli) ve raporda söyle. Kalan kredi bir normal videoya yetmiyorsa video üretme, raporda yükseltme linkini (subscription_url) ver.
 
 ## Sabitler
 - ElevenLabs ses: `Göktuğ` — voice_id `QS6dpDGyikBW7Tj1qltx`, model `eleven_v4`, generations_count 1. Tek seslendirme ≈ 500–600 kredi (günde 2); görsel/video ÜRETME (kredi yetmez).
@@ -73,8 +85,8 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - `goktu78/tugpiksel` deposundaki LISTE.md'nin EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
 - Dosya `videos/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
-## Story (İKİ GÜNDE BİR, sadece Instagram) — ayrı görev çalıştırır
-- İçerik: SON İKİ GÜNÜN yayınlanmış videoları (log.md'den, İPTAL olanlar hariç). Bugünün videosu değil — geçmiş videoları hatırlatıp izlenmeyenlere geri çağırmak amaç.
+## Story (HER GÜN, sadece Instagram) — ayrı görev çalıştırır
+- İçerik: DÜNÜN (yoksa son iki günün) yayınlanmış videoları ve carousel'leri (log.md'den, İPTAL hariç). Bugünün videosu değil — izlenmeyenleri geri çağırmak amaç. Art arda iki gün aynı videoyu kapak yapma.
 - 3 kare, `STUDIO=$PWD python3 scripts/stories2.py SPEC OUTDIR` (v2 stili; spec örneği `example_story_v2.json`; eski stories.py KULLANILMAZ). Önce `ig-story` + `ig-human` skill'leriyle kare metinlerini yaz:
   - Kare 1 `cover` {video: "../videos/<dosya>.mp4", t: kancanın en güçlü saniyesi, tag "KAÇIRDIYSAN", text, hl}: son iki günün en güçlü videosundan kare, telefon kartında + merak cümlesi.
   - Kare 2 `question` {text, hl, sub, pose}: o videoların konusuyla ilgili tek soru + "Yanıtla, …" (DM'e yanıt iste).
