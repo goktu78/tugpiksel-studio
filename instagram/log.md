@@ -4,3 +4,6 @@ Her gönderi için bir satır: tarih | saat | kanal | konu | kanca cümlesi | ka
 - 2026-12-06 | 21:00 | TT/IG/YT | PowerToys | - | - | - | reel (eski stil)
 - 2026-12-06 | 20:30 | IG | 5 prompt | "İşini hızlandıran 5 prompt" | liste | - | reel etkileşim
 - 2026-12-07 | 20:30 | IG | audio-transcriber | "Claude sesleri duyamıyor sanıyorsun, değil mi?" | yanlış inanç | - | reel etkileşim (v2)
+- 2026-12-09 | 12:30 | IG | Carousel: bedava muadil programlar (Photopea, DaVinci Resolve, LibreOffice, Inkscape, PDF24, OBS) | "Para vermeyi bırakacağın 6 bedava program" | #11 Favorili Liste | - | carousel 8 slayt · Buffer 6b166af734ef1bbed711dc97 · carousels/2026-12-09
+- 2026-12-11 | 12:30 | IG | Carousel: iPhone gizli özellikler (Arkaya Dokun, Canlı Metin, konu ayırma, klavye touchpad, Arka Plan Sesleri, Ses Tanıma, Su Terazisi) | "iPhone'unda yıllardır duran ama hiç açmadığın 7 özellik" | #3 Kimse Söylemiyor | - | carousel 9 slayt · Buffer 6b166af866486dea50b613ce · carousels/2026-12-11
+- 2026-12-13 | 12:30 | IG | Carousel: ücretsiz yapay zekâ siteleri (Gemini Notebook, AI Studio, Perplexity, Gamma, Napkin, Claude) | "ChatGPT'ye para vermeden işini yarıya indiren 6 ücretsiz site" | #4 Yerine Geçen | - | carousel 8 slayt · Buffer 6b166af866486dea50b6140b · carousels/2026-12-13
