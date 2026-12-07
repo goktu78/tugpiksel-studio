@@ -1,0 +1,5 @@
+{"frames":[
+ {"type":"cover","video":"../videos/2026-12-06-2.mp4","t":6,"tag":"KAÇIRDIYSAN","text":"Resimdeki yazıyı da kopyalayabilirsin","hl":"Resimdeki"},
+ {"type":"question","text":"Bilgisayarda en çok hangi işi elle yapıyorsun?","hl":"elle","sub":"Yanıtla. Kısayolunu bulup video yapayım.","pose":"shrug"},
+ {"type":"link","tag":"UYGULAMA","text":"Videoyu kaydet, sonra kolayca bul","hl":"kolayca bul","sub":"Paylaş'tan Sonra'ya gönder, kategorisini o seçsin.","kind":"sonra"}
+]}
