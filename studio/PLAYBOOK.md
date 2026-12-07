@@ -84,7 +84,15 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - Konu fikirleri: 5 hazır prompt (farklı alanlar), ücretsiz yapay zekâ siteleri, telefonda gizli ayarlar listesi, Windows/Mac kısayol listesi, dolandırıcılık mesajı örnekleri, ücretsiz kurs/kaynak listesi, uygulama önerileri…
 - Senaryo 15–22 sn (~40–50 kelime): kanca → listenin maddelerinin SADECE adları → "…tam haliyle istiyorsan, yoruma LİSTE yaz, sana mesajla göndereyim." (Seslendirmede "liste" küçük; altyazıda LİSTE.) sonra_cta YOK.
 - Sahne akışı (v2): chat/big kanca → checklist ya da flow (madde adları) → (terminal/browser) → `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text:"İşte …, hepsi burada →"}.
-- `goktu78/tugpiksel` deposundaki LISTE.md'nin EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula.
+- `goktu78/tugpiksel` deposundaki LISTE.md'nin EN ÜSTÜNE (başlık + sonra. satırının altına, ilk `---`'den sonra) yeni bölüm ekle: `## <tarih> — <saat> videosu: <kanca/başlık>` ve maddelerin tam, kopyalanabilir, gerçekten işe yarar içeriği (kod bloklarıyla). Eski bölümleri silme. Bilgiyi doğrula. Bölümler arasında TEK `---`.
+
+## LISTE.md HER İÇERİĞİ KAPSAR (zorunlu)
+CreatorFlow, HANGİ gönderiye LİSTE yazılırsa yazılsın aynı LISTE.md linkini DM'den gönderir. Bu yüzden o gün yayınlanan HER içeriğin bölümü LISTE.md'de olmalı:
+- 13:00 videosu, 19:00 videosu ve 20:30 etkileşim videosu: her biri için ayrı bölüm (`## <tarih> — 13:00 videosu: …`). Normal videolarda bölüm kısa olabilir (araç adları + resmi linkler + kurulum/kullanım adımları + ücretli mi).
+- Carousel günleri (plan): o günün carousel'i için de bölüm (`## <tarih> — Carousel: …`), içerik carousels/<tarih>/spec.json'dan, linklerle.
+- Aynı gün içinde sıra yayın saatine göre en geç olan en üstte (20:30 → 19:00 → 13:00 → carousel 12:30). Bölüm başlığı zaten varsa tekrar ekleme.
+- Tarihi gelmemiş içeriğin bölümünü önceden EKLEME (ör. pazartesi hazırlanan çarşamba carousel'i); o gün günlük görev ekler.
+- Göktuğ'un deposuna (goktu78/tugpiksel) LISTE.md dışında hiçbir şey konmaz.
 - Dosya `videos/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
 ## Story (HER GÜN, sadece Instagram) — ayrı görev çalıştırır
