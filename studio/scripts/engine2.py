@@ -535,8 +535,74 @@ class Repo(Beat):
         d.text((968 - bw + (bw - tw('Ücretsiz', fb)) / 2, y + 6), 'Ücretsiz', font=fb, fill=WHITE)
         return L
 
+class Shot(Beat):
+    """REAL screenshot of the tool in a device frame (from scripts/shots.py or Wikimedia).
+    path, frame: browser|phone|plain, url (browser bar), focus [fx, fy] (0-1, zoom target), zoom (end zoom, 1.0-1.7),
+    hl: [[x, y, w, h, at]] highlight boxes in image fractions, chip (blue label under), credit (small grey line)"""
+    def __init__(s, *a):
+        super().__init__(*a)
+        p = s.b['path']; p = p if os.path.isabs(p) else os.path.join(ROOT, p)
+        if not os.path.exists(p): p = os.path.join(os.getcwd(), s.b['path'])
+        s.im = Image.open(p).convert('RGB'); s.fx(s.t0, 'whoosh_3', -12)
+        s.frame = s.b.get('frame', 'browser')
+        if s.frame == 'phone' and s.im.size[0] > s.im.size[1] * .8: s.frame = 'browser'   # landscape shots never in a phone
+        s.z1 = float(s.b.get('zoom', 1.12)); s.focus = s.b.get('focus', [.5, .5])
+        s.hls = [(h[:4], s.at(h[4] if len(h) > 4 else None, s.t0 + .6 + .5 * i)) for i, h in enumerate(s.b.get('hl', []))]
+        for _, ta in s.hls: s.fx(ta, 'pop', -9)
+        s._cache = {}
+    def view(s, bw, bh, t):
+        """crop of the image filling bw x bh, zooming towards focus over the beat"""
+        u = eo((t - s.t0) / max(s.t1 - s.t0, .1), 2); z = 1 + (s.z1 - 1) * u
+        im = s.im; r = max(bw / im.size[0], bh / im.size[1])
+        vw, vh = bw / (r * z), bh / (r * z)                      # visible window in image px
+        fx, fy = s.focus; cx = min(max(fx * im.size[0], vw / 2), im.size[0] - vw / 2); cy = min(max(fy * im.size[1], vh / 2), im.size[1] - vh / 2)
+        box = (cx - vw / 2, cy - vh / 2, cx + vw / 2, cy + vh / 2)
+        key = (bw, bh, round(z, 3))
+        if key not in s._cache:
+            s._cache = {key: im.resize((int(bw), int(bh)), Image.BICUBIC, box=box).convert('RGBA')}
+        return s._cache[key], box
+    def render(s, t):
+        L = s.layer(); d = ImageDraw.Draw(L); ia = s.im.size[1] / s.im.size[0]
+        if s.frame == 'phone':
+            bw, bh = 470, 800; x0, y0 = (W - bw) / 2, 20
+            card(L, (x0 - 22, y0 - 22, x0 + bw + 22, y0 + bh + 22), 70, fill=INK2)
+            d = ImageDraw.Draw(L); d.rounded_rectangle((W / 2 - 70, y0 + 6, W / 2 + 70, y0 + 34), 14, fill=INK2)
+        elif s.frame == 'plain':
+            bw = 920; bh = int(min(760, max(420, bw * ia))); x0, y0 = (W - bw) / 2, 40
+            card(L, (x0 - 14, y0 - 14, x0 + bw + 14, y0 + bh + 14), 36)
+        else:
+            bw = 920; bh = int(min(680, max(400, bw * ia))); x0, y0 = (W - bw) / 2, 120
+            d = card(L, (x0, y0 - 84, x0 + bw, y0 + bh), 28)
+            d.rounded_rectangle((x0, y0 - 84, x0 + bw, y0), 28, fill=(240, 242, 248)); d.rectangle((x0, y0 - 30, x0 + bw, y0), fill=(240, 242, 248))
+            for i, c in enumerate(((255, 95, 87), (254, 188, 46), (40, 200, 64))): d.ellipse((x0 + 30 + i * 34, y0 - 52, x0 + 48 + i * 34, y0 - 34), fill=c)
+            d.rounded_rectangle((x0 + 150, y0 - 66, x0 + bw - 30, y0 - 20), 23, fill=WHITE)
+            if s.b.get('url'): d.text((x0 + 176, y0 - 60), s.b['url'], font=M(28, 'Medium'), fill=INK)
+        crop, box = s.view(bw, bh, t)
+        rr = 52 if s.frame == 'phone' else (28 if s.frame == 'plain' else 0)
+        m = Image.new('L', (int(bw), int(bh)), 0); md = ImageDraw.Draw(m)
+        if s.frame == 'browser': md.rounded_rectangle((0, -40, bw - 1, bh - 1), 28, fill=255)
+        else: md.rounded_rectangle((0, 0, bw - 1, bh - 1), rr, fill=255)
+        crop = crop.copy(); crop.putalpha(m); L.alpha_composite(crop, (int(x0), int(y0)))
+        d = ImageDraw.Draw(L)
+        sx = bw / (box[2] - box[0]); sy = bh / (box[3] - box[1]); IW, IH = s.im.size
+        for (hx, hy, hw, hh), ta in s.hls:
+            if t < ta: continue
+            q = back((t - ta) / .3, 2)
+            X0 = x0 + (hx * IW - box[0]) * sx; Y0 = y0 + (hy * IH - box[1]) * sy; X1 = X0 + hw * IW * sx; Y1 = Y0 + hh * IH * sy
+            cxm, cym = (X0 + X1) / 2, (Y0 + Y1) / 2; X0, X1 = cxm + (X0 - cxm) * q, cxm + (X1 - cxm) * q; Y0, Y1 = cym + (Y0 - cym) * q, cym + (Y1 - cym) * q
+            for k in range(3): pxbox(d, (X0 - 6 - k, Y0 - 6 - k, X1 + 6 + k, Y1 + 6 + k), outline=RB, width=1, step=6)
+        yb = y0 + bh + (34 if s.frame == 'phone' else 20)
+        if s.b.get('chip'):
+            q = back((t - s.t0 - .25) / .3, 2); f = F(HEAVY, 44); w = tw(s.b['chip'], f) + 56
+            B = Image.new('RGBA', (int(w) + 20, 106), (0, 0, 0, 0)); pxbox(ImageDraw.Draw(B), (10, 10, w + 10, 96), fill=RB, step=10)
+            ImageDraw.Draw(B).text((38, 24), s.b['chip'], font=f, fill=WHITE)
+            blit(L, B, W / 2, yb + 40, scale=q, center=True); yb += 96
+        if s.b.get('credit') and yb + 40 < STAGE_H:
+            fc = F(MED, 24); c = s.b['credit']; d.text(((W - tw(c, fc)) / 2, yb + 4), c, font=fc, fill=GRAY)
+        return L
+
 TYPES = {'big': Big, 'chat': Chat, 'flow': Flow, 'transcript': Transcript, 'checklist': Checklist, 'terminal': Terminal,
-         'comment_cta': CommentCTA, 'sonra_cta': SonraCTA, 'photo': Photo, 'browser': Browser, 'keys': Keys, 'repo': Repo}
+         'comment_cta': CommentCTA, 'sonra_cta': SonraCTA, 'photo': Photo, 'browser': Browser, 'keys': Keys, 'repo': Repo, 'shot': Shot}
 
 # ======================= frame chrome =======================
 def make_bg():

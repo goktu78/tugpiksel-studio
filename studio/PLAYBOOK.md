@@ -52,7 +52,14 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `work/script.txt` = altyazı metni (doğru yazım: Ayarlar'a, Sonra'ya, %80 yerine "yüzde seksen" yaz — sayıları yazıyla yaz).
    - Seslendirme metni = aynı metin ama kesme işaretleri kaldırılmış: Ayarlar'a→Ayarlara, Pil'e→Pile, Sonra'ya→Sonraya. Kelime sayısı aynı kalmalı.
 3. **Seslendir** — creative_generate_speech (yukarıdaki ses/model, 1 take). creative_get_generations ile preview_url'i al, `curl` ile `work/voice.mp3`'e indir.
-4. **Görseller (opsiyonel)** — v2'de ana görsel dil kodla çizilen arayüz kartları. Stok fotoğraf sadece gerçekten gerekiyorsa: `python3 scripts/stock.py "<ingilizce sorgu>" work/q1 8` (Wikimedia, CC0/PD/CC BY/BY-SA), `credits.json`'dan kredi notu al, `photo` sahnesinde çerçeveli kullan.
+4. **GERÇEK GÖRSEL KURALI (Göktuğ istedi — her normal videoda en az 1, tercihen 2 gerçek görsel)** — Tanıtılan şeyin GERÇEK görüntüsü izleyiciyi ikna eder; yalnız kodla çizilmiş kartlar yetmez.
+   - Kaynak 1 (önce bu): aracın resmi GitHub deposu → `python3 scripts/shots.py <owner/repo> work/shots 8` (README görselleri; azsa depodaki ekran görüntüleri). Bulut ortamından canlı sitelere erişilemez; yalnız raw.githubusercontent.com ve Wikimedia çalışır. Kapalı kaynak bir aracın da çoğu zaman resmi bir GitHub deposu (docs, uzantı, örnekler) vardır, önce ona bak.
+   - Kaynak 2: Wikimedia Commons'taki ekran görüntüsü → `python3 scripts/stock.py "<araç adı> screenshot" work/q1 8` (yalnız serbest lisanslı).
+   - `work/shots/sheet.jpg`'ye MUTLAKA bak; yalnız aracın kendi arayüzünü gösteren görseli seç. Seçme: başka markaların logoları, çizgi film/film karakterleri, memler, gerçek kişi fotoğrafları, alakasız görseller. Görseli değiştirip "gerçek" diye sunma; araca ait olmayan arayüz uydurma.
+   - Sahne: `shot` (aşağıda). Yatay ekran görüntüsü → `browser` (url = aracın gerçek adresi) ya da `plain`; dikey (telefon) ekran görüntüsü → `phone`. `focus` + `zoom` ile önemli bölgeye yavaşça yaklaş, `hl` ile anlatılan düğmeyi/alanı o kelimede çerçevele.
+   - Gerçek görsel bulunamazsa TEMSİLİ GRAFİK: kodla çizilen kartlar (browser, keys, terminal, flow, checklist) aracın gerçek adımlarını gösterir; marka logosu çizme, gerçek ekran gibi sunma. Raporda "gerçek görsel bulunamadı: <araç>" yaz.
+   - Kredi: `shot` sahnesinin `credit` alanına ve Instagram + YouTube açıklamasına "Görsel: <owner>/<repo> (GitHub, <lisans>)" ya da Wikimedia kredisi (credits.json'da hazır).
+   - Etkileşim videosunda da mümkünse 1 gerçek görsel kullan (zorunlu değil).
 5. **Spec yaz** (`work/spec.json`, örnek: `example_spec_v2.json`). Alanlar: `audio`, `script`, `topic` (sol üst, kısa), `tail` 2.0, `keywords` (altyazıda mavi piksel kapsül olacak 1–3 kelime: araç adı, LİSTE…), `beats`.
    **STİL v2 (Göktuğ onaylı kimlik — eski koyu/sarı engine.py KULLANILMAZ):** kraliyet mavisi (35,72,230) tek ana renk, açık zemin + ince ızgara, beyaz kartlar, piksel köşeli kapsüller/piksel süsler, altyazı ÜSTTE cümle düzeninde kelime kelime, sol üst konu kapsülü, sağ üst sahne ilerleme kareleri + @tugpiksel, alt ortada avatar POZLARI ile konuşur.
    Her sahnede `pose`: `point` (anlatırken/karta gösterirken, varsayılan), `shrug` (sorun/kanca), `fists` (büyük açıklama, "işte bu"), `thumbs` (sonuç/çıktı), `wave` (kapanış/CTA). Poz her sahnede değişebilir; aynı poz 2'den fazla sahne üst üste olmasın.
@@ -67,6 +74,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - `repo` {owner, name, desc, stars, lang, star_at}  — GitHub projesi (yıldız sayısını repo sayfasından al)
    - `keys` {keys:[[tuş, at]], result}  — kısayollar
    - `photo` {path, pan, chip}
+   - `shot` {path, frame: "browser"|"phone"|"plain", url, focus:[fx,fy], zoom (1.0–1.7), hl:[[x,y,w,h,at]] (görsel oranları 0–1), chip, credit}  — GERÇEK ekran görüntüsü cihaz çerçevesinde (yatay görsel telefona konmaz, otomatik browser olur)
    - `comment_cta` {keyword:"LİSTE", type_at:"liste", dm_at:"mesajla", dm_text, link:"LISTE.md"}  — etkileşim videosu sonu
    - `sonra_cta` {more_at, save_at, cat_at, category}  — YALNIZ 19:00 videosunun son sahnesi (13:00 videosu `big` + pose `wave` ile biter; etkileşim videosu `comment_cta` ile)
    Her 1.5–3 sn'de bir şey değişsin (yeni kart, satır, tik). Yeni ihtiyaç olursa engine2.py'ye aynı stilde Beat ekle (renk sabitleri RB/INK/WHITE, `card`, `pxbox`, `pill`, her olaya bir sfx) ve repoya geri yaz.
