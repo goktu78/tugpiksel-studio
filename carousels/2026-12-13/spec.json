@@ -1,0 +1,116 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "YAPAY ZEKÂ",
+   "title": "ChatGPT'ye para vermeden işini yarıya indiren 6 ücretsiz site",
+   "hl": "6 ücretsiz site",
+   "sub": "Ödev, sunum, araştırma, şema. Hepsinin bedava planı var.",
+   "pose": "point",
+   "size": 80
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "name": "Gemini Notebook",
+   "tag": "eski adı NotebookLM · ücretsiz · web",
+   "what": "PDF, YouTube videosu ya da siteden cevap verir, konuyu podcast gibi anlatır.",
+   "steps": [
+    "Yeni not defteri aç, Add sources ile PDF ya da link ekle",
+    "Sorunu sor: cevap sadece senin kaynaklarından gelir",
+    "Studio > Audio Overview: sesli özet"
+   ],
+   "pro": "Ayarlar'dan çıktı dilini Türkçe yap, sesli özet de Türkçe gelsin.",
+   "url": "notebooklm.google"
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "name": "Google AI Studio",
+   "tag": "ücretsiz · web · abonelik yok",
+   "what": "Gemini modellerini abonelik olmadan kullan, kalıcı talimatla kendi asistanını kur.",
+   "steps": [
+    "Google hesabınla siteye gir",
+    "Run settings > System Instructions'a talimatını yaz",
+    "Mesajını yaz, Run'a bas"
+   ],
+   "pro": "Ücretsiz kullanımda verilerin ürün geliştirmede kullanılabilir. Gizli belge yükleme.",
+   "url": "aistudio.google.com"
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "name": "Perplexity",
+   "tag": "ücretsiz plan · günde 3 Pro arama",
+   "what": "Sorunu internette arar, cevabı numaralı kaynaklarla verir. Her iddiayı tıklayıp kontrol edersin.",
+   "steps": [
+    "perplexity.ai'ye sorunu yaz",
+    "Cevaptaki numaralara tıkla, kaynağı aç",
+    "Zor sorular için Pro Search'ü seç"
+   ],
+   "url": "perplexity.ai",
+   "pro": "Ücretsiz planda ayda 1 Research sorgusu var, uzun araştırmaya sakla."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "name": "Gamma",
+   "tag": "400 kredi hediye · Türkçe arayüz",
+   "what": "Bir konudan ya da kendi metninden dakikalar içinde sunum çıkarır. PowerPoint ve PDF indirirsin.",
+   "steps": [
+    "Create New AI > Paste'i seç",
+    "Metnini yapıştır, bölümler arasına --- koy",
+    "'Preserve this exact text' ile cümlelerin aynen kalsın"
+   ],
+   "pro": "Ücretsiz krediler yenilenmez. Metni önce hazırla, krediyi deneme yanılmaya harcama.",
+   "url": "gamma.app"
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "name": "Napkin AI",
+   "tag": "ücretsiz · haftada 500 kredi",
+   "what": "Yazdığın metni diyagrama, akış şemasına, infografiğe çevirir. Sunum ve ödev için hazır görsel.",
+   "steps": [
+    "Metnini Napkin'e yapıştır",
+    "Paragrafın yanındaki mavi Generate Visual'a tıkla",
+    "Görseli seç, PNG ya da PDF indir"
+   ],
+   "pro": "Ücretsiz planda PNG ve PDF indirme sınırsız, yalnızca görselde Napkin logosu olur.",
+   "url": "napkin.ai"
+  },
+  {
+   "type": "item",
+   "n": 6,
+   "name": "Claude",
+   "tag": "ücretsiz plan · web, masaüstü, mobil",
+   "what": "Uzun metin yazar, PDF ve tablo analiz eder, web'de arar. Ücretsiz planda 5 projeye kadar.",
+   "steps": [
+    "claude.ai'ye gir",
+    "Sol alttaki + ile dosyanı yükle",
+    "Sorunu yaz; sürekli iş için Proje aç"
+   ],
+   "pro": "Ücretsiz kullanım hakkı 5 saatte bir yenilenir. Uzun işi tek mesajda topla.",
+   "url": "claude.ai"
+  },
+  {
+   "type": "end",
+   "title": "Kaydet, lazım olacak",
+   "hl": "Kaydet",
+   "rows": [
+    [
+     "Kaydet",
+     "Ödev haftası geldiğinde aç"
+    ],
+    [
+     "Takip et",
+     "Her gün az bilinen bir araç"
+    ],
+    [
+     "LİSTE yaz",
+     "Önceki listeler DM'den gelsin"
+    ]
+   ]
+  }
+ ]
+}

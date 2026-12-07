@@ -100,14 +100,14 @@ for k, s in enumerate(spec['slides']):
                 d.text((x + (w - V.tw(kk, fk)) / 2, ky + 30), kk, font=fk, fill=V.WHITE); x += w
                 if i < len(keys) - 1: fp = V.F(V.BLACK, 60); d.text((x + (gap - V.tw('+', fp)) / 2, ky + 30), '+', font=fp, fill=V.GRAY); x += gap
             y = ky + 170
-        elif s.get('pro') and free > 160:
+        elif s.get('pro') and free >= 90 + len(V.wrap(s['pro'], V.F(V.MED, 38), 800)) * 52:
             fp = V.F(V.MED, 38); ls = V.wrap(s['pro'], fp, 800); hh = 90 + len(ls) * 52; py = y + max(0, (free - hh) / 2)
             V.card(im, (70, py, 1010, py + hh), 30, fill=V.RB_XL, sh=False); d = ImageDraw.Draw(im)
             d.text((110, py + 24), 'İPUCU', font=V.M(26, 'ExtraBold'), fill=V.RB)
             for i, ln in enumerate(ls): d.text((110, py + 66 + i * 52), ln, font=fp, fill=V.INK)
             y = py + hh + 20
-        if s.get('url'):
-            fu = V.M(28, 'Medium'); d.text((70, min(y, H - 150)), '↗ ' + s['url'], font=fu, fill=V.GRAY)
+        if s.get('url') and y <= H - 140:
+            fu = V.M(28, 'Medium'); d.text((70, y), '↗ ' + s['url'], font=fu, fill=V.GRAY)
     elif t == 'tip':
         f = V.F(V.HEAVY, 34); w = V.tw(s.get('kicker', 'DİKKAT'), f) + 48
         V.pxbox(d, (70, 150, 70 + w, 214), fill=V.INK2, step=8); d.text((94, 160), s.get('kicker', 'DİKKAT'), font=f, fill=V.WHITE)
