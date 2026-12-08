@@ -9,3 +9,6 @@ Her gönderi için bir satır: tarih | saat | kanal | konu | kanca cümlesi | ka
 - 2026-12-13 | 12:30 | IG | Carousel: ücretsiz yapay zekâ siteleri (Gemini Notebook, AI Studio, Perplexity, Gamma, Napkin, Claude) | "ChatGPT'ye para vermeden işini yarıya indiren 6 ücretsiz site" | #4 Yerine Geçen | - | carousel 8 slayt · Buffer 6b166af866486dea50b6140b · carousels/2026-12-13
 - 2026-12-07 | 13:25 | TT/IG/YT | 5 site | "Bilgisayarına program kurmana gerek bırakmayan 5 site" | #11 Favorili Liste | - | reel v2
 - 2026-12-07 | 19:00 | TT/IG/YT | Win + V | "Ctrl + V'nin bir büyük kardeşi var ve kimse bundan bahsetmiyor" | #3 Kimse Söylemiyor | - | reel v2
+- 2026-12-08 | 13:00 | TT/IG/YT | Claude 3 skill (anthropics/skills) | "Claude'un illegal özelliklerini kullanıyormuşsun gibi hissettiren üç skill." | #26 Üstünlük (liste kancası) | 80 | reel v2
+- 2026-12-08 | 19:00 | TT/IG/YT | Android animasyon ölçeği | "Android telefonun yavaş değil, onu iki kat hızlı gösteren gizli ayarı hiç açmadın." | #7 Yanlış Yol, Doğru Yol | 84 | reel v2
+- 2026-12-08 | 20:30 | IG | ATLANDI (kredi koruması) | - | - | - | -

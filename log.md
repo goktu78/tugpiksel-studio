@@ -9,3 +9,6 @@
 | 2026-12-07 | 2026-12-07-1.mp4 | Program kurmana gerek bırakmayan 5 site: Squoosh, Excalidraw, iLovePDF, Remove.bg, Wormhole (10 GB, E2E, 24 saat) | Teknoloji | — | TT/IG/YT 13:25 (günlük görev üretmedi, elle) |
 | 2026-12-07 | 2026-12-07-2.mp4 | Win + V pano geçmişi (son 25 öğe, sabitleme) | Yap | — | TT/IG/YT 19:00 |
 | 2026-12-07 | 2026-12-07-e.mp4 | ETKİLEŞİM (sadece IG, ÖNCEDEN HAZIRLANDI 6 Aralık): Claude'a ses dinletme — audio-transcriber skill'i, yoruma LİSTE | — | Myotus "Microphones in SPNN Podcast studio-01" CC BY 4.0 | IG 20:30 (zamanlandı) · LISTE bölümü: plan/2026-12-07-liste.md |
+| 2026-12-08 | 2026-12-08-1.mp4 | Claude'un illegal özellikleri gibi 3 skill: skill-creator, canvas-design, webapp-testing (anthropics/skills, Apache 2.0, ücretsiz) | — (13:00, sonra yok) | gerçek görsel bulunamadı (depoda ekran görüntüsü yok); temsili kartlar | TT 6b17c1273f1118fb37a8abcb · IG 6b17c128f946cb349cbe8b72 · YT 6b17c13c3a424db25f2386d5 (13:00) |
+| 2026-12-08 | 2026-12-08-2.mp4 | Android animasyon ölçekleri 0,5x (Derleme numarası 7 kez → Geliştirici seçenekleri) | Yap | gerçek görsel bulunamadı (Wikimedia erişilemedi); temsili kartlar | TT 6b17c13d3f1118fb37a8b797 · IG 6b17c13df946cb349cbe9824 · YT 6b17c13e3c2ea77645f6b42d (19:00) |
+| 2026-12-08 | — | ETKİLEŞİM ATLANDI: ElevenLabs kredi koruması (kalan 13.704 < 14,4 gün × 1.350) | — | — | — |
