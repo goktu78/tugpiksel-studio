@@ -1,0 +1,12 @@
+{"audio":"voice.mp3","script":"script.txt","topic":"Android animasyon ayarı","tail":2.0,
+ "keywords":["Android"],
+ "beats":[
+  {"at":"^","type":"big","pose":"shrug","lines":[["Telefonun",null],["yavaş değil","hl"]],"hl_at":"değil,","sub":"Android · gizli ayar"},
+  {"at":"Sebebi","type":"checklist","pose":"shrug","title":"Her dokunuşta beklediğin şey","items":[["Uygulama açılış animasyonu","açılışta","1x"],["Ekran geçiş animasyonu","geçişte","1x"],["Sen bekliyorsun","bekliyorsun.","her gün"]]},
+  {"at":"Peki","type":"big","pose":"fists","lines":[["Peki nasıl",null],["kısaltırsın?","hl"]],"hl_at":"kısaltırsın?","sub":"30 saniyelik ayar"},
+  {"at":"Ayarlar,","type":"checklist","pose":"point","title":"Ayarlar yolu","items":[["Ayarlar","Ayarlar,","1"],["Telefon hakkında","Telefon","2"],["Derleme numarasına 7 kez dokun","Derleme","7×"]]},
+  {"at":"Geliştirici","type":"big","pose":"thumbs","lines":[["Geliştirici",null],["seçenekleri","hl"],["açıldı",null]],"hl_at":"seçenekleri","sub":"artık Ayarlar menüsünde"},
+  {"at":"İçindeki","type":"checklist","pose":"point","title":"Geliştirici seçenekleri","items":[["Pencere animasyonu ölçeği","animasyon","0,5x"],["Geçiş animasyonu ölçeği","sıfır","0,5x"],["Animatör süre ölçeği","çek.","0,5x"]]},
+  {"at":"Uygulamalar","type":"big","pose":"thumbs","lines":[["Anında",null],["açılıyor gibi","hl"]],"hl_at":"açılıyormuş","sub":"beğenmezsen 1x'e geri al"},
+  {"at":"Hemen","type":"sonra_cta","pose":"wave","more_at":"videoyu","save_at":"Sonra'ya","cat_at":"kategorilesin.","category":"Yap"}
+ ]}

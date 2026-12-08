@@ -1,0 +1,141 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "topic": "Claude için 3 skill",
+ "tail": 2.0,
+ "keywords": [
+  "Creator.",
+  "Design.",
+  "Testing."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "big",
+   "pose": "fists",
+   "lines": [
+    [
+     "Claude'un",
+     null
+    ],
+    [
+     "illegal",
+     "hl"
+    ],
+    [
+     "özellikleri gibi",
+     null
+    ]
+   ],
+   "hl_at": "illegal",
+   "sub": "3 resmi skill · ücretsiz"
+  },
+  {
+   "at": "Bir:",
+   "type": "chat",
+   "pose": "point",
+   "title": "Claude · skill-creator",
+   "msgs": [
+    {
+     "from": "me",
+     "text": "Her pazartesi satış raporunu şöyle hazırlıyorum: …",
+     "at": "işi"
+    },
+    {
+     "from": "ai",
+     "text": "Bunu bir skill yaptım: haftalik-rapor. Artık tek cümle yeter.",
+     "at": "yeni"
+    }
+   ]
+  },
+  {
+   "at": "İki:",
+   "type": "checklist",
+   "pose": "thumbs",
+   "title": "canvas-design",
+   "items": [
+    [
+     "Konser afişi",
+     "poster",
+     ".png"
+    ],
+    [
+     "Kafe menüsü",
+     "afiş",
+     ".pdf"
+    ],
+    [
+     "Baskıya hazır tasarım",
+     "baskıya",
+     "A4 / A3"
+    ]
+   ]
+  },
+  {
+   "at": "Üç:",
+   "type": "browser",
+   "pose": "point",
+   "url": "localhost:3000",
+   "type_at": "Testing.",
+   "title": "webapp-testing",
+   "lines": [
+    [
+     "Siteyi gerçek tarayıcıda açar, tıklar",
+     "tarayıcıda"
+    ],
+    [
+     "Her adımda ekran görüntüsü alır",
+     "ekran"
+    ],
+    [
+     "Hata: Gönder düğmesi çalışmıyor",
+     "buluyor."
+    ]
+   ]
+  },
+  {
+   "at": "Üçü",
+   "type": "terminal",
+   "pose": "point",
+   "cmd": "/plugin marketplace add anthropics/skills",
+   "type_at": "Üçü",
+   "cps": 40,
+   "out": [
+    [
+     "example-skills kuruldu",
+     "resmi"
+    ],
+    [
+     "skill-creator",
+     "deposunda"
+    ],
+    [
+     "canvas-design",
+     "ve"
+    ],
+    [
+     "webapp-testing",
+     "ücretsiz."
+    ]
+   ],
+   "badge": "resmi depo"
+  },
+  {
+   "at": "Kaydet,",
+   "type": "big",
+   "pose": "wave",
+   "lines": [
+    [
+     "Kaydet,",
+     null
+    ],
+    [
+     "lazım olacak",
+     "hl"
+    ]
+   ],
+   "hl_at": "lazım",
+   "sub": "github.com/anthropics/skills"
+  }
+ ]
+}

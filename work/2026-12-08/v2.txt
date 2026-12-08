@@ -1,0 +1,8 @@
+Android telefonun yavaş değil, onu iki kat hızlı gösteren gizli ayarı hiç açmadın.
+Sebebi şu: her açılışta ve geçişte animasyonu bekliyorsun.
+Peki nasıl kısaltırsın?
+Ayarlar, Telefon hakkında, Derleme numarasına yedi kez dokun.
+Geliştirici seçenekleri açılır.
+İçindeki üç animasyon ölçeğini sıfır virgül beşe çek.
+Uygulamalar anında açılıyormuş gibi hissettirir.
+Hemen dene. Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin.

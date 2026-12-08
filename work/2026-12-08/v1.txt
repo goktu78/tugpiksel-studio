@@ -1,0 +1,9 @@
+Claude'un illegal özelliklerini kullanıyormuşsun gibi hissettiren üç skill.
+Bir: Skill Creator.
+Her gün yaptığın işi anlat, Claude o iş için kendine yeni bir skill yazsın.
+İki: Canvas Design.
+Poster ya da afiş iste, baskıya hazır dosya olarak tasarlasın.
+Üç: Webapp Testing.
+Yaptığın siteyi gerçek bir tarayıcıda açıp tıklıyor, hataları ekran görüntüsüyle buluyor.
+Üçü de Anthropic'in resmi deposunda ve ücretsiz.
+Kaydet, lazım olacak.
