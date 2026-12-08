@@ -1,0 +1,225 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "topic": "3 bedava program",
+ "tail": 1.8,
+ "keywords": [
+  "Upscayl.",
+  "LocalSend.",
+  "QuickLook."
+ ],
+ "music_db": -22,
+ "beats": [
+  {
+   "at": "^",
+   "type": "montage",
+   "every": 0.62,
+   "badge": "3",
+   "title": "BEDAVA PROGRAM",
+   "items": [
+    {
+     "path": "upscayl/after.webp",
+     "fit": "cover"
+    },
+    {
+     "path": "localsend/9.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "path": "ql/02.png",
+     "fit": "window"
+    },
+    {
+     "path": "upscayl/1.png",
+     "fit": "window"
+    },
+    {
+     "path": "localsend/10.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "path": "ql/01.png",
+     "fit": "window"
+    }
+   ]
+  },
+  {
+   "at": "Bir: Upscayl.",
+   "type": "compare",
+   "before": "upscayl/before.webp",
+   "after": "upscayl/after.webp",
+   "wipe_at": "yapay",
+   "wipe_dur": 1.9,
+   "labels": [
+    "ÖNCESİ · 200 px",
+    "SONRASI · 800 px"
+   ],
+   "chip": "Upscayl",
+   "sub": "ücretsiz · Windows · Mac · Linux",
+   "chip_at": "Upscayl.",
+   "credit": "Görsel: upscayl/upscayl (GitHub, AGPL-3.0)"
+  },
+  {
+   "at": "hem",
+   "type": "broll",
+   "chip": "Upscayl",
+   "sub": "internetsiz, kendi bilgisayarında",
+   "credit": "Görsel: upscayl/upscayl (GitHub, AGPL-3.0)",
+   "shots": [
+    {
+     "path": "upscayl/1.png",
+     "fit": "window",
+     "chrome": false,
+     "focus": [
+      0.13,
+      0.62
+     ],
+     "zoom": [
+      1.3,
+      1.65
+     ],
+     "cursor": [
+      [
+       0.085,
+       0.343,
+       "hem",
+       true
+      ],
+      [
+       0.07,
+       0.872,
+       "içinde.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki:",
+   "type": "broll",
+   "chip": "LocalSend",
+   "sub": "ücretsiz · iPhone · Android · Windows · Mac",
+   "chip_at": "LocalSend.",
+   "credit": "Görsel: localsend/localsend (GitHub, Apache-2.0)",
+   "shots": [
+    {
+     "path": "localsend/9.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.45,
+       0.68,
+       "kablosuz",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "localsend/10.png",
+     "at": "AirDrop",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.73,
+       0.575,
+       "cihazda",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç:",
+   "type": "broll",
+   "chip": "QuickLook",
+   "sub": "ücretsiz · Windows · Microsoft Store",
+   "chip_at": "Kuikluk.",
+   "credit": "Görsel: QL-Win/QuickLook (GitHub, GPL-3.0)",
+   "shots": [
+    {
+     "path": "ql/01.png",
+     "fit": "window",
+     "chrome": false,
+     "focus": [
+      0.62,
+      0.62
+     ],
+     "zoom": [
+      1.15,
+      1.4
+     ],
+     "keys": [
+      [
+       "Boşluk",
+       "boşluk"
+      ]
+     ]
+    },
+    {
+     "path": "ql/02.png",
+     "at": "açmadan",
+     "fit": "window",
+     "chrome": false,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.05,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üçü",
+   "type": "collage",
+   "pose": "wave",
+   "items": [
+    "upscayl/1.png",
+    "localsend/9.png",
+    "ql/02.png"
+   ],
+   "lines": [
+    [
+     "Üçü de",
+     null
+    ],
+    [
+     "ücretsiz",
+     "hl"
+    ]
+   ],
+   "hl_at": "ücretsiz.",
+   "sub": "Kaydet, lazım olacak"
+  }
+ ]
+}

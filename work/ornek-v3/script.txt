@@ -1,0 +1,5 @@
+Bu üç bedava programı kurduğunda, bir daha silmek istemeyeceksin.
+Bir: Upscayl. Bulanık bir fotoğrafı yapay zekâyla dört kat büyütüp netleştiriyor, hem de bilgisayarının içinde.
+İki: LocalSend. Telefondan bilgisayara kablosuz dosya gönder. AirDrop gibi, ama her cihazda çalışıyor.
+Üç: QuickLook. Windows'ta bir dosyayı seç, boşluk tuşuna bas, açmadan önizle.
+Üçü de açık kaynak ve tamamen ücretsiz. Kaydet, lazım olacak.
