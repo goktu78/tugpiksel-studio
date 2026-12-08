@@ -11,4 +11,4 @@ Her gönderi için bir satır: tarih | saat | kanal | konu | kanca cümlesi | ka
 - 2026-12-07 | 19:00 | TT/IG/YT | Win + V | "Ctrl + V'nin bir büyük kardeşi var ve kimse bundan bahsetmiyor" | #3 Kimse Söylemiyor | - | reel v2
 - 2026-12-08 | 13:00 | TT/IG/YT | Claude 3 skill (anthropics/skills) | "Claude'un illegal özelliklerini kullanıyormuşsun gibi hissettiren üç skill." | #26 Üstünlük (liste kancası) | 80 | reel v2
 - 2026-12-08 | 19:00 | TT/IG/YT | Android animasyon ölçeği | "Android telefonun yavaş değil, onu iki kat hızlı gösteren gizli ayarı hiç açmadın." | #7 Yanlış Yol, Doğru Yol | 84 | reel v2
-- 2026-12-08 | 20:30 | IG | ATLANDI (kredi koruması) | - | - | - | -
+- 2026-12-08 | 20:30 | IG | 5 gizlilik ayarı | "Telefonunda bu beş ayarı açık bırakma, kimse sana söylemiyor." | #2 Olumsuz Emir | 86 | reel etkileşim (v2)

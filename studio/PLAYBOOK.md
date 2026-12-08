@@ -26,8 +26,10 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 - Diğer video: yanlış inanç / "bunu bilmiyordun" / sonuç-önce kancası. ig-reel'in 26 formülünden seç; aynı formülü üst üste kullanma (instagram/log.md).
 - "İllegal", "yasak" gibi kelimeler sadece abartı; içerik yasal ve güvenli olmalı.
 
-## ElevenLabs kredi koruması
-- Günde ~1.350 kredi (2 normal ~500 + etkileşim ~350). Her gün başta account_get_usage: kalan kredi < (sıfırlamaya kalan gün × 1.350) ise o gün etkileşim videosunu ATLA (normal videolar öncelikli) ve raporda söyle. Kalan kredi bir normal videoya yetmiyorsa video üretme, raporda yükseltme linkini (subscription_url) ver.
+## ElevenLabs kredisi (koruma YOK — Göktuğ 8 Aralık'ta istedi)
+- Her gün ÜÇ videoyu da (13:00, 19:00, 20:30 etkileşim) ŞARTSIZ üret; kredi yüzünden hiçbir videoyu atlama. Günlük harcama ~1.300 (normal video ~430–600, etkileşim ~350).
+- Başta ve sonda account_get_usage. Kalan kredi 4.000'in altına düştüyse (≈3 günlük üretim) ya da sıfırlamadan önce bitecekse: bildirimin ilk cümlesi ve raporun ilk satırı "⚠️ ElevenLabs kredisi bitmek üzere: kalan X, ~N gün yeter (sıfırlama <tarih>)" + subscription_url.
+- Kredi bir videoya yetmeyecek kadar azsa üretebildiğini üret (öncelik 13:00 → 19:00 → 20:30), üretilemeyen slot için "⚠️ <slot> üretilemedi: ElevenLabs kredisi bitti" yaz.
 
 ## Sabitler
 - ElevenLabs ses: `Göktuğ` — voice_id `QS6dpDGyikBW7Tj1qltx`, model `eleven_v4`, generations_count 1. Tek seslendirme ≈ 500–600 kredi (günde 2); görsel/video ÜRETME (kredi yetmez).

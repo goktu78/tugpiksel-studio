@@ -1,0 +1,7 @@
+{"audio":"voice.mp3","script":"script.txt","topic":"Kapatman gereken 5 ayar","tail":1.8,
+ "keywords":["LİSTE"],
+ "beats":[
+  {"at":"^","type":"big","pose":"shrug","lines":[["Bu 5 ayarı",null],["açık bırakma","hl"]],"hl_at":"bırakma,","sub":"iPhone + Android"},
+  {"at":"Uygulama","type":"checklist","pose":"point","title":"Kapat","items":[["Uygulama takibi","Uygulama","takip"],["Kesin konum","Kesin","konum"],["Kilitte bildirim içeriği","Kilit","kilit"],["Wi-Fi'ye otomatik katılma","Wi-Fi","wi-fi"],["Fotoğraftaki konum","Fotoğraflardaki","foto"]]},
+  {"at":"yoruma","type":"comment_cta","pose":"wave","keyword":"LİSTE","type_at":"LİSTE","dm_at":"mesajla","dm_text":"5 ayarın yolu burada","link":"LISTE.md"}
+ ]}
