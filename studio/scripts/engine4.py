@@ -204,9 +204,14 @@ class End(Beat):
             sh, o = soft_shadow(c.size[0], c.size[1], 20, 110, 24); blit(A, sh, x - o, y - o, alpha=clamp(q * 2)); blit(A, c, x, y, alpha=clamp(q * 2))
         u = eo((t - s.ha) / .3)
         if u > 0:
-            f = F(BLACK, 120); txt = s.b.get('word', 'ÜCRETSİZ'); w = tw(txt, f)
-            B = Image.new('RGBA', (int(w) + 120, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(B)
-            pxbox(d, (20, 20, w + 100, 200), fill=RB, step=12); d.text((60, 36), txt, font=f, fill=WHITE)
+            txt = s.b.get('word', 'ÜCRETSİZ'); fs_ = 120
+            while tw(txt, F(BLACK, fs_)) > CW - 200 and fs_ > 50: fs_ -= 4
+            f = F(BLACK, fs_); w = tw(txt, f)
+            hh = int(fs_ * 1.5); B = Image.new('RGBA', (int(w) + 120, hh + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(B)
+            pxbox(d, (20, 20, w + 100, hh + 20), fill=RB, step=12); d.text((60, 20 + (hh - fs_ * 1.2) / 2), txt, font=f, fill=WHITE)
+            if s.b.get('sub'):
+                fsub = F(BOLD, 40); sb = s.b['sub']; dd = ImageDraw.Draw(A)
+                dd.text(((CW - tw(sb, fsub)) / 2, 790), sb, font=fsub, fill=WHITE)
             blit(A, B, CW / 2, 690, scale=.7 + .3 * back(clamp((t - s.ha) / .35), 2), alpha=u, center=True)
         return A
 

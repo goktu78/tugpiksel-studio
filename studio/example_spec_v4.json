@@ -1,0 +1,183 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "Upscayl.",
+  "LocalSend.",
+  "QuickLook."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "upscayl/after.webp",
+   "items": [
+    "localsend/9.png",
+    "ql/02.png",
+    "upscayl/1.png"
+   ]
+  },
+  {
+   "at": "Bir: Upscayl.",
+   "type": "compare",
+   "pose": "point",
+   "before": "upscayl/before.webp",
+   "after": "upscayl/after.webp",
+   "wipe_at": "yapay",
+   "wipe_dur": 1.9,
+   "labels": [
+    "ÖNCESİ",
+    "SONRASI"
+   ],
+   "label": "1 · Upscayl",
+   "label_at": "Upscayl.",
+   "credit": "upscayl/upscayl · GitHub"
+  },
+  {
+   "at": "hem",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "1 · Upscayl",
+   "credit": "upscayl/upscayl · GitHub",
+   "shots": [
+    {
+     "path": "upscayl/1.png",
+     "fit": "window",
+     "focus": [
+      0.2,
+      0.58
+     ],
+     "zoom": [
+      1.08,
+      1.32
+     ],
+     "cursor": [
+      [
+       0.085,
+       0.343,
+       "hem",
+       true
+      ],
+      [
+       0.07,
+       0.872,
+       "içinde.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki:",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · LocalSend",
+   "label_at": "LocalSend.",
+   "credit": "localsend/localsend · GitHub",
+   "shots": [
+    {
+     "path": "localsend/9.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.45,
+       0.68,
+       "kablosuz",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "localsend/10.png",
+     "at": "AirDrop",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.46
+     ],
+     "zoom": [
+      1.02,
+      1.1
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.73,
+       0.575,
+       "cihazda",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç:",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · QuickLook",
+   "label_at": "QuickLook.",
+   "credit": "QL-Win/QuickLook · GitHub",
+   "shots": [
+    {
+     "path": "ql/01.png",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "zoom": [
+      1.1,
+      1.35
+     ],
+     "keys": [
+      [
+       "Boşluk",
+       "boşluk"
+      ]
+     ]
+    },
+    {
+     "path": "ql/02.png",
+     "at": "açmadan",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üçü",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "upscayl/1.png",
+    "localsend/9.png",
+    "ql/02.png"
+   ],
+   "bg": "upscayl/after.webp",
+   "word": "ÜCRETSİZ",
+   "hl_at": "ücretsiz."
+  }
+ ],
+ "_doc": "engine4 örnek spec'i (9 Aralık 13:00 videosu). Görsel yolları spec dosyasına göre. beats: hook | compare | broll | end. end.word: 13:00 'ÜCRETSİZ' gibi tek vurgu; 19:00 \"SONRA'YA KAYDET\" + sub; etkileşim 'YORUMA “LİSTE” YAZ' + sub 'Tam listeyi DM'den göndereyim'."
+}

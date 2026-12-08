@@ -4,14 +4,37 @@ Her gün 2 normal video + 1 etkileşim videosu (sadece Instagram), iki günde bi
 kodla çizilmiş arayüz kartları (sohbet, terminal, tarayıcı, liste) oynar; stil v2 = kraliyet mavisi, açık zemin, piksel motif. Ses, Göktuğ'un ElevenLabs klonu. Videolar 13:00 ve 19:00'da
 tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
 
+## STİL v4 — ŞU AN GEÇERLİ VİDEO STİLİ (8 Aralık, Göktuğ: "müthiş, aynen öyle")
+Bütün videolar (13:00, 19:00, 20:30 etkileşim) `studio/scripts/engine4.py` ile render edilir. engine2 ve engine3 KULLANILMAZ; aşağıdaki "STİL v2" sahne tipleri (chat, checklist, terminal, keys, browser kartları…) artık yok.
+- Düzen sade ve sabit: üstte TEK büyük görsel kartı (gerçek ekran görüntüsü), ortada BÜYÜK koyu altyazı (2–3 kelime, söylenen kelime mavi kutuda), altta Göktuğ'un avatarı HER SAHNEDE. Konu etiketi, ilerleme kareleri, rozetler, uzun alt bilgi YOK; her sahnede yalnız küçük etiket ("1 · Upscayl") ve köşede kaynak ("owner/repo · GitHub").
+- GÖRSELLER YALNIZ GERÇEK: tanıtılan aracın resmi GitHub deposundaki README/ekran görüntüleri (scripts/shots.py) ya da Wikimedia. Kodla çizilmiş sahte arayüz kartı YOK. Bu yüzden KONU SEÇERKEN gerçek görseli bulunan araçları seç; gerçek görseli olmayan konu (ör. yalnız bir telefon ayarı) videoya uygun değil, yerine başka konu seç ya da o konuyu carousel/LISTE'ye bırak.
+- Sahneler (spec örneği `studio/example_spec_v4.json`):
+  - `hook` {items: 3 gerçek görsel, bg} — giriş: gerçek ekranlar canlı bulanık zemin üstünde yelpaze gibi açılır (pose fists).
+  - `compare` {before, after, wipe_at, labels, label, credit} — önce/sonra kaydırma (gerçek önce/sonra görseli varsa, ör. büyütme, arka plan silme).
+  - `broll` {shots:[{path, at, fit: window|cover, focus, zoom:[z0,z1], cursor:[[fx,fy,"kelime",true]], touch:true (telefon), keys:[["Boşluk","kelime"]]}], label, label_at, credit} — gerçek ekranda yavaş yakınlaşma, imleç tıklaması / telefonda dokunma / tuş basma. Hedef koordinatları görselin üstüne ızgara çizip BAKARAK bul.
+  - `end` {items: 3 gerçek görsel, word, sub, hl_at, pose wave} — 13:00: word "ÜCRETSİZ" gibi tek vurgu; 19:00: word "SONRA'YA KAYDET", sub "Otomatik kategorilesin"; etkileşim: word "YORUMA “LİSTE” YAZ", sub "Tam listeyi DM'den göndereyim".
+- Kullanım: `cd studio && STUDIO=$PWD python3 scripts/engine4.py work/<x>/spec.json work/<x>/out.mp4` (önce `PREVIEW=1.0,6.0,...` ile karelere bak). Spec'teki görsel yolları spec dosyasına göre. `at` için çok kelimeli çapa kullan (ör. "Bir: Upscayl.") ki kancadaki aynı kelimeyle karışmasın; çapa kelimesi ALTYAZI metnindeki yazımla olmalı (seslendirme yazımı değil).
+- Ses otomatik: sfx/pro (gerçek tıklama + tasarım efektleri) + konuşmada kısılan lo-fi altlık + -14 LUFS. Ses efekti/müzik için yeniden kredi harcama.
+- Kapak: scripts/cover.py (image = videodaki gerçek ekran görüntüsü), sonra --embed.
+
+## CAROUSEL v4 — İKİ GÜNDE BİR (8 Aralık, Göktuğ: argunbadur "10 GitHub reposu" gönderisi gibi, bizim şablonumuzla)
+- Günler: 9 Aralık 2026'dan başlayarak iki günde bir (9, 11, 13, 15, 17 …; (tarih − 2026-12-09) gün sayısı çift ise carousel günü), Instagram 12:30, type post. Üretimi GÜNLÜK GÖREV yapar (haftalık görev yalnız konuyu planlar).
+- Şablon: `STUDIO=$PWD python3 scripts/carousel4.py SPEC.json OUTDIR` (1080x1350, koyu lacivert + kraliyet mavisi parıltı, Anton başlık). Örnek: `carousels/2026-12-09/spec.json`.
+  - Kapak: üstte maddelerin gerçek ekran görüntüleri yelpaze, ortada Göktuğ'un avatar rozeti, altta büyük BÜYÜK HARF kanca (son 1–2 satır mavi), "YANA KAYDIR ›".
+  - Madde slaytı: "1." mavi rozet + ADI, mavi meta satırı ("NOTION YERİNE · ÜCRETSİZ · WIN · MAC"), 1–2 cümle somut açıklama, altında README çerçevesinde aracın GERÇEK ekran görüntüsü (sekmeler: README · owner/repo · lisans).
+  - Son slayt: "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?" + mavi "YORUMA “LİSTE” YAZ" + "HEPSİNİ DM'DEN GÖNDEREYİM." + özet kutusu.
+- Konu: tercihen GitHub repo listesi (5–6 madde) — gerçek görseli olan, ortalama kullanıcının kurabileceği araçlar (sunucu kurulumu isteyenleri alma). Her madde resmi README'den doğrulanır; spec'e `url` (resmi link) yazılır (LISTE.md bölümü buradan). Son 14 günün video/carousel konularını tekrar etme.
+- Buffer: Instagram 6b153d125ead0a865d307027, type post, shouldShareToFeed true, isAiGenerated false, her görsele altText; açıklama ig-caption + ig-human, sonunda "👇 Yoruma LİSTE yaz, … DM'den göndereyim." + görsel kredisi + en fazla 5 hashtag.
+- O güne eski şablonla (spec.json'da "template": "carousel4" yok) zamanlanmış carousel varsa: v4 şablonuyla yeniden yap (görselleri gerçek olmayan maddeler varsa konuyu gerçek görselli bir GitHub listesiyle değiştir), eski dosyaları carousels/<tarih>/eski-v2/ altına taşı ve mevcut Buffer gönderisini edit_post ile yeni görseller + metinle güncelle (saat aynı kalır).
+
 ## Instagram skill'leri (HEPSİ bu sayfa için kullanılır — Göktuğ: "bu sayfa bizim için çok çok önemli")
 - Kalıcı dosyalar `instagram/` klasöründe: `voice.md` (kimlik, ton, temalar — ig-* skill'leri "voice.md" istediğinde bu), `log.md` (her gönderi + kanca formülü + skor), `swipe.md` (ig-viral), `plan/hafta-YYYY-WW.md` (ig-plan). Skill'ler `~/.claude/instagram/` dese de BU klasörü oku/yaz, sonunda push et. Soru sorma; cevaplar voice.md'de.
 - Günlük videolar: `ig-reel` (3 kanca yaz, hookscore ile puanla, en iyisini seç; senaryo + beat sheet), `ig-human` (senaryo ve açıklamadaki yapay zekâ kokusunu temizle), `ig-caption` (açıklama: "... devamı" kesiminden önce kanca, tek çağrı, en fazla 5 hashtag, arama kelimeleri). Haftalık plan dosyası varsa günün konusu/formatı ondan.
 - Story: `ig-story` + `ig-human`.
-- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → `ig-carousel` (haftada 3 carousel: çarşamba/cuma/pazar 12:30, CAROUSEL bölümü) → `ig-profile` önerileri raporda.
+- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → carousel KONULARINI planla (iki günde bir, CAROUSEL v4; üretimi günlük görev yapar) → `ig-profile` önerileri raporda.
 - Yorum/DM: CreatorFlow LİSTE DM'i otomatik. Göktuğ yorum ekran görüntüsü atarsa `ig-reply`; DM metni değişecekse `ig-dm`; başka hesaplara yorum için `ig-comment` (yalnız taslak, otomatik yorum YOK).
 
-## CAROUSEL (haftada 3: çarşamba, cuma, pazar 12:30 — Instagram) — haftalık görev üretir
+## (ESKİ, carousel.py — artık kullanılmıyor; yukarıdaki CAROUSEL v4 geçerli) CAROUSEL
 - Script: `STUDIO=$PWD python3 scripts/carousel.py SPEC OUTDIR` (1080x1350, v2 stili). Örnek: `example_carousel_v2.json`. Slayt tipleri: `cover` {kicker, title, hl, sub, pose}, `item` {n, name, tag, what, steps[], cmd, pro, url}, `tip` {kicker, title, hl, body, cmd, items[]}, `end` {title, hl, rows}.
 - KALİTE (Göktuğ: "reels kadar kaliteli, baştan savma bilgi YOK"):
   - Her `item` gerçek, doğrulanmış bir araç/özellik/skill: ad + tek cümlede NE işe yaradığı + 2–4 adımlık NASIL (gerçek menü adları, gerçek kısayol, gerçek komut). "Verimliliği artırır", "çok faydalı" gibi boş cümle yasak; her cümle somut bir şey söylesin.
@@ -63,7 +86,7 @@ tugpiksel Buffer hesabındaki TikTok + Instagram + YouTube kanallarına gider.
    - Kredi: `shot` sahnesinin `credit` alanına ve Instagram + YouTube açıklamasına "Görsel: <owner>/<repo> (GitHub, <lisans>)" ya da Wikimedia kredisi (credits.json'da hazır).
    - Etkileşim videosunda da mümkünse 1 gerçek görsel kullan (zorunlu değil).
 5. **Spec yaz** (`work/spec.json`, örnek: `example_spec_v2.json`). Alanlar: `audio`, `script`, `topic` (sol üst, kısa), `tail` 2.0, `keywords` (altyazıda mavi piksel kapsül olacak 1–3 kelime: araç adı, LİSTE…), `beats`.
-   **STİL v2 (Göktuğ onaylı kimlik — eski koyu/sarı engine.py KULLANILMAZ):** kraliyet mavisi (35,72,230) tek ana renk, açık zemin + ince ızgara, beyaz kartlar, piksel köşeli kapsüller/piksel süsler, altyazı ÜSTTE cümle düzeninde kelime kelime, sol üst konu kapsülü, sağ üst sahne ilerleme kareleri + @tugpiksel, alt ortada avatar POZLARI ile konuşur.
+   **(ESKİ STİL v2 — artık engine4/STİL v4 geçerli)** kraliyet mavisi (35,72,230) tek ana renk, açık zemin + ince ızgara, beyaz kartlar, piksel köşeli kapsüller/piksel süsler, altyazı ÜSTTE cümle düzeninde kelime kelime, sol üst konu kapsülü, sağ üst sahne ilerleme kareleri + @tugpiksel, alt ortada avatar POZLARI ile konuşur.
    Her sahnede `pose`: `point` (anlatırken/karta gösterirken, varsayılan), `shrug` (sorun/kanca), `fists` (büyük açıklama, "işte bu"), `thumbs` (sonuç/çıktı), `wave` (kapanış/CTA). Poz her sahnede değişebilir; aynı poz 2'den fazla sahne üst üste olmasın.
    Sahne tipleri (`at` = başladığı kelime, sırayla; `*_at` alanları kelime ya da sahne başından saniye):
    - `chat` {title, msgs:[{from:"me"|"ai", text|file, meta, at, bad}]}  — kanca: yapay zekâya sorulan, başaramadığı şey
