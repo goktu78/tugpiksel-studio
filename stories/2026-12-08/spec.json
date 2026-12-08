@@ -1,0 +1,5 @@
+{"frames":[
+ {"type":"cover","video":"../videos/2026-12-07-1.mp4","t":2.5,"tag":"KAÇIRDIYSAN","text":"Bu 5 iş için program kurmana gerek yok","hl":"gerek yok"},
+ {"type":"question","text":"Hâlâ hangi programa para veriyorsun?","hl":"para","sub":"Yanıtla, bedavasını bulup video yapayım.","pose":"point"},
+ {"type":"link","tag":"ÜCRETSİZ","text":"Dünkü üç videonun tam hali hazır","hl":"tam hali","sub":"Hangi videoya yazarsan yaz, DM'den gönderirim.","kind":"liste","items":["Program kurmadan 5 site","Win + V pano geçmişi","audio-transcriber skill'i"]}
+]}
