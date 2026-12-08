@@ -1,114 +1,103 @@
 {
- "slides": [
-  {
-   "type": "cover",
-   "kicker": "BEDAVA MUADİL",
-   "title": "Para vermeyi bırakacağın 6 bedava program",
-   "hl": "6 bedava",
-   "sub": "Photoshop, Premiere, Office, Acrobat… hepsinin ücretsizi var.",
-   "pose": "fists"
-  },
-  {
-   "type": "item",
-   "n": 1,
-   "name": "Photopea",
-   "tag": "Photoshop yerine · web · ücretsiz (reklamlı)",
-   "what": "Tarayıcıda çalışan Photoshop benzeri editör. PSD açar, katmanlarıyla kaydeder.",
-   "steps": [
-    "photopea.com'u aç, File > Open ile resmi yükle",
-    "Select > Remove BG: arka plan tek tıkla gider",
-    "File > Export As > PNG ile indir"
+ "cover": {
+  "shots": [
+   "penpot/2.png",
+   "joplin/2.png",
+   "AppFlowy/5.png"
+  ],
+  "bg": "penpot/2.png",
+  "pose": "fists",
+  "lines": [
+   [
+    "NOTION'A, FIGMA'YA, ACROBAT'A",
+    null
    ],
-   "pro": "Sayfa yüklendikten sonra internetsiz de çalışır, dosyan cihazında kalır.",
-   "url": "photopea.com"
-  },
-  {
-   "type": "item",
-   "n": 2,
-   "name": "DaVinci Resolve",
-   "tag": "Premiere yerine · Windows, Mac, Linux",
-   "what": "Kurgu, renk, efekt ve ses tek programda. Ücretsiz sürüm 4K 60 fps çıkarır.",
-   "steps": [
-    "Ücretsiz 'DaVinci Resolve'u indir (Studio değil)",
-    "Alttaki sekmeler: Media > Edit > Color > Fairlight > Deliver",
-    "Deliver'da Add to Render Queue, sonra Render All"
+   [
+    "HER AY PARA VERİYORSAN DUR.",
+    null
    ],
-   "pro": "Studio sürümü 295 dolar, tek sefer. Çoğu kişiye ücretsiz sürüm yeter.",
-   "url": "blackmagicdesign.com"
-  },
-  {
-   "type": "item",
-   "n": 3,
-   "name": "LibreOffice",
-   "tag": "Office yerine · Türkçe arayüz",
-   "what": "Word, Excel ve PowerPoint dosyalarını açan ücretsiz, açık kaynak ofis paketi.",
-   "steps": [
-    "Writer = Word, Calc = Excel, Impress = PowerPoint",
-    "Araçlar > Seçenekler > Yükle/Kaydet: varsayılanı Word biçimi yap",
-    "Dosya menüsünden tek tıkla PDF olarak dışa aktar"
+   [
+    "İŞTE GITHUB'DAKİ",
+    1
    ],
-   "cmd": "winget install -e --id TheDocumentFoundation.LibreOffice",
-   "url": "libreoffice.org"
-  },
-  {
-   "type": "item",
-   "n": 4,
-   "name": "Inkscape",
-   "tag": "Shift + Alt + B",
-   "what": "Illustrator yerine ücretsiz vektör çizim. Fotoğraftaki logoyu vektöre çevirir, bozulmadan büyütürsün.",
-   "steps": [
-    "File > Import ile logo fotoğrafını ekle",
-    "Resmi seç, Shift + Alt + B ile Trace Bitmap'i aç",
-    "Update ile önizle, onayla"
-   ],
-   "url": "inkscape.org · Windows, Mac, Linux"
-  },
-  {
-   "type": "item",
-   "n": 5,
-   "name": "PDF24",
-   "tag": "Acrobat yerine · Türkçe · kayıt yok",
-   "what": "PDF birleştirir, sıkıştırır, imzalar, Word'e çevirir. Web sürümü yüklenen dosyayı 1 saat içinde siler.",
-   "steps": [
-    "tools.pdf24.org/tr adresine gir",
-    "Aracı seç: birleştir, sıkıştır, imzala, düzenle",
-    "Dosyanı sürükle, işlem bitince indir"
-   ],
-   "pro": "Windows'a ücretsiz PDF24 Creator'ı kurarsan her şey internetsiz çalışır, dosya bilgisayarından hiç çıkmaz.",
-   "url": "tools.pdf24.org"
-  },
-  {
-   "type": "item",
-   "n": 6,
-   "name": "OBS Studio",
-   "tag": "Ekran kaydedici · Windows, Mac, Linux",
-   "what": "Ekranını ve kameranı filigransız, süre sınırı olmadan kaydeder. Canlı yayın da yapar.",
-   "steps": [
-    "Tools > Auto-Configuration Wizard ile ayarları otomatik yap",
-    "Sources'taki + > Display Capture ile ekranı ekle",
-    "Start Recording; dosya yeri Settings > Output'ta"
-   ],
-   "pro": "Settings > Hotkeys'ten kayda kısayol ata, OBS penceresine geçmeden kaydı başlat.",
-   "url": "obsproject.com"
-  },
-  {
-   "type": "end",
-   "title": "Kaydet, lazım olacak",
-   "hl": "Kaydet",
-   "rows": [
-    [
-     "Kaydet",
-     "Program alacağın gün aklına gelsin"
-    ],
-    [
-     "Takip et",
-     "Her gün az bilinen bir araç"
-    ],
-    [
-     "LİSTE yaz",
-     "Önceki listeler DM'den gelsin"
-    ]
+   [
+    "5 BEDAVA MUADİLİ.",
+    1
    ]
+  ]
+ },
+ "items": [
+  {
+   "name": "AppFlowy",
+   "meta": "NOTION YERİNE · ÜCRETSİZ · WIN · MAC · LINUX · iPHONE",
+   "repo": "AppFlowy-IO/AppFlowy",
+   "license": "AGPL-3.0",
+   "image": "img/AppFlowy-5.png",
+   "desc": "Notlar, görev panoları, tablolar ve wiki tek yerde. Verilerin kendi cihazında kalır, istersen eşitlersin.",
+   "url": "https://github.com/AppFlowy-IO/AppFlowy"
+  },
+  {
+   "name": "Penpot",
+   "meta": "FIGMA YERİNE · ÜCRETSİZ PLAN · TARAYICIDA",
+   "repo": "penpot/penpot",
+   "license": "MPL-2.0",
+   "image": "img/penpot-2.png",
+   "desc": "Arayüz ve tasarım aracı. Ekibinle aynı dosyada çalışırsın, tasarımın CSS kodunu da gösterir.",
+   "url": "https://github.com/penpot/penpot"
+  },
+  {
+   "name": "Joplin",
+   "meta": "EVERNOTE YERİNE · ÜCRETSİZ · MASAÜSTÜ + MOBİL",
+   "repo": "laurent22/joplin",
+   "license": "",
+   "image": "img/joplin-2.png",
+   "desc": "Not uygulaması. Evernote notlarını içeri alır, Dropbox ya da OneDrive ile cihazlar arasında eşitler.",
+   "url": "https://github.com/laurent22/joplin"
+  },
+  {
+   "name": "Flameshot",
+   "meta": "EKRAN GÖRÜNTÜSÜ · ÜCRETSİZ · WIN · MAC · LINUX",
+   "repo": "flameshot-org/flameshot",
+   "license": "GPL-3.0",
+   "image": "img/flameshot-4.png",
+   "desc": "Ekran görüntüsü alırken üstüne ok, kutu, yazı ekler, bulanıklaştırır. Kısayollar ekranda yazar.",
+   "url": "https://github.com/flameshot-org/flameshot"
+  },
+  {
+   "name": "Stirling-PDF",
+   "meta": "ACROBAT YERİNE · ÜCRETSİZ · MASAÜSTÜ + TARAYICI",
+   "repo": "Stirling-Tools/Stirling-PDF",
+   "license": "MIT",
+   "image": "img/Stirling-PDF-1.png",
+   "desc": "50'den fazla PDF aracı: birleştir, böl, imzala, sıkıştır, Word'e çevir, OCR. 40'tan fazla dilde arayüz.",
+   "url": "https://github.com/Stirling-Tools/Stirling-PDF"
   }
- ]
+ ],
+ "end": {
+  "shots": [
+   "AppFlowy/5.png",
+   "Stirling-PDF/1.png",
+   "flameshot/4.png"
+  ],
+  "bg": "penpot/2.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [
+   [
+    "Notion, Figma, Evernote ve Acrobat yerine kullanabileceğin",
+    null
+   ],
+   [
+    "5 bedava ve açık kaynak program",
+    1
+   ],
+   [
+    "bu seride.",
+    null
+   ]
+  ]
+ },
+ "template": "carousel4",
+ "title": "Notion'a, Figma'ya, Acrobat'a para verme: GitHub'daki 5 bedava muadili"
 }
