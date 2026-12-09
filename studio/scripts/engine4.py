@@ -5,7 +5,7 @@
 No topic pill, no progress squares, no badges; one small label chip per scene.
 Sound: sfx/pro set + ducked lo-fi bed + loudness -14 LUFS (from engine3).
 usage: python3 engine4.py SPEC.json OUT.mp4   (PREVIEW=1.0,4.2 for stills)
-beats: hook {items:[paths]} | compare {before, after, wipe_at, labels, label} | broll {shots:[...], label} | end {items, lines, hl_at}
+beats: hook {items:[paths]} | compare {before, after, wipe_at, labels, label} | broll {shots:[...], label} | end {items, lines, hl_at} | sonra {category} (19:00 kapanışı: logo + Sonra'ya Kaydet + mağaza rozetleri)
 """
 import sys, os, json, re, math, subprocess, wave
 import numpy as np
