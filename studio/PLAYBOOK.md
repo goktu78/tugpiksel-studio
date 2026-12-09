@@ -55,6 +55,14 @@ Bütün videolar (13:00, 19:00, 20:30 etkileşim) `studio/scripts/engine4.py` il
   - Kapak = iddialı liste vaadi (KANCA KURALI), 7–9 slayt, son slayt `end`. Konu o haftanın videolarından birinin DERİN versiyonu ya da yeni bir liste olabilir; son 14 günün carousel konularını tekrar etme.
   - Render sonrası HER slayta bak: taşma, boş kalan büyük alan, okunmayan yazı varsa düzelt. Açıklama ig-caption + ig-human.
 
+## GÜNDEM İÇERİĞİ (Göktuğ 9 Aralık: "arada gündemdeki bu tarz şeyleri de içerik olarak kullanabilirsin")
+Örnek: 8 Aralık'ta çıkan Gemini Nano Banana 3 → 10 Aralık 19:00 videosu. Ara sıra gündemdeki YENİ teknoloji/yapay zekâ güncellemelerini anlat.
+- Ne sayılır: son 3 günde (en fazla 7) çıkmış, Türkiye'den kullanılabilen, ücretsiz ya da ücretsiz planı olan, izleyenin HEMEN deneyebileceği yeni özellik/araç/güncelleme (Gemini, ChatGPT, Claude, iOS/Android, Chrome, WhatsApp, Windows güncellemeleri, viral olan yeni yapay zekâ araçları). Söylenti, sızıntı, "yakında gelecek", yalnız ABD'de açık, bekleme listeli, sadece geliştiriciye yönelik şeyler SAYILMAZ; şirket haberleri, siyaset, magazin YOK.
+- Nasıl bulunur: günlük görev üretime başlamadan web aramasıyla bak (ör. "Gemini new feature", "ChatGPT update", "iOS update new feature", "WhatsApp new feature" + bugünün ayı/yılı; resmi blog/yardım sayfası şart). Haftalık görev de planda haftaya 1–2 "gündem" boşluğu bırakır.
+- Kaç kere: haftada en fazla 2–3, günde en fazla 1 video. Tercihen 19:00 ("bunu bilmiyordun / yeni geldi" formatı); çok büyük bir haberse 13:00 liste kancasıyla ("Gemini'ye dün gelen 3 özellik").
+- Plan: gündem konusu plandaki bir videonun YERİNE geçerse o konu İPTAL edilmez, plan dosyasının sonundaki "## Ertelenenler" listesine yazılır (haftalık görev sonraki haftaya alır). Göktuğ'un kendisi istediği konular ve önceden zamanlanmış içerikler değiştirilmez.
+- Doğrulama: her iddia resmi duyuru/yardım sayfasından; Türkiye'de/Türkçe'de açık mı, ücretsiz mi, mobil mi web mi kontrol et; doğrulanamayan özelliği söyleme. Kancada "dün geldi / yeni geldi" demek serbest ama tarih doğru olmalı.
+
 ## KANCA KURALI
 - Her gün en az 1 normal video (tercihen 13:00) İDDİALI LİSTE KANCASIYLA açılır. Göktuğ'un örnekleri: "Başından kalkamayacağınız 5 website", "Claude'un illegal özelliklerini kullandığınızı hissedeceğiniz 3 skill". Kalıp: [abartılı ama doğru sonuç] + [sayı] + [araç/site/skill].
 - İddia videoda KARŞILANMALI: maddeler gerçekten iyi, doğrulanmış ve ücretsiz/kolay. Liste videosunda her madde 1–2 cümle (ad + ne işe yarar), sahne: `checklist` ya da her madde için `browser`/`repo`. 3 madde ≈ 30 sn, 5 madde için kısa tut.
