@@ -14,3 +14,5 @@ Her gönderi için bir satır: tarih | saat | kanal | konu | kanca cümlesi | ka
 - 2026-12-08 | 20:30 | IG | 5 gizlilik ayarı | "Telefonunda bu beş ayarı açık bırakma, kimse sana söylemiyor." | #2 Olumsuz Emir | 86 | reel etkileşim (v2)
 - 2026-12-09 | 13:00 | TT/IG/YT | 3 bedava program (Upscayl, LocalSend, QuickLook) | "Bu üç bedava programı kurduğunda, bir daha silmek istemeyeceksin." | #26 Üstünlük (liste kancası) | 80 | reel v4 (engine4)
 - 2026-12-09 | 12:30 | IG | Carousel v4 (yeniden yapıldı): GitHub'daki 5 bedava muadil — AppFlowy, Penpot, Joplin, Flameshot, Stirling-PDF | "Notion'a, Figma'ya, Acrobat'a her ay para veriyorsan dur." | #22 Aykırı Ters Çevirme | - | carousel v4 7 slayt · Buffer 6b166af734ef1bbed711dc97 · carousels/2026-12-09
+- 2026-12-09 | 19:00 | TT/IG/YT | Chrome Google Lens | "Ekranda gördüğün her şeyi iki saniyede aratabilirsin, hiçbir şey kurmadan." | #18 Soğuk Açılış Demo | 76 | reel v4 (engine4)
+- 2026-12-09 | 20:30 | IG | İş başvurusu 4 prompt | "İş başvurusunda bu dört promptu kullanmıyorsan, geride kalıyorsun." | #9 Çal Bunu (plan) / olumsuz koşul | 80 | reel etkileşim v4 (engine4)
