@@ -38,6 +38,11 @@ Bütün videolar (13:00, 19:00, 20:30 etkileşim) `studio/scripts/engine4.py` il
 - Kalıcı dosyalar `instagram/` klasöründe: `voice.md` (kimlik, ton, temalar — ig-* skill'leri "voice.md" istediğinde bu), `log.md` (her gönderi + kanca formülü + skor), `swipe.md` (ig-viral), `plan/hafta-YYYY-WW.md` (ig-plan). Skill'ler `~/.claude/instagram/` dese de BU klasörü oku/yaz, sonunda push et. Soru sorma; cevaplar voice.md'de.
 - Günlük videolar: `ig-reel` (3 kanca yaz, hookscore ile puanla, en iyisini seç; senaryo + beat sheet), `ig-human` (senaryo ve açıklamadaki yapay zekâ kokusunu temizle), `ig-caption` (açıklama: "... devamı" kesiminden önce kanca, tek çağrı, en fazla 5 hashtag, arama kelimeleri). Haftalık plan dosyası varsa günün konusu/formatı ondan.
 - Story: `ig-story` + `ig-human`.
+- ARAÇLAR HER GÖREVDE KURULUR VE KULLANILIR (9 Aralık, Göktuğ: "TÜM İG ARAÇLARINI KUR BUNDAN SONRA KULLAN"). İlk iş: `source studio/scripts/ig_tools_setup.sh` ($HUMAN $REEL $CAPTION $VIRAL tanımlanır; her Bash çağrısında yeniden source et). Göz kararı YOK:
+  - Her kanca/kapak cümlesi: `python3 -I $REEL/hookscore.py kanca.txt` → STRONG (75+) değilse yeniden yaz. Senaryo: `$REEL/beats.py`.
+  - Her metin (story kareleri birlikte, senaryo, açıklama, DM, yorum): `python3 -I $HUMAN/humanize.py t.txt -o c.txt --report` sonra `python3 -I $HUMAN/detect.py t.txt` → PASS (70+, hiçbir kontrol <55) olana kadar düzelt. Story'de BURSTINESS genelde düşer: soru karesinin sub'ını uzun, kare 3'ü kısa yaz.
+  - Açıklama: `python3 -I $CAPTION/caption.py`. Haftalık ig-viral: `$VIRAL/swipe.py`.
+  - Kurulum başarısız olursa (ağ) raporda söyle, puan uydurma.
 - Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → carousel KONULARINI planla (iki günde bir, CAROUSEL v4; üretimi günlük görev yapar) → `ig-profile` önerileri raporda.
 - Yorum/DM: CreatorFlow LİSTE DM'i otomatik. Göktuğ yorum ekran görüntüsü atarsa `ig-reply`; DM metni değişecekse `ig-dm`; başka hesaplara yorum için `ig-comment` (yalnız taslak, otomatik yorum YOK).
 

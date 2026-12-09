@@ -1,5 +1,5 @@
 {"frames":[
- {"type":"cover","video":"../videos/2026-12-08-2.mp4","t":4,"tag":"KAÇIRDIYSAN","text":"Telefonun yavaş değil, bir ayar seni bekletiyor","hl":"bekletiyor"},
- {"type":"question","text":"Telefonunda seni en çok ne sinir ediyor?","hl":"sinir","sub":"Yanıtla, çözen ayarı bulup video yapayım.","pose":"thumbs"},
- {"type":"link","tag":"UYGULAMA","text":"Ayarı kaydet, lazım olunca bul","hl":"lazım olunca","sub":"Videoyu Paylaş'tan Sonra'ya gönder, kategorisini o seçsin.","kind":"sonra"}
+ {"type":"cover","video":"../videos/2026-12-08-2.mp4","t":4,"tag":"KAÇIRDIYSAN","text":"Android telefonun yavaş değil, 3 gizli ayar seni bekletiyor","hl":"bekletiyor"},
+ {"type":"question","text":"Telefonunda seni en çok ne sinir ediyor?","hl":"sinir","sub":"Yanıtla, şarj da olur depolama da, hangisi seni her gün uğraştırıyorsa çözen ayarı bulup ona özel video yapayım.","pose":"thumbs"},
+ {"type":"link","tag":"UYGULAMA","text":"Ayarı kaydet, unutma","hl":"unutma","sub":"Videoyu Paylaş'tan Sonra'ya gönder.","kind":"sonra"}
 ]}
