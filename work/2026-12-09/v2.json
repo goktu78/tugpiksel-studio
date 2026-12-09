@@ -1,0 +1,16 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+ "keywords":["Lens","Ücretsiz,"],
+ "beats":[
+  {"at":"^","type":"hook","pose":"fists","bg":"chicken.png","items":["browse.png","plant.png","shop.png"]},
+  {"at":"Bilgisayarda","type":"broll","pose":"point","label":"1 · Sağ tıkla","shots":[
+    {"path":"ctx.png","fit":"window","focus":[0.6,0.62],"zoom":[1.0,1.22],"cursor":[[0.52,0.41,"sağ",true],[0.625,0.69,"seçeneğine",true]]}]},
+  {"at":"Sonra merak","type":"broll","pose":"thumbs","label":"2 · Sürükleyip çiz","credit":"Google · search.google","shots":[
+    {"path":"browse.png","fit":"window","focus":[0.62,0.6],"zoom":[1.0,1.18],"cursor":[[0.68,0.62,"çiz.",true]]}]},
+  {"at":"Bir yastık","type":"broll","pose":"point","label":"3 · Benzerleri ve fiyatı","credit":"Google · search.google","shots":[
+    {"path":"shop.png","fit":"window","focus":[0.6,0.65],"zoom":[1.0,1.15],"cursor":[[0.6,0.25,"yastık",true],[0.45,0.73,"fiyatları",true]]}]},
+  {"at":"Bitki,","type":"broll","pose":"fists","label":"4 · Her şey","credit":"Google · search.google","shots":[
+    {"path":"plant.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]},
+    {"path":"chicken.png","at":"yemek,","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]},
+    {"path":"homework.png","at":"defterdeki","fit":"window","focus":[0.5,0.55],"zoom":[1.0,1.1]}]},
+  {"at":"Ücretsiz,","type":"end","pose":"wave","items":["browse.png","shop.png","plant.png"],"bg":"plant.png","word":"SONRA'YA KAYDET","sub":"Otomatik kategorilesin","hl_at":"Sonra'ya"}
+ ]}

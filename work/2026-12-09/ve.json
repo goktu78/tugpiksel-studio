@@ -1,0 +1,116 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "laptop.jpg",
+   "items": [
+    "resume.jpg",
+    "hand.jpg",
+    "p1.png"
+   ]
+  },
+  {
+   "at": "Bir:",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · CV'yi uyarla",
+   "shots": [
+    {
+     "path": "p1.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": [
+      1.12,
+      1.22
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki:",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · Ön yazı",
+   "shots": [
+    {
+     "path": "p2.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": [
+      1.12,
+      1.22
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç:",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "3 · Mülakat provası",
+   "shots": [
+    {
+     "path": "p3.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": [
+      1.12,
+      1.22
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dört:",
+   "type": "broll",
+   "pose": "point",
+   "label": "4 · Maaş görüşmesi",
+   "shots": [
+    {
+     "path": "p4.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": [
+      1.12,
+      1.22
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dördünün",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "p1.png",
+    "p3.png",
+    "p4.png"
+   ],
+   "bg": "laptop.jpg",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}
