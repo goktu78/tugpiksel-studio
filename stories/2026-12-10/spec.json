@@ -1,0 +1,5 @@
+{"frames":[
+ {"type":"cover","video":"../videos/2026-12-09-2.mp4","t":14.5,"tag":"KAÇIRDIYSAN","text":"Adını bilmediğin ürünü Chrome'da 2 saniyede bedava aratabilirsin","hl":"2 saniyede"},
+ {"type":"question","text":"İş başvurusunda en çok nerede takılıyorsun?","hl":"takılıyorsun?","sub":"Yanıtla, CV mi mülakat mı yoksa maaş konuşmak mı, en çok hangisi yazılırsa ben de ona özel hazır prompt çıkarıp video yapayım.","pose":"shrug"},
+ {"type":"link","tag":"ÜCRETSİZ","text":"Dünkü paylaşımların tam hali hazır","hl":"hazır","sub":"LİSTE yaz, DM'den gelsin.","kind":"liste","items":["4 iş başvurusu promptu","Chrome'da Google Lens","3 bedava program","Notion ve Figma muadilleri"]}
+]}
