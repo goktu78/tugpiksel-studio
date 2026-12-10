@@ -1,0 +1,149 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "oa.png",
+   "items": [
+    "cl.png",
+    "ms.png",
+    "btk.png"
+   ]
+  },
+  {
+   "at": "Bir: BTK",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · BTK Akademi · sertifika",
+   "credit": "btkakademi.gov.tr",
+   "shots": [
+    {
+     "path": "btk.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1,
+      1.22
+     ],
+     "cursor": [
+      [
+       0.485,
+       0.375,
+       "hem",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: Elements",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · Elements of AI · sertifika",
+   "credit": "elementsofai.com",
+   "shots": [
+    {
+     "path": "eoa.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: OpenAI",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "3 · OpenAI Academy · rozet",
+   "credit": "academy.openai.com",
+   "shots": [
+    {
+     "path": "oa.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dört: Claude",
+   "type": "broll",
+   "pose": "point",
+   "label": "4 · Claude Academy · rozet",
+   "credit": "academy.claude.com",
+   "shots": [
+    {
+     "path": "cl.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "zoom": [
+      1,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Beş: Microsoft",
+   "type": "broll",
+   "pose": "point",
+   "label": "5 · Microsoft Learn · rozet",
+   "credit": "learn.microsoft.com",
+   "shots": [
+    {
+     "path": "ms.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "zoom": [
+      1,
+      1.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Linkleri",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "btk.png",
+    "oa.png",
+    "cl.png"
+   ],
+   "bg": "cl.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}
