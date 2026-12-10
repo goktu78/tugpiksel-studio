@@ -1,0 +1,278 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.7,
+ "music_db": -22,
+ "keywords": [
+  "Windows"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "../dl/wall.jpg",
+   "items": [
+    "s4b.png",
+    "s3.png",
+    "s1a.png"
+   ]
+  },
+  {
+   "at": "Bir: Windows,",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Win + Shift + S",
+   "shots": [
+    {
+     "path": "s1p.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.06
+     ],
+     "keys": [
+      [
+       "Win + Shift + S",
+       "S."
+      ]
+     ]
+    },
+    {
+     "path": "s1a.png",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": [
+      1.02,
+      1.12
+     ],
+     "at": "Ekranın",
+     "cursor": [
+      [
+       0.73,
+       0.765,
+       "yerini",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "s1b.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.05
+     ],
+     "at": "yapıştır."
+    }
+   ]
+  },
+  {
+   "at": "İki: Windows",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · Win + .",
+   "shots": [
+    {
+     "path": "s2p.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.06
+     ],
+     "keys": [
+      [
+       "Win + .",
+       "nokta."
+      ]
+     ]
+    },
+    {
+     "path": "s2.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "at": "Emoji,",
+     "cursor": [
+      [
+       0.69,
+       0.77,
+       "ararsan",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: Windows,",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · Win + Ctrl + D",
+   "shots": [
+    {
+     "path": "s5a.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.06
+     ],
+     "keys": [
+      [
+       "Win + Ctrl + D",
+       "D."
+      ]
+     ]
+    },
+    {
+     "path": "s3.png",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.18
+     ],
+     "at": "Tertemiz"
+    }
+   ]
+  },
+  {
+   "at": "Dört: Ctrl,",
+   "type": "broll",
+   "pose": "point",
+   "label": "4 · Ctrl + Shift + T",
+   "shots": [
+    {
+     "path": "s4a.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.06
+     ],
+     "keys": [
+      [
+       "Ctrl + Shift + T",
+       "T."
+      ]
+     ]
+    },
+    {
+     "path": "s4b.png",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "at": "sekme"
+    }
+   ]
+  },
+  {
+   "at": "Beş, bence",
+   "type": "broll",
+   "pose": "shrug",
+   "label": "5 · Win + D",
+   "shots": [
+    {
+     "path": "s5a.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.04,
+      1.12
+     ],
+     "keys": [
+      [
+       "Win + D",
+       "Bütün"
+      ]
+     ]
+    },
+    {
+     "path": "s5b.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.03
+     ],
+     "at": "pencereler"
+    },
+    {
+     "path": "s5a.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "at": "tekrar",
+     "keys": [
+      [
+       "Win + D",
+       "basınca"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hiçbir şey",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "s1a.png",
+    "s2.png",
+    "s3.png"
+   ],
+   "bg": "../dl/wall.jpg",
+   "word": "KURULUM YOK",
+   "hl_at": "kurmuyorsun."
+  }
+ ]
+}

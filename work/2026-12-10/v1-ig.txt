@@ -1,0 +1,15 @@
+Windows'ta her gün fareyle yaptığın beş işi klavyeden iki saniyede bitir.
+
+1. Win + Shift + S: ekranın istediğin yerini keser, Ctrl + V ile yapıştırırsın.
+2. Win + . (nokta): emoji ve sembol paneli.
+3. Win + Ctrl + D: boş, ikinci bir masaüstü açar.
+4. Ctrl + Shift + T: tarayıcıda kapattığın son sekmeyi geri getirir.
+5. Win + D: masaüstünü gösterir, tekrar basınca pencereler döner.
+
+Windows kısayolları bilgisayarında hazır, hiçbir şey indirmiyorsun. Bence en güzeli beşincisi: patron kapıdan girerken iki tuş yetiyor, valla.
+
+Kaydet, lazım olacak 📌
+
+Ekranlar temsilidir. Fotoğraf: yyzvic / Unsplash, duvar kâğıdı: Richard Horvath / Unsplash
+
+#windows #windowskısayolları #bilgisayar #teknoloji #pratikbilgi
