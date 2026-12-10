@@ -1,0 +1,234 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "Gemini'ye",
+  "Nano",
+  "Banana",
+  "3"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "photo.png",
+   "items": [
+    "h_b.png",
+    "h_m.png",
+    "h_a.png"
+   ],
+   "layout": [
+    [
+     -310,
+     0,
+     -6
+    ],
+    [
+     0,
+     -10,
+     0
+    ],
+    [
+     310,
+     0,
+     6
+    ]
+   ]
+  },
+  {
+   "at": "Gemini'ye",
+   "type": "broll",
+   "pose": "fists",
+   "label": "Nano Banana 3",
+   "credit": "blog.google · 8 Aralık 2026",
+   "shots": [
+    {
+     "path": "home.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1,
+      1.12
+     ]
+    },
+    {
+     "path": "blog.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": [
+      1,
+      1.12
+     ],
+     "at": "geldi,"
+    }
+   ]
+  },
+  {
+   "at": "Fotoğrafını",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Sil",
+   "credit": "Google · resmi Gemini tanıtımı",
+   "shots": [
+    {
+     "path": "photo.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.06
+     ],
+     "cursor": [
+      [
+       0.5,
+       0.55,
+       "tıkla,",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "erase1.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.05
+     ],
+     "at": "silgiyi"
+    },
+    {
+     "path": "t2.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": [
+      1,
+      1.08
+     ],
+     "at": "istemediğin"
+    },
+    {
+     "path": "t3.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1,
+      1.08
+     ],
+     "at": "Gitti"
+    }
+   ]
+  },
+  {
+   "at": "Değiştirmek",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · Değiştir",
+   "credit": "Google · resmi Gemini tanıtımı",
+   "shots": [
+    {
+     "path": "select.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1,
+      1.08
+     ],
+     "cursor": [
+      [
+       0.3,
+       0.295,
+       "Nesneyi",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "type.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1,
+      1.08
+     ],
+     "at": "ne"
+    }
+   ]
+  },
+  {
+   "at": "Şeffaf",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · Şeffaf PNG",
+   "credit": "gemini.google",
+   "shots": [
+    {
+     "path": "sticker.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.05,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Görsellerde",
+   "type": "broll",
+   "pose": "shrug",
+   "label": "SynthID damgası",
+   "credit": "blog.google",
+   "shots": [
+    {
+     "path": "synth.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

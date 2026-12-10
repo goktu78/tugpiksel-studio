@@ -1,0 +1,15 @@
+Gemini'ye 8 Aralık'ta Nano Banana 3 geldi ve fotoğraftan istediğin şeyi bedava silebiliyorsun.
+
+Nasıl yapılıyor? gemini.google.com'a gir, fotoğrafını yükle, görselin üstüne tıklayınca düzenleyici açılıyor. Oradan:
+
+Erase ile istemediğin yerin üstünü boyuyorsun, gidiyor.
+Select ile tek bir nesneyi seçip ne olacağını yazıyorsun.
+Arka planı şeffaf istersen PNG olarak iniyor.
+
+Ücretsiz hesapta da var ama limit aboneliğe göre değişiyor, 18 yaş şartı da var. Google kademeli açıyor, yani sende henüz görünmüyorsa birkaç gün bekle. Bir de şunu bil: her görsele görünmez SynthID damgası ekleniyor, yapay zekâ ile fotoğraf düzenleme yaptığın anlaşılabiliyor.
+
+Bu videoyu Sonra'ya kaydet 📌
+
+Görseller: Google (blog.google, gemini.google)
+
+#gemini #nanobanana #yapayzeka #fotoğrafdüzenleme #pratikbilgi
