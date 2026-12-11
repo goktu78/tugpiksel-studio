@@ -1,0 +1,11 @@
+Excel'de saatlerini geri verecek 3 özellik var ve büyük ihtimalle hiçbirini kullanmıyorsun.
+
+Yüz kişilik listeyi ad ve soyad diye elle mi ayırıyorsun? Bırak. İlk satıra örneği yaz, Ctrl + E'ye bas, gerisini Excel doldursun. Resimden Veri mi? Kâğıttaki tablonun fotoğrafını ver, Excel onu satır satır düzenlenebilir hücrelere çeviriyor, yeniden yazmana gerek kalmıyor. ÇAPRAZARA da DÜŞEYARA'nın yapamadığını yapıyor: sola bakıyor, bulamazsa senin yazdığın metni gösteriyor.
+
+Favorim? Ctrl + E. Not: ÇAPRAZARA Excel 2021, Microsoft 365 ve ücretsiz web Excel'de var, 2019'da yok.
+
+Kaydet, lazım olacak 📌
+
+Görseller: Excel ekranlarının yeniden oluşturması
+
+#excel #exceltips #ofis #verimlilik #pratikbilgi

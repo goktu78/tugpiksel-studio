@@ -1,0 +1,145 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "Quick",
+  "Share,",
+  "Share'e"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "pc.png",
+   "items": [
+    "step.png",
+    "pc.png",
+    "hero.png"
+   ]
+  },
+  {
+   "at": "Çözümü",
+   "type": "broll",
+   "pose": "point",
+   "label": "Quick Share · Google",
+   "credit": "android.com · Quick Share",
+   "shots": [
+    {
+     "path": "hero.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "cursor": [
+      [
+       0.364,
+       0.325,
+       "kur,",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sonra telefonda",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Paylaş › Quick Share",
+   "credit": "android.com · Quick Share",
+   "shots": [
+    {
+     "path": "step.png",
+     "fit": "window",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": [
+      1.05,
+      1.2
+     ]
+    },
+    {
+     "path": "hero.png",
+     "at": "listeden",
+     "fit": "window",
+     "focus": [
+      0.17,
+      0.68
+     ],
+     "zoom": [
+      1.5,
+      1.7
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.249,
+       0.866,
+       "bilgisayarını",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "pc.png",
+     "at": "dosya",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Tersi",
+   "type": "broll",
+   "pose": "point",
+   "label": "Bilgisayardan telefona",
+   "credit": "android.com · Quick Share",
+   "shots": [
+    {
+     "path": "accept.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.82,
+       0.81,
+       "bitti.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}
