@@ -1,0 +1,5 @@
+Ekselde saatlerini geri verecek üç özellik var ve sen büyük ihtimalle hiçbirini kullanmıyorsun.
+Bir: Hızlı Doldurma. Yüz kişinin adını soyadından mı ayıracaksın? İlk satıra örneği yaz, Kontrol Eye bas, bütün sütun kendiliğinden dolsun.
+İki: Resimden Veri. Kâğıttaki tablonun fotoğrafını çek, Eksel onu düzenlenebilir tabloya çevirir.
+Üç: Çaprazara. Düşeyarayı unut, sola da bakıyor, bulamazsa ne yazacağını sen seçiyorsun.
+Kaydet, lazım olacak.

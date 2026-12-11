@@ -1,0 +1,5 @@
+Excel'de saatlerini geri verecek üç özellik var ve sen büyük ihtimalle hiçbirini kullanmıyorsun.
+Bir: Hızlı Doldurma. Yüz kişinin adını soyadından mı ayıracaksın? İlk satıra örneği yaz, Ctrl E'ye bas, bütün sütun kendiliğinden dolsun.
+İki: Resimden Veri. Kâğıttaki tablonun fotoğrafını çek, Excel onu düzenlenebilir tabloya çevirir.
+Üç: ÇAPRAZARA. DÜŞEYARA'yı unut, sola da bakıyor, bulamazsa ne yazacağını sen seçiyorsun.
+Kaydet, lazım olacak.

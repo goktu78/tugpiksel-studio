@@ -1,0 +1,166 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.7,
+ "music_db": -22,
+ "keywords": [
+  "Hızlı",
+  "Doldurma.",
+  "Resimden",
+  "Veri.",
+  "ÇAPRAZARA."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "x2b.png",
+   "items": [
+    "x1b.png",
+    "x2b.png",
+    "x3a.png"
+   ]
+  },
+  {
+   "at": "Bir: Hızlı",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Hızlı Doldurma",
+   "credit": "Excel · yeniden oluşturma",
+   "shots": [
+    {
+     "path": "x1a.png",
+     "fit": "window",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": [
+      1.2,
+      1.35
+     ],
+     "cursor": [
+      [
+       0.42,
+       0.51,
+       "örneği",
+       true
+      ]
+     ],
+     "keys": [
+      [
+       "Ctrl + E",
+       "E'ye"
+      ]
+     ]
+    },
+    {
+     "path": "x1b.png",
+     "at": "bütün",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.55
+     ],
+     "zoom": [
+      1.25,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: Resimden",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · Resimden Veri",
+   "credit": "Excel · Veri › Resimden",
+   "shots": [
+    {
+     "path": "x2a.png",
+     "fit": "window",
+     "focus": [
+      0.22,
+      0.27
+     ],
+     "zoom": [
+      1.3,
+      1.5
+     ],
+     "cursor": [
+      [
+       0.165,
+       0.2,
+       "Veri.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "x2b.png",
+     "at": "fotoğrafını",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.55
+     ],
+     "zoom": [
+      1.1,
+      1.25
+     ],
+     "cursor": [
+      [
+       0.775,
+       0.836,
+       "çevirir.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: ÇAPRAZARA.",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · ÇAPRAZARA",
+   "credit": "Excel 2021+ · Microsoft 365 · web",
+   "shots": [
+    {
+     "path": "x3a.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": [
+      1.2,
+      1.4
+     ],
+     "cursor": [
+      [
+       0.836,
+       0.508,
+       "bulamazsa",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kaydet,",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "x1b.png",
+    "x2b.png",
+    "x3a.png"
+   ],
+   "bg": "x2b.png",
+   "word": "KAYDET",
+   "hl_at": "Kaydet,"
+  }
+ ]
+}
