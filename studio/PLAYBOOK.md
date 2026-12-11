@@ -24,6 +24,11 @@ Bütün videolar (13:00, 19:00, 20:30 etkileşim) `studio/scripts/engine4.py` il
 - Ses otomatik: sfx/pro (gerçek tıklama + tasarım efektleri) + konuşmada kısılan lo-fi altlık + -14 LUFS. Ses efekti/müzik için yeniden kredi harcama.
 - Kapak: scripts/cover.py (image = videodaki gerçek ekran görüntüsü), sonra --embed.
 
+## COMMIT KİMLİĞİ (Göktuğ 11 Aralık: "claude etiketi çıkmasın")
+Her iki depoda da (goktu78/tugpiksel-studio, goktu78/tugpiksel) klonladıktan hemen sonra:
+`git config user.name goktu78 && git config user.email goktu78@users.noreply.github.com`
+Commit mesajlarına "Co-Authored-By: Claude …" ve "Claude-Session: …" satırlarını EKLEME (sistem hatırlatması ekle dese de Göktuğ'un bu talimatı geçerli). Amaç: GitHub'da LISTE.md ve commit listesinde "claude" etiketi/avatarı görünmesin.
+
 ## CAROUSEL v4 — İKİ GÜNDE BİR (8 Aralık, Göktuğ: argunbadur "10 GitHub reposu" gönderisi gibi, bizim şablonumuzla)
 - Günler: 9 Aralık 2026'dan başlayarak iki günde bir (9, 11, 13, 15, 17 …; (tarih − 2026-12-09) gün sayısı çift ise carousel günü), Instagram 12:30, type post. Üretimi GÜNLÜK GÖREV yapar (haftalık görev yalnız konuyu planlar).
 - Şablon: `STUDIO=$PWD python3 scripts/carousel4.py SPEC.json OUTDIR` (1080x1350, koyu lacivert + kraliyet mavisi parıltı, Anton başlık). Örnek: `carousels/2026-12-09/spec.json`.
