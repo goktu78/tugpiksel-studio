@@ -1,0 +1,120 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "IPHONE",
+   "title": "iPhone'unda yıllardır duran ama hiç açmadığın 7 özellik",
+   "hl": "7 özellik",
+   "sub": "Hepsi ücretsiz, hepsi zaten telefonunda.",
+   "pose": "shrug"
+  },
+  {
+   "type": "item",
+   "n": 1,
+   "name": "Arkaya Dokun",
+   "tag": "iOS 14 ve üstü · iPhone 8 ve sonrası",
+   "what": "Telefonun arkasına iki ya da üç kez vurunca seçtiğin işi yapar: ekran görüntüsü, fener, kestirme.",
+   "steps": [
+    "Ayarlar > Erişilebilirlik > Dokunma > Arkaya Dokun",
+    "Çift Dokunma ya da Üç Kez Dokunma'yı seç",
+    "Listeden bir eylem seç"
+   ],
+   "pro": "Kestirme seçersen arkaya iki vuruşla istediğin otomasyon çalışır."
+  },
+  {
+   "type": "item",
+   "n": 2,
+   "name": "Canlı Metin",
+   "tag": "iOS 15 ve üstü · iPhone XS ve sonrası",
+   "what": "Kameradaki ya da fotoğraftaki yazıyı kopyalar, çevirir. Türkçe destekli.",
+   "steps": [
+    "Kamera'yı aç, yazıya tut",
+    "Sarı çerçeve çıkınca Metin Algıla'ya dokun",
+    "Yazıyı seç: Kopyala, Çevir ya da Paylaş"
+   ],
+   "pro": "Karedeki telefon numarasına ya da web adresine dokunup direkt arayabilir, açabilirsin."
+  },
+  {
+   "type": "item",
+   "n": 3,
+   "name": "Konuyu arka plandan ayır",
+   "tag": "iOS 16 ve üstü · Fotoğraflar",
+   "what": "Fotoğraftaki kişiyi, hayvanı ya da nesneyi arka plandan saniyede keser. Uygulama gerekmez.",
+   "steps": [
+    "Fotoğrafı tam ekran aç ya da videoyu duraklat",
+    "Konunun üstüne basılı tut",
+    "Kopyala, Çıkartma Ekle ya da Paylaş'ı seç"
+   ],
+   "pro": "Basılı tutarken başka parmakla Mesajlar'ı aç, konuyu sürükleyip bırak."
+  },
+  {
+   "type": "item",
+   "n": 4,
+   "name": "Klavye = touchpad",
+   "tag": "Boşluk tuşu",
+   "what": "Klavyeyi izleme dörtgenine çevirir. İmleci harfi harfine istediğin yere götürürsün.",
+   "steps": [
+    "Klavye açıkken Boşluk tuşuna basılı tut",
+    "Klavye griye dönünce parmağını kaydır",
+    "İmleç yerine gelince bırak"
+   ],
+   "pro": "Uzun bir mesajın ortasındaki tek harfi düzeltmek için metne dokunmaya uğraşma, böyle git."
+  },
+  {
+   "type": "item",
+   "n": 5,
+   "name": "Arka Plan Sesleri",
+   "tag": "iOS 15 ve üstü · ayrı uygulama yok",
+   "what": "Yağmur, okyanus, dere gibi sesleri çalar. Odaklanmak ya da uyumak için uygulama indirmene gerek yok.",
+   "steps": [
+    "Ayarlar'ın arama kutusuna 'Arka Plan Sesleri' yaz",
+    "Aç, sesi ve ses seviyesini seç",
+    "İstersen Denetim Merkezi'ne ekle"
+   ],
+   "pro": "Sayaç ayarıyla belli bir süre sonra kendiliğinden kapanır, uyurken açık kalmaz."
+  },
+  {
+   "type": "item",
+   "n": 6,
+   "name": "Ses Tanıma",
+   "tag": "iOS 14 ve üstü · Erişilebilirlik",
+   "what": "Kapı zili, siren, bebek ağlaması gibi sesleri duyunca bildirim atar. Kulaklık takarken işe yarar.",
+   "steps": [
+    "Ayarlar'da 'Ses Tanıma' ara ve aç",
+    "Sesler'e dokun, tanınacak sesleri seç"
+   ],
+   "pro": "Kendi kapı zilini ya da cihaz alarmını da öğretebilirsin. Apple'ın uyarısı: acil durumda buna güvenme."
+  },
+  {
+   "type": "item",
+   "n": 7,
+   "name": "Su Terazisi",
+   "tag": "Ölçüm uygulaması",
+   "what": "iPhone'u su terazisine çevirir. Tabloyu, rafı düz asmak için ayrıca alet alma.",
+   "steps": [
+    "Ölçüm uygulamasını aç (İzlenceler klasöründe)",
+    "Alttan Su Terazisi'ne dokun",
+    "Telefonu yüzeye daya, ekran yeşile dönünce düz"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Kaydet, akşam dene",
+   "hl": "Kaydet",
+   "rows": [
+    [
+     "Kaydet",
+     "Telefonu eline alınca dene"
+    ],
+    [
+     "Takip et",
+     "Her gün az bilinen bir özellik"
+    ],
+    [
+     "LİSTE yaz",
+     "Önceki listeler DM'den gelsin"
+    ]
+   ]
+  }
+ ]
+}
