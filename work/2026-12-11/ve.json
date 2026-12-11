@@ -1,0 +1,11 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.6,"music_db":-22,
+"keywords":["LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"shrug","bg":"m3.png","items":["m1.png","m3.png","m4.png"]},
+{"at":"Kargon","type":"broll","pose":"point","label":"1 · Kargo ücreti","shots":[{"path":"m1.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15]}]},
+{"at":"Vergi","type":"broll","pose":"point","label":"2 · Vergi iadesi","shots":[{"path":"m2.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15]}]},
+{"at":"Hesabın","type":"broll","pose":"shrug","label":"3 · Hesap askıda","shots":[{"path":"m3.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15]}]},
+{"at":"Anne,","type":"broll","pose":"point","label":"4 · Yeni numara","shots":[{"path":"m4.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15]}]},
+{"at":"Evden","type":"broll","pose":"shrug","label":"5 · Beğeni görevi","shots":[{"path":"m5.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15]}]},
+{"at":"Hepsini","type":"end","pose":"wave","items":["m1.png","m4.png","m5.png"],"bg":"m3.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

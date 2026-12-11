@@ -1,0 +1,11 @@
+Android'den bilgisayara dosyayı hâlâ kabloyla atıyorsan, her seferinde beş dakikanı çöpe atıyorsun.
+
+Google'ın Quick Share uygulaması Windows için ücretsiz. Bilgisayara kur, Google hesabınla gir. Telefonda Paylaş, sonra Quick Share. Listeden bilgisayarını seçince dosya İndirilenler içindeki Quick Share klasörüne düşer. Tersi de çalışıyor: dosyayı uygulamanın penceresine sürükle ya da sağ tıklayıp Quick Share ile gönder.
+
+Şartlar? Windows 10 ve üstü 64 bit, Android 6 ve üstü, iki cihazda da Bluetooth ve Wi-Fi açık, aradaki mesafe en fazla 5 metre. Samsung bilgisayarlarda Samsung'un kendi Quick Share uygulaması kullanılıyor.
+
+Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin 📌
+
+Görseller: android.com (Google, Quick Share sayfası)
+
+#android #windows #quickshare #teknoloji #pratikbilgi
