@@ -1,0 +1,5 @@
+{"frames":[
+ {"type":"cover","video":"../videos/2026-12-10-1.mp4","t":22.5,"tag":"KAÇIRDIYSAN","text":"Patron gelince Win + D ile 2 saniyede bütün pencereleri saklıyorsun, kimse fark etmiyor.","hl":"2 saniyede"},
+ {"type":"question","text":"Yapay zekâda ilk neyi öğrenmek istersin?","hl":"ilk neyi","sub":"Yanıtla, ister ChatGPT'ye prompt yazmak olsun ister Gemini ile görsel ya da video üretmek, en çok hangisi gelirse bedava kaynağını bulup ona özel video yapacağım.","pose":"point"},
+ {"type":"link","tag":"UYGULAMA","text":"Kısayolları kaybetme.","hl":"kaybetme","sub":"Videoyu Sonra'ya at, o ayırsın.","kind":"sonra"}
+]}
