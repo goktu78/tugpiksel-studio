@@ -1,0 +1,5 @@
+{"frames":[
+ {"type":"cover","video":"../videos/2026-12-11-e.mp4","t":7,"tag":"KAÇIRDIYSAN","text":"Sana 49 lira gümrük ücreti diye SMS geldiyse kargon yok, tuzak var.","hl":"tuzak var"},
+ {"type":"question","text":"Sana en son hangi şüpheli mesaj geldi?","hl":"şüpheli","sub":"Yanıtla, SMS'te kargo mu, WhatsApp'ta yeni numaram diyen biri mi yoksa e-Devlet taklidi mi, en çok hangisi yazılırsa nasıl anlaşıldığını gösteren ayrı bir video yapacağım.","pose":"shrug"},
+ {"type":"link","tag":"ÜCRETSİZ","text":"Dünkü 4 paylaşımın tam hali hazır.","hl":"tam hali","sub":"Videoya LİSTE yaz, DM'den gelsin.","kind":"liste","items":["5 dolandırıcılık mesajı","Quick Share ile kablosuz dosya","Excel'de 3 özellik","iPhone'da kapalı 7 özellik"]}
+]}
