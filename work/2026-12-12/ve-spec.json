@@ -1,0 +1,19 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": ["LİSTE"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "img/fi.png", "items": ["img/gh.png", "img/jb.png", "img/fi.png"]},
+  {"at": "GitHub Öğrenci", "type": "broll", "pose": "point", "label": "Öğrenciye bedava", "credit": "resmi sayfalar",
+   "shots": [
+    {"path": "img/gh.png", "fit": "window", "focus": [0.2, 0.5], "zoom": [1.0, 1.12], "cursor": [[0.135, 0.72, "Paketi,", true]]},
+    {"path": "img/jb.png", "at": "JetBrains,", "fit": "window", "focus": [0.5, 0.5], "zoom": [1.0, 1.08]},
+    {"path": "img/no.png", "at": "Notion,", "fit": "window", "focus": [0.4, 0.2], "zoom": [1.0, 1.1]},
+    {"path": "img/fi.png", "at": "Figma", "fit": "window", "focus": [0.3, 0.4], "zoom": [1.0, 1.08]},
+    {"path": "img/ad.png", "at": "Autodesk.", "fit": "window", "focus": [0.3, 0.2], "zoom": [1.0, 1.1]}
+   ]},
+  {"at": "Hepsini", "type": "end", "pose": "wave", "bg": "img/bg_dark.png", "items": ["img/gh.png", "img/jb.png", "img/no.png"], "word": "YORUMA “LİSTE” YAZ", "sub": "Tam listeyi DM'den göndereyim", "hl_at": "LİSTE"}
+ ]
+}
