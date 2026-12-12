@@ -1,0 +1,24 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.7,
+ "music_db": -22,
+ "keywords": ["Sonra'nın", "Başka"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "shrug", "bg": "img/c7.png", "items": ["img/c4.png", "img/c11.png", "img/c22.png"]},
+  {"at": "Sonra'nın", "type": "broll", "pose": "fists", "label": "sonra. 1.3", "credit": "sonra. · uygulama içi görüntü",
+   "shots": [{"path": "img/logo.png", "fit": "window", "focus": [0.5, 0.5], "zoom": [1.0, 1.1]}]},
+  {"at": "Reels, TikTok,", "type": "broll", "pose": "point", "label": "Kendiliğinden kutusuna", "credit": "sonra. · uygulama içi görüntü",
+   "shots": [
+    {"path": "img/c4.png", "fit": "window", "focus": [0.5, 0.35], "zoom": [1.0, 1.12]},
+    {"path": "img/c7.png", "at": "kendiliğinden", "fit": "window", "focus": [0.5, 0.4], "zoom": [1.0, 1.12]}
+   ]},
+  {"at": "Emin", "type": "broll", "pose": "thumbs", "label": "Doğru kutu?", "credit": "sonra. · uygulama içi görüntü",
+   "shots": [{"path": "img/c10.5.png", "fit": "window", "focus": [0.5, 0.55], "zoom": [1.0, 1.15], "touch": true, "cursor": [[0.727, 0.576, "seçersin.", true]]}]},
+  {"at": "Yaptın", "type": "broll", "pose": "point", "label": "Kaydır, bitti", "credit": "sonra. · uygulama içi görüntü",
+   "shots": [{"path": "img/c15.png", "fit": "window", "focus": [0.4, 0.58], "zoom": [1.0, 1.15]}]},
+  {"at": "Kararsızsan,", "type": "broll", "pose": "thumbs", "label": "Bugün ne yapsam?", "credit": "sonra. · uygulama içi görüntü",
+   "shots": [{"path": "img/c17.5.png", "fit": "window", "focus": [0.5, 0.5], "zoom": [1.0, 1.12], "touch": true, "cursor": [[0.81, 0.469, "Başka", true]]}]},
+  {"at": "Bu videoyu", "type": "sonra", "pose": "wave", "category": "İzle"}
+ ]
+}

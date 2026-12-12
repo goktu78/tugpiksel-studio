@@ -1,0 +1,6 @@
+Bu dört tarayıcı eklentisini bir kere kurarsan, bir daha asla silemezsin.
+Bir: uBlock Origin Lite. Reklamları ve izleyicileri kurar kurmaz engeller.
+İki: Dark Reader. Gözünü yakan her siteyi tek tıkla karanlık moda çevirir, gece ekrana bakarken bayağı rahatlatıyor.
+Üç: Bitwarden. Bütün şifrelerini senin yerine saklar, sınırsız cihazda bedava.
+Dört: Google Çeviri. Yabancı bir kelimeyi seç, simgeye tıkla, anlamı yanında açılır.
+Dördü de ücretsiz, bence hepsini kur. Kaydet, sana lazım olacak.

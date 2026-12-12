@@ -1,0 +1,14 @@
+Bu dört tarayıcı eklentisini bir kere kurarsan, bir daha asla silemezsin.
+
+1. uBlock Origin Lite. Reklamları ve izleyicileri kurar kurmaz engeller.
+2. Dark Reader. Gözünü yakan beyaz siteleri tek tıkla karanlık moda çevirir, gece bakarken fark ediyorsun.
+3. Bitwarden. Senin şifre kasan.
+4. Google Çeviri. Kelimeyi seç, çıkan simgeye tıkla, çevirisi hemen yanında açılır.
+
+Bitwarden'ın ücretsiz planında şifre ve cihaz sınırı yok, yani telefonda da aynı kasayı açıyorsun, cidden rahat. Hepsi Chrome Web Mağazası'nda bedava. Edge ve Brave'e de aynı mağazadan kurulur. Bence ilk kurman gereken uBlock Origin Lite.
+
+Kaydet, lazım olacak 📌
+
+Görseller: Chrome Web Mağazası
+
+#chrome #tarayıcı #eklenti #teknoloji #pratikbilgi

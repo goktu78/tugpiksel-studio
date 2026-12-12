@@ -1,0 +1,248 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "uBlock",
+  "Reader.",
+  "Bitwarden.",
+  "Çeviri."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "img/dr_s0.png",
+   "items": [
+    "img/ubol_s0.png",
+    "img/dr_s0.png",
+    "img/gt_s0.png"
+   ]
+  },
+  {
+   "at": "Bir: uBlock",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · uBlock Origin Lite",
+   "credit": "Chrome Web Mağazası",
+   "shots": [
+    {
+     "path": "img/ubol_head.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "cursor": [
+      [
+       0.896,
+       0.145,
+       "Lite.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "img/ubol_s0.png",
+     "at": "Reklamları",
+     "fit": "window",
+     "focus": [
+      0.8,
+      0.25
+     ],
+     "zoom": [
+      1.05,
+      1.35
+     ],
+     "cursor": [
+      [
+       0.89,
+       0.03,
+       "izleyicileri",
+       true
+      ],
+      [
+       0.825,
+       0.16,
+       "engeller.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: Dark",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · Dark Reader",
+   "credit": "Chrome Web Mağazası",
+   "shots": [
+    {
+     "path": "img/dr_head.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "cursor": [
+      [
+       0.896,
+       0.145,
+       "Reader.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "img/dr_s0.png",
+     "at": "Gözünü",
+     "fit": "window",
+     "focus": [
+      0.72,
+      0.35
+     ],
+     "zoom": [
+      1.0,
+      1.3
+     ],
+     "cursor": [
+      [
+       0.94,
+       0.12,
+       "siteyi",
+       true
+      ],
+      [
+       0.83,
+       0.32,
+       "tıkla",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: Bitwarden.",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · Bitwarden",
+   "credit": "Chrome Web Mağazası",
+   "shots": [
+    {
+     "path": "img/bw_head.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "cursor": [
+      [
+       0.896,
+       0.145,
+       "Bitwarden.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "img/bw_s0.png",
+     "at": "Bütün",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dört: Google",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "4 · Google Çeviri",
+   "credit": "Chrome Web Mağazası",
+   "shots": [
+    {
+     "path": "img/gt_head.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "cursor": [
+      [
+       0.896,
+       0.145,
+       "Çeviri.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "img/gt_s0.png",
+     "at": "Yabancı",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": [
+      1.0,
+      1.3
+     ],
+     "cursor": [
+      [
+       0.48,
+       0.19,
+       "seç,",
+       true
+      ],
+      [
+       0.36,
+       0.33,
+       "tıkla,",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dördü",
+   "type": "end",
+   "pose": "wave",
+   "bg": "img/dr_s0.png",
+   "items": [
+    "img/ubol_s0.png",
+    "img/bw_s0.png",
+    "img/gt_s0.png"
+   ],
+   "word": "ÜCRETSİZ",
+   "hl_at": "ücretsiz,"
+  }
+ ]
+}
