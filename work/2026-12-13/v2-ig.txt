@@ -1,0 +1,14 @@
+ChatGPT'ye yazdıkların, sen kapatmadıysan modeli eğitmek için kullanılabiliyor.
+
+İki ayar. Ücretsiz planda da var.
+
+1. Ayarlar > Veri kontrolleri > "Modeli herkes için iyileştir" seçeneğini kapat. Hesap genelinde geçerli, telefonda da bilgisayarda da.
+2. Özel bir şey soracaksan Geçici sohbet aç. Geçmişinde görünmez, bellek oluşturmaz, modeli eğitmek için kullanılmaz. Güvenlik için en fazla 30 gün saklanabiliyor.
+
+Bir not: bir cevaba beğen ya da beğenme verirsen, o sohbet yine eğitimde kullanılabiliyor. OpenAI'ın kendi yardım sayfası böyle yazıyor, o yüzden özel bir sohbette beğeni düğmesine basmadan önce bir düşün.
+
+Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin. App Store ya da Google Play'de "sonra." ara.
+
+Kaynak: OpenAI Yardım Merkezi (help.openai.com)
+
+#chatgpt #yapayzeka #gizlilik #teknoloji #pratikbilgi

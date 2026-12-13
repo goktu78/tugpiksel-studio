@@ -1,0 +1,15 @@
+Bu beş talimatı kimse söylemiyor, ChatGPT seni bir anda anlamaya başlıyor.
+
+1. Kısa ve net cevap ver.
+2. Benimle sen diye konuş.
+3. Emin değilsen söyle.
+4. Eksik bilgi varsa önce soru sor.
+5. Sonunda üç maddelik özet ver.
+
+Nereye yapıştırılıyor? Ayarlar > Kişiselleştirme > Özel talimatlar. Kaydettiğin an bütün sohbetlerine uygulanıyor, yenilerine de eskilerine de. Bitti. Claude'da da Ayarlar'daki talimatlar kısmına aynen koyuyorsun.
+
+👇 Yoruma LİSTE yaz, kopyala yapıştır hazır tam halini DM'den göndereyim.
+
+Fotoğraf: Mina Rad / Unsplash
+
+#chatgpt #yapayzeka #claude #prompt #pratikbilgi
