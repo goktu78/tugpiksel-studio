@@ -1,0 +1,10 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+ "keywords":["LİSTE"],
+ "beats":[
+  {"at":"^","type":"hook","pose":"fists","bg":"img/img_us_type.jpg","items":["img/img_list.png","img/img_instr.png","img/img_us_type.jpg"]},
+  {"at":"Kısa cevap","type":"broll","pose":"point","label":"5 talimat","shots":[
+    {"path":"img/img_list.png","fit":"window","focus":[0.4,0.5],"zoom":[1.0,1.1]}]},
+  {"at":"Hepsini Ayarlar,","type":"broll","pose":"thumbs","label":"Özel talimatlar","shots":[
+    {"path":"img/img_instr.png","fit":"window","focus":[0.55,0.45],"zoom":[1.0,1.12],"cursor":[[0.18,0.286,"Kişiselleştirme,",true],[0.6,0.45,"yapıştır,",true]]}]},
+  {"at":"Hazır","type":"end","pose":"wave","bg":"img/img_us_type.jpg","items":["img/img_list.png","img/img_instr.png","img/img_us_type.jpg"],"word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+ ]}

@@ -1,0 +1,3 @@
+Bu beş talimatı kimse söylemiyor, ChatGPT seni bir anda anlamaya başlıyor.
+Kısa cevap ver. Sen diye konuş. Emin değilsen söyle. Önce soru sor. Sonunda üç maddelik özet ver.
+Hepsini Ayarlar, Kişiselleştirme, Özel talimatlar alanına yapıştır, Claude'da da çalışıyor. Hazır halini istiyorsan yoruma LİSTE yaz, sana mesajla göndereyim.

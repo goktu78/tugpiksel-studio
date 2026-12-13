@@ -1,0 +1,15 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+ "keywords":["Clipchamp.","Bağlantısı.","Designer."],
+ "beats":[
+  {"at":"^","type":"hook","pose":"fists","bg":"img/img_ds_create.png","items":["img/img_cc_hero.png","img/img_pl_hero.png","img/img_ds_hero.png"]},
+  {"at":"Bir: Clipchamp.","type":"broll","pose":"point","label":"1 · Clipchamp","credit":"clipchamp.com","shots":[
+    {"path":"img/img_cc_hero.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.12],"cursor":[[0.16,0.66,"kurgular,",true]]},
+    {"path":"img/img_cc_share.png","at":"filigransız","fit":"window","focus":[0.45,0.45],"zoom":[1.0,1.15]}]},
+  {"at":"İki: Telefon","type":"broll","pose":"thumbs","label":"2 · Telefon Bağlantısı","credit":"microsoft.com/tr-tr","shots":[
+    {"path":"img/img_pl_hero.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]},
+    {"path":"img/img_pl_call.png","at":"aramaları","fit":"window","focus":[0.6,0.5],"zoom":[1.0,1.15]}]},
+  {"at":"Üç: Microsoft","type":"broll","pose":"point","label":"3 · Microsoft Designer","credit":"microsoft.com","shots":[
+    {"path":"img/img_ds_hero.png","fit":"window","focus":[0.55,0.45],"zoom":[1.0,1.15]},
+    {"path":"img/img_ds_create.png","at":"Yazıyla","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.12]}]},
+  {"at":"Üçü","type":"end","pose":"wave","bg":"img/img_ds_create.png","items":["img/img_cc_hero.png","img/img_pl_call.png","img/img_ds_hero.png"],"word":"ÜCRETSİZ","hl_at":"ücretsiz,"}
+ ]}
