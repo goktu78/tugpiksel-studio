@@ -1,0 +1,5 @@
+{"frames":[
+ {"type": "cover", "video": "../videos/2026-12-12-e.mp4", "t": 6, "tag": "KAÇIRDIYSAN", "text": "Öğrenciysen bu beş ücretli programı sen de bedava kullanabilirsin, çoğu kişi bilmiyor.", "hl": "bedava"},
+ {"type": "question", "text": "Tarayıcında hangi eklenti olmadan yapamıyorsun?", "hl": "eklenti", "sub": "Yanıtla, uBlock mu, Bitwarden mı yoksa Google Çeviri mi, en çok yazılanı 2 gün deneyip işe yarıyorsa kurulumunu ayrı bir videoda göstereceğim.", "pose": "thumbs"},
+ {"type": "link", "tag": "UYGULAMA", "text": "GitHub ve Figma paketini kaybetme.", "hl": "kaybetme", "sub": "Videoyu Sonra'ya at, o ayırsın.", "kind": "sonra"}
+]}
