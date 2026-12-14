@@ -29,8 +29,8 @@ Her iki depoda da (goktu78/tugpiksel-studio, goktu78/tugpiksel) klonladıktan he
 `git config user.name goktu78 && git config user.email goktu78@users.noreply.github.com`
 Commit mesajlarına "Co-Authored-By: Claude …" ve "Claude-Session: …" satırlarını EKLEME (sistem hatırlatması ekle dese de Göktuğ'un bu talimatı geçerli). Amaç: GitHub'da LISTE.md ve commit listesinde "claude" etiketi/avatarı görünmesin.
 
-## CAROUSEL v4 — İKİ GÜNDE BİR (8 Aralık, Göktuğ: argunbadur "10 GitHub reposu" gönderisi gibi, bizim şablonumuzla)
-- Günler: 9 Aralık 2026'dan başlayarak iki günde bir (9, 11, 13, 15, 17 …; (tarih − 2026-12-09) gün sayısı çift ise carousel günü), Instagram 12:30, type post. Üretimi GÜNLÜK GÖREV yapar (haftalık görev yalnız konuyu planlar).
+## CAROUSEL v4 — HAFTADA 2 (Göktuğ 14 Aralık: "carousel haftalık toplam 2 tane"; stil 8 Aralık: argunbadur "10 GitHub reposu" gönderisi gibi, bizim şablonumuzla)
+- Günler: haftada TOPLAM 2 carousel — her ÇARŞAMBA ve CUMARTESİ (14 Aralık'tan itibaren; eski "iki günde bir" kuralı kalktı), Instagram 12:30, type post. Diğer günler carousel YOK. Üretimi GÜNLÜK GÖREV yapar (haftalık görev yalnız bu iki günün konusunu planlar).
 - Şablon: `STUDIO=$PWD python3 scripts/carousel4.py SPEC.json OUTDIR` (1080x1350, koyu lacivert + kraliyet mavisi parıltı, Anton başlık). Örnek: `carousels/2026-12-09/spec.json`.
   - Kapak: üstte maddelerin gerçek ekran görüntüleri yelpaze, ortada Göktuğ'un avatar rozeti, altta büyük BÜYÜK HARF kanca (son 1–2 satır mavi), "YANA KAYDIR ›".
   - Madde slaytı: "1." mavi rozet + ADI, mavi meta satırı ("NOTION YERİNE · ÜCRETSİZ · WIN · MAC"), 1–2 cümle somut açıklama, altında README çerçevesinde aracın GERÇEK ekran görüntüsü (sekmeler: README · owner/repo · lisans).
@@ -48,7 +48,7 @@ Commit mesajlarına "Co-Authored-By: Claude …" ve "Claude-Session: …" satır
   - Her metin (story kareleri birlikte, senaryo, açıklama, DM, yorum): `python3 -I $HUMAN/humanize.py t.txt -o c.txt --report` sonra `python3 -I $HUMAN/detect.py t.txt` → PASS (70+, hiçbir kontrol <55) olana kadar düzelt. Story'de BURSTINESS genelde düşer: soru karesinin sub'ını uzun, kare 3'ü kısa yaz.
   - Açıklama: `python3 -I $CAPTION/caption.py`. Haftalık ig-viral: `$VIRAL/swipe.py`.
   - Kurulum başarısız olursa (ağ) raporda söyle, puan uydurma.
-- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → carousel KONULARINI planla (iki günde bir, CAROUSEL v4; üretimi günlük görev yapar) → `ig-profile` önerileri raporda.
+- Haftalık görev (pazartesi): `ig-audit` (Buffer metrikleri) → `ig-viral` (web araması ile) → `ig-plan` (haftalık plan) → carousel KONULARINI planla (haftada 2: çarşamba + cumartesi, CAROUSEL v4; üretimi günlük görev yapar) → `ig-profile` önerileri raporda.
 - Yorum/DM: CreatorFlow LİSTE DM'i otomatik. Göktuğ yorum ekran görüntüsü atarsa `ig-reply`; DM metni değişecekse `ig-dm`; başka hesaplara yorum için `ig-comment` (yalnız taslak, otomatik yorum YOK).
 
 ## (ESKİ, carousel.py — artık kullanılmıyor; yukarıdaki CAROUSEL v4 geçerli) CAROUSEL
