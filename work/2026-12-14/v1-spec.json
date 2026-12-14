@@ -1,0 +1,17 @@
+{"audio":"voice.mp3","script":"script.txt","tail":0.9,"music_db":-22,
+ "keywords":["Pwned.","Machine.","VirusTotal.","Garden.","WindowSwap."],
+ "beats":[
+  {"at":"^","type":"hook","pose":"fists","bg":"img/ws2.png","items":["img/hibp.png","img/ws2.png","img/vt.png"]},
+  {"at":"Bir: Have","type":"broll","pose":"point","label":"1 · Have I Been Pwned","credit":"haveibeenpwned.com","shots":[
+    {"path":"img/hibp.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.18],"cursor":[[0.40,0.59,"yazıyorsun,",true],[0.625,0.59,"görüyorsun.",true]]}]},
+  {"at":"İki: Wayback","type":"broll","pose":"thumbs","label":"2 · Wayback Machine","credit":"web.archive.org","shots":[
+    {"path":"img/wb.png","fit":"window","focus":[0.55,0.25],"zoom":[1.0,1.2],"cursor":[[0.62,0.236,"Silinen",true]]}]},
+  {"at":"Üç: VirusTotal.","type":"broll","pose":"point","label":"3 · VirusTotal","credit":"virustotal.com","shots":[
+    {"path":"img/vt.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.15],"cursor":[[0.472,0.45,"Şüpheli",true]]}]},
+  {"at":"Dört: Radio","type":"broll","pose":"fists","label":"4 · Radio Garden","credit":"radio.garden","shots":[
+    {"path":"img/rg.png","fit":"window","focus":[0.6,0.55],"zoom":[1.0,1.2],"cursor":[[0.68,0.62,"çevir,",true]]}]},
+  {"at":"Beş: WindowSwap.","type":"broll","pose":"thumbs","label":"5 · WindowSwap","credit":"window-swap.com","shots":[
+    {"path":"img/ws.png","fit":"window","focus":[0.5,0.55],"zoom":[1.0,1.1],"cursor":[[0.5,0.54,"Başka",true]]},
+    {"path":"img/ws2.png","at":"manzara","fit":"window","focus":[0.45,0.45],"zoom":[1.0,1.15]}]},
+  {"at":"Hepsi","type":"end","pose":"wave","bg":"img/ws2.png","items":["img/hibp.png","img/vt.png","img/ws2.png"],"word":"ÜCRETSİZ","hl_at":"ücretsiz."}
+ ]}

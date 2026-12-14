@@ -1,0 +1,15 @@
+Bilmesi illegal hissettiren beş site. Beşinciyi açınca kapatamayacaksın.
+
+1. Have I Been Pwned (haveibeenpwned.com): e-posta adresini yaz, hangi veri sızıntılarında çıktığını gör. Çıktıysa o şifreyi hemen değiştir.
+2. Wayback Machine (web.archive.org): adresi yapıştır, silinmiş ya da değişmiş sayfanın kayıtlı eski hallerini aç.
+3. VirusTotal (virustotal.com): şüpheli linki ya da dosyayı 70'ten fazla antivirüs ve tarama servisiyle kontrol et. Kişisel belge yükleme, yüklenenler güvenlik firmalarıyla paylaşılıyor.
+4. Radio Garden (radio.garden): dünyayı çevir, yeşil noktaya dokun, o şehrin canlı radyosu çalsın.
+5. WindowSwap (window-swap.com): başka ülkelerde insanların kendi pencerelerinden çektiği manzaralar.
+
+Hepsi ücretsiz, üyelik yok. Beşinci tam bir zaman tuzağı. Bence ilk işin birinciyi denemek olsun, çıkan sonuç seni biraz korkutabilir ama en azından hangi şifreni değiştirmen gerektiğini öğrenmiş olursun. Bunu atlama yani.
+
+Kaydet, lazım olacak 📌
+
+Görseller: haveibeenpwned.com, web.archive.org, virustotal.com, radio.garden, window-swap.com
+
+#website #internet #gizlilik #teknoloji #pratikbilgi

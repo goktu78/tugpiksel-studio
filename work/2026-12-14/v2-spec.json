@@ -1,0 +1,16 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.2,"music_db":-22,
+ "keywords":["Anılar","gizle,","çıkar.","seç."],
+ "beats":[
+  {"at":"^","type":"hook","pose":"shrug","bg":"img/numbers.png","items":["img/edit.png","img/numbers.png","img/music.png"]},
+  {"at":"Google Fotoğraflar'ı","type":"broll","pose":"point","label":"Google Fotoğraflar Özeti","credit":"blog.google","shots":[
+    {"path":"img/blog.png","fit":"window","focus":[0.4,0.45],"zoom":[1.0,1.12]}]},
+  {"at":"Bir: görmek","type":"broll","pose":"point","label":"1 · Fotoğrafı değiştir, gizle","credit":"Google Fotoğraflar · resmi tanıtım","shots":[
+    {"path":"img/edit.png","fit":"window","focus":[0.4,0.35],"zoom":[1.0,1.12],"touch":true,"cursor":[[0.35,0.30,"değiştir",true]]}]},
+  {"at":"İki: belirli","type":"broll","pose":"thumbs","label":"2 · Kişiyi gizle","credit":"Google Fotoğraflar · resmi tanıtım","shots":[
+    {"path":"img/edit.png","fit":"window","focus":[0.4,0.5],"zoom":[1.1,1.2],"touch":true,"cursor":[[0.30,0.48,"kişileri",true]]}]},
+  {"at":"Üç: müziği","type":"broll","pose":"fists","label":"3 · Müziği değiştir","credit":"Google Fotoğraflar · resmi tanıtım","shots":[
+    {"path":"img/music.png","fit":"window","focus":[0.45,0.55],"zoom":[1.0,1.12],"touch":true,"cursor":[[0.45,0.55,"seç.",true]]}]},
+  {"at":"Bende","type":"broll","pose":"point","label":"Yüz grupları + yedekleme açık","credit":"support.google.com/photos","shots":[
+    {"path":"img/numbers.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]}]},
+  {"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+ ]}

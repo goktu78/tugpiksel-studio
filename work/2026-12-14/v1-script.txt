@@ -1,0 +1,7 @@
+Bilmenin illegal hissettirdiği beş site. Beşinciyi açınca bir daha kapatamayacaksın.
+Bir: Have I Been Pwned. E-posta adresini yazıyorsun, hangi şirketin sızıntısında senin bilgilerin de çıkmış, tek tek görüyorsun.
+İki: Wayback Machine. Silinen sayfa geri gelir.
+Üç: VirusTotal. Şüpheli linki yetmişten fazla antivirüsle tarar.
+Dört: Radio Garden. Dünyayı çevir, dinle.
+Beş: WindowSwap. Başka bir ülkede birinin penceresinden manzara açar, ben açınca kapatamadım.
+Hepsi ücretsiz. Kaydet, lazım olacak.

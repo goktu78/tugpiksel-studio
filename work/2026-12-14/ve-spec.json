@@ -1,0 +1,10 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+ "keywords":["LİSTE"],
+ "beats":[
+  {"at":"^","type":"hook","pose":"fists","bg":"img/us_phone.jpg","items":["img/list.png","img/us_phone.jpg","img/calls.png"]},
+  {"at":"Sohbet kilidi,","type":"broll","pose":"point","label":"5 WhatsApp özelliği","shots":[
+    {"path":"img/list.png","fit":"window","focus":[0.4,0.55],"zoom":[1.0,1.08],"cursor":[[0.09,0.254,"kilidi,",true],[0.09,0.40,"Kendine",true],[0.09,0.547,"Bilinmeyen",true],[0.09,0.694,"Kısıtlı",true],[0.09,0.84,"Tek",true]]}]},
+  {"at":"Dördü","type":"broll","pose":"shrug","label":"Ayarlar › Gizlilik › Aramalar","shots":[
+    {"path":"img/calls.png","fit":"window","focus":[0.6,0.4],"zoom":[1.0,1.12],"touch":true,"cursor":[[0.875,0.38,"Ayarlar'da",true]]}]},
+  {"at":"Hepsini","type":"end","pose":"wave","bg":"img/us_phone.jpg","items":["img/list.png","img/calls.png","img/us_phone.jpg"],"word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+ ]}
