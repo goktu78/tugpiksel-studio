@@ -161,6 +161,7 @@ CreatorFlow, HANGİ gönderiye LİSTE yazılırsa yazılsın aynı LISTE.md link
 - Dosya `videos/YYYY-MM-DD-e.mp4`. Buffer'da yalnız Instagram (reel, shouldShareToFeed true, isAiGenerated false), 20:30. Açıklama: kanca + madde adları + "👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim." + 5–6 hashtag + görsel kredisi.
 
 ## Story (HER GÜN, sadece Instagram) — ayrı görev çalıştırır
+- **GÜNDE 1 KARE (Göktuğ 13 Aralık: "storyi günlük 1 tane at").** Her gün tek kare, 19:30. Tip dönüşümlü: cover → question → link → cover … (en son stories/*/spec.json tek kareyse sıradaki tip; link karesinde liste/sonra kendi arasında dönüşümlü). Aşağıdaki 3 kare / 3 dakika ara kuralı artık geçersiz; kare tanımları aynen geçerli.
 - İçerik: DÜNÜN (yoksa son iki günün) yayınlanmış videoları ve carousel'leri (log.md'den, İPTAL hariç). Bugünün videosu değil — izlenmeyenleri geri çağırmak amaç. Art arda iki gün aynı videoyu kapak yapma.
 - 3 kare, `STUDIO=$PWD python3 scripts/stories2.py SPEC OUTDIR` (v2 stili; spec örneği `example_story_v2.json`; eski stories.py KULLANILMAZ). Önce `ig-story` + `ig-human` skill'leriyle kare metinlerini yaz:
   - Kare 1 `cover` {video: "../videos/<dosya>.mp4", t: kancanın en güçlü saniyesi, tag "KAÇIRDIYSAN", text, hl}: son iki günün en güçlü videosundan kare, telefon kartında + merak cümlesi.
