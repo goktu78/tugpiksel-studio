@@ -1,0 +1,18 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.2,"music_db":-22,
+ "keywords":["Çalıştır","tanıma","Yapışkan"],
+ "beats":[
+  {"at":"^","type":"hook","pose":"shrug","bg":"img/dark.jpg","items":["img/run_real.png","img/sticky.png","img/hello.png"]},
+  {"at":"Bir: otuz","type":"broll","pose":"point","label":"1 · Yeni Çalıştır penceresi","credit":"devblogs.microsoft.com","shots":[
+    {"path":"img/run_real.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.15]}]},
+  {"at":"Ayarlar,","type":"broll","pose":"point","label":"1 · Yeni Çalıştır penceresi","credit":"Microsoft KB5132057 notları","shots":[
+    {"path":"img/run.png","fit":"window","focus":[0.5,0.55],"zoom":[1.0,1.1],"cursor":[[0.46,0.48,"Gelişmiş'ten",true],[0.88,0.67,"aç.",true]]}]},
+  {"at":"İki: yüz","type":"broll","pose":"thumbs","label":"2 · Karanlıkta yüz tanıma","credit":"Fotoğraf: Clint Patterson / Unsplash","shots":[
+    {"path":"img/dark.jpg","fit":"cover","focus":[0.6,0.5],"zoom":[1.0,1.15]}]},
+  {"at":"ekranı","type":"broll","pose":"point","label":"2 · Karanlıkta yüz tanıma","credit":"Microsoft KB5132057 notları","shots":[
+    {"path":"img/hello.png","fit":"window","focus":[0.4,0.55],"zoom":[1.0,1.1],"cursor":[[0.26,0.65,"tanıyor.",true]]}]},
+  {"at":"Üç: Shift'e","type":"broll","pose":"shrug","label":"3 · Yapışkan Tuşlar uyarısı","credit":"Microsoft KB5132057 notları","shots":[
+    {"path":"img/sticky.png","fit":"window","focus":[0.45,0.5],"zoom":[1.0,1.1],"keys":[["Shift","beş"]],"cursor":[[0.355,0.67,"içinden",true]]}]},
+  {"at":"Sende","type":"broll","pose":"point","label":"Windows Update","credit":"KB5135566 · 8 Aralık 2026","shots":[
+    {"path":"img/update.png","fit":"window","focus":[0.4,0.5],"zoom":[1.0,1.1],"cursor":[[0.355,0.48,"Güncellemeye",true]]}]},
+  {"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+ ]}

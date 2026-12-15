@@ -1,0 +1,208 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 0.9,
+ "music_db": -22,
+ "keywords": [
+  "geçmişi.",
+  "sabitleme.",
+  "Wi-Fi",
+  "Arat."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "img/cts2.png",
+   "items": [
+    "img/notif_c.png",
+    "img/cts2.png",
+    "img/wifi_c.png"
+   ]
+  },
+  {
+   "at": "Bir: Bildirim",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Bildirim geçmişi",
+   "credit": "support.google.com/android",
+   "shots": [
+    {
+     "path": "img/notif_steps.png",
+     "fit": "window",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "cursor": [
+      [
+       0.17,
+       0.49,
+       "önemli",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "img/notif_c.png",
+     "at": "Ayarlar,",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.22,
+       0.54,
+       "Bildirimler.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: Uygulama",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · Uygulama sabitleme",
+   "credit": "Ayarlar › Güvenlik › Gelişmiş",
+   "shots": [
+    {
+     "path": "img/pin_c.png",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.875,
+       0.43,
+       "verdin",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: Wi-Fi",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · Wi-Fi'ı QR ile paylaş",
+   "credit": "Wi-Fi › ağ ayarı › Paylaş",
+   "shots": [
+    {
+     "path": "img/wifi_c.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.5,
+       0.7,
+       "karekodu",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dört: Seçerek",
+   "type": "broll",
+   "pose": "fists",
+   "label": "4 · Seçerek Arat",
+   "credit": "support.google.com/android",
+   "shots": [
+    {
+     "path": "img/cts_steps.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.65
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "cursor": [
+      [
+       0.12,
+       0.58,
+       "basılı",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "daire",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "4 · Seçerek Arat",
+   "credit": "blog.google",
+   "shots": [
+    {
+     "path": "img/cts2.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.55
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.58,
+       0.62,
+       "daire",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kaydet,",
+   "type": "end",
+   "pose": "wave",
+   "bg": "img/cts2.png",
+   "items": [
+    "img/notif_c.png",
+    "img/wifi_c.png",
+    "img/cts2.png"
+   ],
+   "word": "KAYDET",
+   "hl_at": "Kaydet,"
+  }
+ ]
+}
