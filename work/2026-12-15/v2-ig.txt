@@ -1,0 +1,11 @@
+Windows'a geçen hafta 3 yenilik geldi, sen büyük ihtimalle hiçbirini görmedin. Normal.
+
+1. Yeni Çalıştır penceresi: Ayarlar > Sistem > Gelişmiş'ten aç, Win + R ile gelir. Karanlık mod var, ~\ yazınca kullanıcı klasörüne gider.
+2. Yüz tanıma karanlıkta: Windows Hello yüz tanıma, karanlık odada ekranı kısa süre aydınlatıp seni tanıyor. Ayarlar > Hesaplar > Oturum açma seçenekleri > Yüz tanıma (Windows Hello) altında aç. Varsayılan kapalı. Ben ilk iş bunu açtım, sen de aç.
+3. Yapışkan Tuşlar. Hani oyunda falan: Shift'e yanlışlıkla 5 kez basınca çıkan o sinir bozucu uyarıyı artık uyarının içinden kapatıyorsun, yani bir daha Ayarlar'da erişilebilirlik menülerinde kaybolman gerekmiyor, ben yıllarca uğraştım bununla.
+
+Aralık 2026 güncellemesi (KB5135566, 8 Aralık), Windows 11 25H2 ve 26H2, ücretsiz. Yenilikler kademeli açılıyor. Sende hâlâ yok mu? Ayarlar > Windows Update, bir bak.
+Bu videoyu da Sonra'ya kaydet, ben de öyle yapıyorum, sonra bulmak kolay oluyor 📌
+
+Görseller: Microsoft (devblogs.microsoft.com, KB5132057 sürüm notları), Fotoğraf: Clint Patterson / Unsplash
+#windows11 #windows #bilgisayar #pratikbilgi #teknoloji

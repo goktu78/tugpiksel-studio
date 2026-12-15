@@ -1,0 +1,13 @@
+Android kullanıcıları: telefonunda 4 özellik yıllardır kapalı duruyor. Hangisini biliyordun? Ben ikisini.
+
+1. Bildirim geçmişi: yanlışlıkla kaydırıp sildiğin bildirimi geri okursun. Ayarlar / Bildirimler / Bildirim geçmişi.
+2. Uygulama sabitleme: telefonu çocuğa verdin mi o uygulamadan çıkamaz. Ayarlar / Güvenlik / Gelişmiş / Uygulama sabitleme.
+3. Wi-Fi'ı QR ile paylaş: bağlı olduğun ağın ayarına gir, Paylaş ya da QR kodu de, karşıdaki kendi kamerasıyla okutur ve sen o uzun şifreyi harf harf söylemek zorunda kalmazsın, misafir gelince ben en çok bunu kullanıyorum.
+4. Seçerek Arat: ana sayfa düğmesine ya da alttaki çubuğa basılı tut, ekrandakini daire içine al, Google arasın. (Pixel 6 ve sonrası, Galaxy S24 gibi bazı modeller)
+Dördüncüsü favorim.
+
+Menü adları markaya göre biraz değişir, sende farklıysa ayarlarda ara kısmına yaz, çıkar. Hepsi ücretsiz.
+Kaydet, bir gün mutlaka lazım olacak, özellikle de telefonu çocuğa verdiğin o gün 📌
+
+Görseller: Android Yardım (support.google.com), blog.google; ayar ekranları yeniden oluşturuldu.
+#android #androidipuçları #pratikbilgi #telefon #teknoloji
