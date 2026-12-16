@@ -1,0 +1,140 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.2,
+ "music_db": -22,
+ "keywords": [
+  "Kontrol'ü",
+  "Şifre",
+  "sızıntısında"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "img/m2_c.png",
+   "items": [
+    "img/chrome_help.png",
+    "img/m2_c.png",
+    "img/pw.png"
+   ]
+  },
+  {
+   "at": "Sağ",
+   "type": "broll",
+   "pose": "point",
+   "label": "Chrome › Diğer menüsü",
+   "credit": "Chrome Yardım · support.google.com",
+   "shots": [
+    {
+     "path": "img/m1_c.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "cursor": [
+      [
+       0.957,
+       0.066,
+       "noktaya",
+       true
+      ],
+      [
+       0.7,
+       0.363,
+       "doldurma,",
+       true
+      ],
+      [
+       0.236,
+       0.388,
+       "Yöneticisi.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Soldan",
+   "type": "broll",
+   "pose": "point",
+   "label": "Google Şifre Yöneticisi › Kontrol",
+   "credit": "yeniden oluşturuldu · değerler örnek",
+   "shots": [
+    {
+     "path": "img/m2_c2.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "cursor": [
+      [
+       0.086,
+       0.31,
+       "Kontrol'ü",
+       true
+      ],
+      [
+       0.7,
+       0.42,
+       "çıkmış,",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Çıkanı",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Chrome'da şifreleri yönetme",
+   "credit": "support.google.com/chrome",
+   "shots": [
+    {
+     "path": "img/chrome_help.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ücretsiz,",
+   "type": "end",
+   "pose": "fists",
+   "items": [
+    "img/m2_c.png",
+    "img/chrome_help.png",
+    "img/pw.png"
+   ],
+   "bg": "img/m2_c.png",
+   "word": "ÜCRETSİZ",
+   "hl_at": "Ücretsiz,"
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

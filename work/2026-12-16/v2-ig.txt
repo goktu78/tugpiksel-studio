@@ -1,0 +1,10 @@
+Sen bu Chrome ayarına hiç bakmadıysan, sızmış bir şifrenle hesabın her an çalınabilir. Kontrolü 10 saniye sürüyor ya, valla bakmamak ayıp.
+
+Bilgisayarda: sağ üstteki üç nokta (Diğer) > Şifreler ve otomatik doldurma > Google Şifre Yöneticisi > soldan Kontrol.
+Kaydettiğin şifrelerden hangisi bir veri sızıntısında çıkmış, tek tek gösteriyor. Tekrar kullandığın ve zayıf olanları da ayrıca listeliyor, yani hangisinden başlaman gerektiğini de söylemiş oluyor.
+
+Çıkan var mı? Hemen değiştir. Hele aynı şifreyi başka yerde de kullanıyorsan, oralarda da. İlk açtığında listeye şaşırabilirsin. Normal.
+Ücretsiz. Üstelik telefonundaki Chrome'da da Şifre Yöneticisi'nin içinde var.
+
+Görseller: Chrome Yardım (support.google.com/chrome), passwords.google.com; Şifre Yöneticisi ekranları örnek değerlerle yeniden oluşturuldu.
+#chrome #şifre #siberguvenlik #pratikbilgi #teknoloji

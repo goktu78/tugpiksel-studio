@@ -1,0 +1,131 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "img/c.png",
+   "items": [
+    "img/gem.png",
+    "img/c.png",
+    "img/l.png"
+   ]
+  },
+  {
+   "at": "yazdıklarını",
+   "type": "broll",
+   "pose": "point",
+   "label": "",
+   "credit": "support.google.com/gemini",
+   "shots": [
+    {
+     "path": "img/gem.png",
+     "fit": "cover",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kimlik",
+   "type": "broll",
+   "pose": "point",
+   "label": "",
+   "credit": "",
+   "shots": [
+    {
+     "path": "img/l.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "cursor": [
+      [
+       0.06,
+       0.2,
+       "numaran,",
+       true
+      ],
+      [
+       0.06,
+       0.355,
+       "bilgin,",
+       true
+      ],
+      [
+       0.06,
+       0.51,
+       "şifrelerin,",
+       true
+      ],
+      [
+       0.06,
+       0.665,
+       "sağlık",
+       true
+      ],
+      [
+       0.06,
+       0.82,
+       "gizli",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hepsinin",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "",
+   "credit": "",
+   "shots": [
+    {
+     "path": "img/c.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İstiyorsan",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "img/l.png",
+    "img/gem.png",
+    "img/c.png"
+   ],
+   "bg": "img/l.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}
