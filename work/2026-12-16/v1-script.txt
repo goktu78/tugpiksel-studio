@@ -1,0 +1,6 @@
+Sen iPhone'unda Düşük Güç Modu'nu hâlâ elle açıyorsan, bu üç otomasyonu bilmiyorsun.
+Kestirmeler, Otomasyon, artıya dokun.
+Bir: Pil Düzeyi. Yüzde yirminin altına indiğinde Düşük Güç Modu kendiliğinden açılsın.
+İki: Şarj Aleti. Telefonu şarja taktığında kapansın, çıkardığında açılsın.
+Üç: Günün Belirli Bir Saati. Gece on birde açılsın, sabaha kadar pil gitmesin.
+Kaydet, lazım olacak.

@@ -1,0 +1,21 @@
+{
+ "audio": "voice.mp3", "script": "script.txt", "tail": 1.8, "music_db": -22,
+ "keywords": ["Pil", "Şarj", "Saati."],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "img/c_c.png", "items": ["img/apple_real.png", "img/b_c.png", "img/f_c.png"]},
+  {"at": "Kestirmeler,", "type": "broll", "pose": "point", "label": "Kestirmeler › Otomasyon", "credit": "Kestirmeler Kullanma Kılavuzu · support.apple.com",
+   "shots": [{"path": "img/a_c.png", "fit": "cover", "focus": [0.5, 0.25], "zoom": [1.0, 1.06], "touch": true, "cursor": [[0.933, 0.186, "artıya", true]]}]},
+  {"at": "Bir: Pil", "type": "broll", "pose": "point", "label": "1 · Pil Düzeyi", "credit": "Kestirmeler Kullanma Kılavuzu · support.apple.com",
+   "shots": [
+    {"path": "img/b_c.png", "fit": "cover", "focus": [0.5, 0.55], "zoom": [1.0, 1.08], "touch": true, "cursor": [[0.3, 0.547, "Pil", true]]},
+    {"path": "img/c_c.png", "at": "Yüzde", "fit": "cover", "focus": [0.5, 0.6], "zoom": [1.0, 1.08], "touch": true, "cursor": [[0.5, 0.896, "indiğinde", true]]},
+    {"path": "img/f_c.png", "at": "kendiliğinden", "fit": "cover", "focus": [0.5, 0.3], "zoom": [1.05, 1.18]}]},
+  {"at": "İki: Şarj", "type": "broll", "pose": "thumbs", "label": "2 · Şarj Aleti", "credit": "Kestirmeler Kullanma Kılavuzu · support.apple.com",
+   "shots": [
+    {"path": "img/b_c.png", "fit": "cover", "focus": [0.5, 0.6], "zoom": [1.0, 1.08], "touch": true, "cursor": [[0.3, 0.64, "Aleti.", true]]},
+    {"path": "img/d_c.png", "at": "Telefonu", "fit": "cover", "focus": [0.5, 0.35], "zoom": [1.0, 1.1], "touch": true, "cursor": [[0.5, 0.368, "taktığında", true]]}]},
+  {"at": "Üç: Günün", "type": "broll", "pose": "point", "label": "3 · Günün Belirli Bir Saati", "credit": "Kestirmeler Kullanma Kılavuzu · support.apple.com",
+   "shots": [{"path": "img/e_c.png", "fit": "cover", "focus": [0.5, 0.55], "zoom": [1.0, 1.1], "touch": true, "cursor": [[0.5, 0.546, "birde", true], [0.5, 0.718, "sabaha", true]]}]},
+  {"at": "Kaydet,", "type": "end", "pose": "wave", "items": ["img/b_c.png", "img/apple_real.png", "img/e_c.png"], "bg": "img/c_c.png", "word": "OTOMATİK", "hl_at": "Kaydet,"}
+ ]
+}

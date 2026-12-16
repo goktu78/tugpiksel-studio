@@ -1,0 +1,22 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#F2F2F7;font-family:-apple-system,'SF Pro Text','Inter',sans-serif;width:1179px;height:2556px;overflow:hidden;color:#000;position:relative}
+.sb{height:162px;display:flex;justify-content:space-between;align-items:flex-end;padding:0 96px 26px;font-weight:600;font-size:51px}
+.nav{padding:10px 48px 0;color:#007AFF;font-size:51px;height:120px;display:flex;align-items:center;justify-content:space-between}
+.nav .plus{font-size:96px;font-weight:300;line-height:1}
+h1{font-size:102px;font-weight:700;padding:6px 48px 40px;letter-spacing:-1px}
+h2{font-size:56px;font-weight:600;text-align:center;padding:10px 48px 30px}
+.hdr{font-size:39px;color:#6D6D72;text-transform:uppercase;padding:34px 96px 18px}
+.grp{background:#fff;margin:0 48px;border-radius:30px;overflow:hidden}
+.row{display:flex;align-items:center;min-height:140px;padding:0 42px 0 48px;position:relative;font-size:51px}
+.row+.row:after{content:'';position:absolute;top:0;left:177px;right:0;height:2px;background:#E2E2E7}
+.ic{width:87px;height:87px;border-radius:20px;margin-right:42px;flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-size:50px}
+.lb{flex:1}.vl{color:#8A8A8E;margin-right:24px}.ch{color:#C4C4C7;font-size:56px;font-weight:600}
+.chk{color:#007AFF;font-size:56px;font-weight:600}
+.tabs{position:absolute;bottom:0;left:0;right:0;height:250px;background:rgba(249,249,249,.96);border-top:2px solid #ddd;display:flex;justify-content:space-around;padding-top:30px;font-size:34px;color:#8A8A8E}
+.tabs div{text-align:center;width:300px}.tabs .on{color:#007AFF}.tabs i{display:block;width:80px;height:80px;margin:0 auto 10px;border-radius:22px;background:currentColor;opacity:.85}
+.card{background:#fff;margin:0 48px;border-radius:30px;padding:46px 48px;font-size:54px;line-height:1.35}
+.tok{color:#007AFF;font-weight:600}
+.big{font-size:150px;font-weight:300;text-align:center;padding:30px 0}
+.slider{height:16px;background:#E2E2E7;border-radius:8px;margin:40px 60px;position:relative}.slider b{position:absolute;left:0;top:0;bottom:0;width:20%;background:#007AFF;border-radius:8px}
+.slider i{position:absolute;left:20%;top:-34px;width:84px;height:84px;margin-left:-42px;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.btn{position:absolute;right:48px;top:200px;color:#007AFF;font-size:51px;font-weight:600}

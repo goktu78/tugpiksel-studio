@@ -1,0 +1,15 @@
+Sen iPhone'unda Düşük Güç Modu'nu hâlâ elle açıyorsan, bu 3 otomasyonu bilmiyorsun. Bir kere kur, unut gitsin.
+
+Kestirmeler uygulaması / Otomasyon / sağ üstteki + / Kişisel Otomasyon Yarat.
+
+1. Pil Düzeyi: %20'nin Altına İndiğinde. İşlem olarak Düşük Güç Modu'nu Aç.
+2. Şarj Aleti: Bağlı olunca kapat, Bağlı Değil olunca aç. İki ayrı otomasyon. O kadar.
+3. Günün Belirli Bir Saati: 23:00, Günlük. Gece telefon boşta dururken pil gitmesin.
+
+Bak. Ben en çok ikinciyi seviyorum. Şarjdan çıkardığın an mod kendiliğinden açılıyor ya, sen de hiç düşünmüyorsun bile, valla en rahatı bu.
+Hepsi ücretsiz, iPhone'da zaten yüklü. Kurulumu iki dakika sürmez yani.
+
+Kaydet, lazım olacak 📌
+
+Görseller: Kestirmeler Kullanma Kılavuzu (support.apple.com); ekranlar yeniden oluşturuldu.
+#iphone #iphoneipuçları #pratikbilgi #kestirmeler #teknoloji
