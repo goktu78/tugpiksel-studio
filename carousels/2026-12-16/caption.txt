@@ -1,0 +1,14 @@
+Sen bu 6 bedava programı Windows'una kurarsan, bir daha asla silmezsin. Hepsi açık kaynak, hepsi bedava. Ben yeni bilgisayarda ilk iş bunları kuruyorum.
+
+ShareX'le başla. Ekran görüntüsü, ekran kaydı ve GIF işini tek başına yapıyor ya, resimdeki yazıyı bile kopyalıyor. Espanso? Kısa kod yazıyorsun, adresin, imzan, IBAN'ın, her gün elle yazıp durduğun o uzun e-posta kalıbı, hangi programda olursan ol kendiliğinden çıkıyor. KeePassXC de şifrelerini buluta değil, kendi bilgisayarındaki şifreli bir dosyaya koyuyor.
+
+Bulk Crap Uninstaller mı? Valla adı komik, ama onlarca programı tek seferde, artığıyla birlikte siliyor.
+
+WinDirStat da "C: neden doldu" sorusunun cevabı, diski renkli kutulara bölüp gösteriyor. Benim favorim bu, sen de C: diskine bir kere tara. Files da işte Windows Gezgini'nin sekmeli, iki panelli, olması gereken hali.
+
+Reklam yok ki. Üyelik de yok. Windows 10 ve 11'de altısı da çalışıyor, Espanso ile KeePassXC'yi bence Mac'e bile kur. Sende hangisi vardı, yaz bakalım, merak ettim açıkçası?
+
+👇 Yoruma LİSTE yaz, altısının resmi indirme linklerini DM'den göndereyim.
+
+Görseller: resmi siteler (getsharex.com, bcuninstaller.com, windirstat.net, files.community) ve GitHub depoları (espanso/espanso, keepassxreboot/keepassxc)
+#windows #bedavaprogram #açıkkaynak #pratikbilgi #bilgisayar

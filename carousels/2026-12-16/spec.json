@@ -1,0 +1,32 @@
+{
+ "template": "carousel4",
+ "title": "Windows'una kurarsan bir daha silmeyeceğin 6 bedava program",
+ "cover": {
+  "shots": ["img/windirstat.png", "img/files.png", "img/bcu.png"],
+  "bg": "img/files.png",
+  "pose": "fists",
+  "lines": [["SEN BU 6 BEDAVA PROGRAMI", null], ["WINDOWS'UNA KURARSAN,", null], ["BİR DAHA", 1], ["ASLA SİLMEZSİN.", 1]]
+ },
+ "items": [
+  {"name": "ShareX", "meta": "SNIPPING TOOL'UN ÜSTÜ · ÜCRETSİZ · WINDOWS", "repo": "ShareX/ShareX", "license": "GPL-3.0", "image": "img/sharex.png",
+   "desc": "Ekran görüntüsü, ekran kaydı ve GIF tek programda. Görüntünün üstüne ok, yazı, bulanıklık eklersin; resimdeki yazıyı da kopyalar.", "url": "https://getsharex.com"},
+  {"name": "Espanso", "meta": "METİN KISALTMA · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "espanso/espanso", "license": "GPL-3.0", "image": "img/espanso.png",
+   "desc": ":imza yazarsın, tam imzan çıkar. Sık yazdığın adres, IBAN, e-posta kalıbı gibi metinleri kısa kodla her programda yazdırır.", "url": "https://espanso.org"},
+  {"name": "KeePassXC", "meta": "ŞİFRE KASASI · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "keepassxreboot/keepassxc", "license": "GPL-3.0", "image": "img/keepassxc.png",
+   "desc": "Şifrelerini buluta değil, kendi bilgisayarındaki şifreli tek bir dosyaya kaydeder. İnternetsiz çalışır, tarayıcı eklentisiyle otomatik doldurur.", "url": "https://keepassxc.org"},
+  {"name": "Bulk Crap Uninstaller", "meta": "TOPLU KALDIRMA · ÜCRETSİZ · WINDOWS", "repo": "Klocman/Bulk-Crap-Uninstaller", "license": "Apache-2.0", "image": "img/bcu.png",
+   "desc": "Onlarca programı tek seferde işaretleyip kaldırır, geride kalan klasör ve kayıt artıklarını da bulup temizler.", "url": "https://www.bcuninstaller.com"},
+  {"name": "WinDirStat", "meta": "DİSKİ NE DOLDURUYOR · ÜCRETSİZ · WINDOWS", "repo": "windirstat/windirstat", "license": "GPL-2.0", "image": "img/windirstat.png",
+   "desc": "Diskini renkli kutulara böler: en büyük kutu en çok yer kaplayan dosya. Kopya dosyaları da bulur, C: neden doldu anlarsın.", "url": "https://windirstat.net"},
+  {"name": "Files", "meta": "DOSYA GEZGİNİ YERİNE · ÜCRETSİZ · WIN 10 · 11", "repo": "files-community/Files", "license": "MIT", "image": "img/files.png",
+   "desc": "Sekmeli, iki panelli, dosyalara renkli etiket koyabildiğin modern dosya gezgini. Windows Gezgini'nin olması gereken hali.", "url": "https://files.community"}
+ ],
+ "end": {
+  "shots": ["img/sharex.png", "img/keepassxc.png", "img/windirstat.png"],
+  "bg": "img/files.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [["Ekran görüntüsü, metin kısaltma, şifre, kaldırma, disk ve dosya gezgini için", null], ["6 bedava ve açık kaynak program", 1], ["bu seride.", null]]
+ }
+}
