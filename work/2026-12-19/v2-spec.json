@@ -1,0 +1,27 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.2,
+ "music_db": -22,
+ "keywords": ["Edge", "Sesli", "Türkçe"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "shrug", "bg": "img/m_b.png",
+   "items": ["img/ms_section.png", "img/m_b.png", "img/m_c.png"]},
+  {"at": "Sayfada bir yere", "type": "broll", "pose": "point", "label": "Sağ tık › Sesli okuma", "credit": "yeniden oluşturuldu · menü adları Microsoft Destek",
+   "shots": [{"path": "img/m_a.png", "fit": "window", "focus": [0.5, 0.55], "zoom": [1.0, 1.1],
+              "cursor": [[0.2, 0.47, "tıkla,", true], [0.47, 0.865, "Sesli", true]]}]},
+  {"at": "Ya da direkt", "type": "broll", "pose": "fists", "label": "Ctrl + Shift + U", "credit": "Microsoft Destek · support.microsoft.com",
+   "shots": [{"path": "img/ms_menu.png", "fit": "window", "focus": [0.6, 0.75], "zoom": [1.0, 1.15],
+              "keys": [["Ctrl + Shift + U", "Ctrl"]]}]},
+  {"at": "Okuduğu kelimeyi", "type": "broll", "pose": "point", "label": "Sesli okuma", "credit": "yeniden oluşturuldu",
+   "shots": [{"path": "img/m_b.png", "fit": "window", "focus": [0.35, 0.45], "zoom": [1.05, 1.3]}]},
+  {"at": "Ses seçeneklerinden", "type": "broll", "pose": "thumbs", "label": "Ses seçenekleri", "credit": "yeniden oluşturuldu",
+   "shots": [{"path": "img/m_c.png", "fit": "window", "focus": [0.7, 0.45], "zoom": [1.0, 1.12],
+              "cursor": [[0.83, 0.245, "Ses", true], [0.8, 0.505, "Türkçe", true], [0.9, 0.655, "hızı", true]]}]},
+  {"at": "Ödev PDF'ini", "type": "broll", "pose": "point", "label": "Microsoft Destek", "credit": "Microsoft Destek · support.microsoft.com",
+   "shots": [{"path": "img/ms_section.png", "fit": "window", "focus": [0.5, 0.3], "zoom": [1.0, 1.08]}]},
+  {"at": "Kurulum yok,", "type": "end", "pose": "fists", "items": ["img/m_b.png", "img/ms_menu.png", "img/m_c.png"],
+   "bg": "img/m_b.png", "word": "KURULUM YOK", "hl_at": "yok,"},
+  {"at": "Bu videoyu", "type": "sonra", "pose": "wave", "category": "İzle"}
+ ]
+}
