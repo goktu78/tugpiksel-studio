@@ -1,0 +1,17 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": ["LİSTE"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "img/chat.png", "items": ["img/chat.png", "img/list.png", "img/chat.png"]},
+  {"at": "Kafede rol", "type": "broll", "pose": "point", "label": "5 prompt", "credit": "",
+   "shots": [{"path": "img/list.png", "fit": "window", "focus": [0.5, 0.5], "zoom": [1.0, 1.08],
+              "cursor": [[0.3, 0.21, "Kafede", true], [0.3, 0.3, "hata", true], [0.3, 0.4, "kelime", true], [0.3, 0.495, "sesli", true], [0.3, 0.585, "haftalık", true]]}]},
+  {"at": "Kopyalayıp", "type": "broll", "pose": "thumbs", "label": "Örnek: kafede rol oyunu", "credit": "",
+   "shots": [{"path": "img/chat.png", "fit": "window", "focus": [0.5, 0.4], "zoom": [1.0, 1.1]}]},
+  {"at": "yoruma LİSTE", "type": "end", "pose": "wave", "items": ["img/list.png", "img/chat.png", "img/list.png"],
+   "bg": "img/chat.png", "word": "YORUMA “LİSTE” YAZ", "sub": "Tam listeyi DM'den göndereyim", "hl_at": "LİSTE"}
+ ]
+}

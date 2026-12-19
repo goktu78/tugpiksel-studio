@@ -2,7 +2,7 @@ Sen hâlâ uzun yazıları gözünle okuyorsan, Edge sana Türkçe sesle okuyabi
 
 Sayfada boş bir yere sağ tıkla, Sesli okuma de. Daha hızlısı Ctrl + Shift + U. Okuduğu kelimeyi mavi kutuyla işaretliyor, sen de arkasından takip ediyorsun.
 
-Üstteki çubukta Ses seçenekleri var. Oradan Türkçe bir ses seçiyorsun, hızı da kaydırıcıyla ayarlıyorsun. Ödev PDF'inde de çalışıyor ya, uzun makaleyi yürürken dinlemek için birebir.
+Üstteki çubukta Ses seçenekleri var. Oradan Türkçe bir ses seçiyorsun, hızı da kaydırıcıyla ayarlıyorsun. Ödev PDF'inde de çalışıyor ya, uzun makaleyi dinlerken başka iş yapmak için birebir.
 
 Edge zaten Windows'ta yüklü geliyor. Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin.
 
