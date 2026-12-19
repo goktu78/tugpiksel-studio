@@ -44,7 +44,7 @@ Commit mesajlarına "Co-Authored-By: Claude …" ve "Claude-Session: …" satır
 - Günlük videolar: `ig-reel` (3 kanca yaz, hookscore ile puanla, en iyisini seç; senaryo + beat sheet), `ig-human` (senaryo ve açıklamadaki yapay zekâ kokusunu temizle), `ig-caption` (açıklama: "... devamı" kesiminden önce kanca, tek çağrı, en fazla 5 hashtag, arama kelimeleri). Haftalık plan dosyası varsa günün konusu/formatı ondan.
 - Story: `ig-story` + `ig-human`.
 - ARAÇLAR HER GÖREVDE KURULUR VE KULLANILIR (9 Aralık, Göktuğ: "TÜM İG ARAÇLARINI KUR BUNDAN SONRA KULLAN"). İlk iş: `source studio/scripts/ig_tools_setup.sh` ($HUMAN $REEL $CAPTION $VIRAL tanımlanır; her Bash çağrısında yeniden source et). Göz kararı YOK:
-  - Her kanca/kapak cümlesi: `python3 -I $REEL/hookscore.py kanca.txt` → STRONG (75+) değilse yeniden yaz. Senaryo: `$REEL/beats.py`.
+  - Her kanca/kapak cümlesi: önce "AÇILIŞ CÜMLESİ ÇEŞİTLİLİĞİ" yasak kontrolü, sonra `python3 -I $REEL/hookscore.py kanca.txt` → yasak kalıp dışındaki adaylarda 60+ yeterli (ayrıntı o bölümde). Senaryo: `$REEL/beats.py`.
   - Her metin (story kareleri birlikte, senaryo, açıklama, DM, yorum): `python3 -I $HUMAN/humanize.py t.txt -o c.txt --report` sonra `python3 -I $HUMAN/detect.py t.txt` → PASS (70+, hiçbir kontrol <55) olana kadar düzelt. Story'de BURSTINESS genelde düşer: soru karesinin sub'ını uzun, kare 3'ü kısa yaz.
   - Açıklama: `python3 -I $CAPTION/caption.py`. Haftalık ig-viral: `$VIRAL/swipe.py`.
   - Kurulum başarısız olursa (ağ) raporda söyle, puan uydurma.
@@ -67,6 +67,27 @@ Commit mesajlarına "Co-Authored-By: Claude …" ve "Claude-Session: …" satır
 - Kaç kere: haftada en fazla 2–3, günde en fazla 1 video. Tercihen 19:00 ("bunu bilmiyordun / yeni geldi" formatı); çok büyük bir haberse 13:00 liste kancasıyla ("Gemini'ye dün gelen 3 özellik").
 - Plan: gündem konusu plandaki bir videonun YERİNE geçerse o konu İPTAL edilmez, plan dosyasının sonundaki "## Ertelenenler" listesine yazılır (haftalık görev sonraki haftaya alır). Göktuğ'un kendisi istediği konular ve önceden zamanlanmış içerikler değiştirilmez.
 - Doğrulama: her iddia resmi duyuru/yardım sayfasından; Türkiye'de/Türkçe'de açık mı, ücretsiz mi, mobil mi web mi kontrol et; doğrulanamayan özelliği söyleme. Kancada "dün geldi / yeni geldi" demek serbest ama tarih doğru olmalı.
+
+## AÇILIŞ CÜMLESİ ÇEŞİTLİLİĞİ (Göktuğ 19 Aralık: "video girişleri hep aynı şekil başlıyor, sen hâlâ bunu mu yapıyorsun vs; bunu değiştir, izleyiciyi videoda daha çok tutacak, daha çok kitleye ulaşacak giriş cümleleri bul", 20 Aralık'tan itibaren)
+Sorun: 14–19 Aralık'taki 30 kancanın yarısı "Sen (hâlâ) … -yorsan, … bilmiyorsun / kimse söylemiyor" kalıbıydı. hookscore "sen" hitabına fazla puan verdiği için görev hep oraya kayıyordu. Bu bölüm KANCA KURALI'nın üstündedir.
+- YASAK AÇILIŞLAR (hiçbir videoda, carousel kapağında, açıklamanın ilk satırında):
+  - "Sen" ile başlayan cümle; "Sen hâlâ …", "Hâlâ … -yorsan", "… -yorsan/-sen, …" ile açılan şart kalıbı.
+  - "… bilmiyorsun" ile biten kanca; "kimse söylemiyor / kimse bilmiyor"; "büyük ihtimalle hiçbirini …".
+  - Kontrol: `grep -iE '^(sen |hâlâ |hala )|yorsan,|bilmiyorsun[.!]?$|kimse (söyle|bil)' kanca.txt` boş dönmeli.
+  - "Sen/senin" kelimesi cümlenin İÇİNDE ya da fiil ekinde (…yönetiyorsun) kalabilir; açılışta değil.
+- AÇILIŞ TİPLERİ (her kanca bir tipe ait; aynı gün üç video ÜÇ FARKLI tip; aynı tip aynı slotta üst üste iki gün YOK; son 7 günde en az kullanılanı tercih et; instagram/log.md satırına "tip: <ad>" yaz):
+  1. **Demo/sonuç önce** — ilk kelimeler ekranda olanı anlatır: "Bu makaleyi ben okumuyorum, Edge okuyor." / "On saniyede belge taradım, kâğıt yok, uygulama yok."
+  2. **Kitle seçme (Sesleniş)** — ilk iki kelime kitle: "iPhone kullanıcıları: bu ayarı bugün kapat." / "Öğrenciler: ödev PDF'ini okuma, dinle." (swipe: nişteki en büyük sapan; bizde neredeyse hiç kullanılmadı)
+  3. **Saklanan şey** — düşman şirket ya da menü: "Microsoft bu tuşu menünün en dibine koymuş." / "Google'ın arama kutusunda dört gizli işaret var."
+  4. **Somut sayı/süre** — rakam ilk 3 kelimede: "İki tuş, sıfır program: Windows ekranını böyle kaydediyor." / "Otuz saniye: yirmi dakikalık videonun özeti."
+  5. **Merak boşluğu / sıralama** — ödülü sona saklar: "YouTube'da beş tuş var, dördüncüsünü neredeyse kimse kullanmıyor." (iddia gerçek olmalı; "neredeyse kimse" gibi abartı serbest, uydurma istatistik yasak)
+  6. **Aykırı iddia** — "Google'da arama yapmayı kimse öğretmedi, işte dört işaret." / "Fotokopiciye gitme devri bitti."
+  7. **Doğrudan emir** — "Şimdi Chrome'u aç ve adres çubuğuna bunu yaz." / "Telefonunu al, Ayarlar'ı aç."
+  8. **Liste/iddialı abartı (13:00 için)** — "Bilmenin illegal hissettirdiği beş YouTube kısayolu." / "Başından kalkamayacağın beş site." (sayı + abartı + nesne; "sen" ile açmadan)
+- BİÇİM: kanca en fazla 12 kelime ve 2,5 saniye; ilk 3 kelimede araç/platform adı ya da rakam (izleyici neyle ilgili olduğunu hemen görsün = daha geniş kitle önerisi); hook sahnesinin altyazısı da aynı cümle. Kanca bir soru ise cevabı ilk 5 saniyede ver.
+- TUTMA: kancadan hemen sonra 1 cümlelik "neden izlemeli" (ödül) ve 5–8. saniyede ilk somut adım; liste videolarında "en iyisi sonda" sözü verildiyse gerçekten sonda olsun.
+- PUANLAMA: her video için 5 aday yaz (en az 4 farklı tip), yasak açılış kontrolünden geçenleri hookscore ile puanla. hookscore "sen" hitabını fazla ödüllendiriyor; bu yüzden yasak dışı adaylarda eşik 60 (OK) yeterli. İkisi 60 üstündeyse daha az kullanılmış tipi seç. Log'a tip + skor yaz.
+- Haftalık plan (ig-plan) da bu kurala uyar: plan dosyasındaki taslak kancalar yasak kalıptaysa günlük görev onları yeniden yazar.
 
 ## KANCA KURALI
 - Her gün en az 1 normal video (tercihen 13:00) İDDİALI LİSTE KANCASIYLA açılır. Göktuğ'un örnekleri: "Başından kalkamayacağınız 5 website", "Claude'un illegal özelliklerini kullandığınızı hissedeceğiniz 3 skill". Kalıp: [abartılı ama doğru sonuç] + [sayı] + [araç/site/skill].
