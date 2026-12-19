@@ -1,0 +1,32 @@
+{
+ "template": "carousel4",
+ "title": "Reklamlı uygulamaların yerine 6 bedava ve reklamsız uygulama",
+ "cover": {
+  "shots": ["img/organicmaps.png", "img/breezy.png", "img/catima.png"],
+  "bg": "img/organicmaps.png",
+  "pose": "fists",
+  "lines": [["SEN HÂLÂ REKLAMLI", null], ["UYGULAMA KULLANIYORSAN,", null], ["BU 6 BEDAVA", 1], ["UYGULAMAYI BİLMİYORSUN.", 1]]
+ },
+ "items": [
+  {"name": "Organic Maps", "meta": "ÇEVRİMDIŞI HARİTA · ÜCRETSİZ · iPHONE · ANDROID", "repo": "organicmaps/organicmaps", "license": "Apache-2.0", "image": "img/organicmaps.png",
+   "desc": "Ülkenin haritasını bir kere indirirsin, internet olmadan yol tarifi alırsın. Yürüyüş ve bisiklet rotaları da var; reklam ve takip yok.", "url": "https://organicmaps.app"},
+  {"name": "Aegis Authenticator", "meta": "İKİ ADIMLI DOĞRULAMA · ÜCRETSİZ · ANDROID", "repo": "beemdevelopment/Aegis", "license": "GPL-3.0", "image": "img/aegis.png",
+   "desc": "Instagram, Google gibi hesapların 6 haneli giriş kodlarını şifreli bir kasada tutar. Yedeğini sen alırsın, telefon değişince kodlar kaybolmaz.", "url": "https://getaegis.app"},
+  {"name": "Fossify Gallery", "meta": "GALERİ YERİNE · ÜCRETSİZ · ANDROID", "repo": "FossifyOrg/Gallery", "license": "GPL-3.0", "image": "img/gallery.png",
+   "desc": "Reklamsız, internet izni istemeyen galeri. Fotoğrafları kırpar, döndürür, gizli klasöre alır; telefonun kendi galerisinden hızlı açılır.", "url": "https://github.com/FossifyOrg/Gallery"},
+  {"name": "AntennaPod", "meta": "PODCAST · ÜCRETSİZ · ANDROID", "repo": "AntennaPod/AntennaPod", "license": "GPL-3.0", "image": "img/antennapod.png",
+   "desc": "Bütün podcast'leri hesap açmadan dinlersin. Yeni bölümleri Wi-Fi'da kendisi indirir, hızı ayarlarsın, uyku zamanlayıcısı var.", "url": "https://antennapod.org"},
+  {"name": "Catima", "meta": "SADAKAT KARTI CÜZDANI · ÜCRETSİZ · ANDROID", "repo": "CatimaLoyalty/Android", "license": "GPL-3.0", "image": "img/catima.png",
+   "desc": "Market ve mağaza kartlarının barkodunu kamerayla okut, cüzdanda plastik kart taşıma. İnternet izni bile yok, reklam hiç yok.", "url": "https://catima.app"},
+  {"name": "Breezy Weather", "meta": "HAVA DURUMU · ÜCRETSİZ · ANDROID", "repo": "breezy-weather/breezy-weather", "license": "LGPL-3.0", "image": "img/breezy.png",
+   "desc": "Saatlik tahmin, yağış, hava kalitesi ve uyarılar tek ekranda. Veri kaynağını sen seçersin; F-Droid ya da GitHub'dan kurulur.", "url": "https://github.com/breezy-weather/breezy-weather"}
+ ],
+ "end": {
+  "shots": ["img/aegis.png", "img/antennapod.png", "img/gallery.png"],
+  "bg": "img/breezy.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [["Harita, iki adımlı doğrulama, galeri, podcast, market kartları ve hava durumu için", null], ["6 bedava ve reklamsız uygulama", 1], ["bu seride.", null]]
+ }
+}
