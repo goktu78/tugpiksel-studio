@@ -1,0 +1,13 @@
+Google araması yaparken düz cümle yazıyorsan, bu dört işaretle ara. Kaydet, lazım olacak 📌
+
+Tırnak mesela. "en yüksek bina" yazınca Google kelimeleri ayırmıyor, tam o ifadeyi o sırayla arıyor.
+
+site: yazınca da arama tek sitenin içinde kalıyor, site:youtube.com kedi videoları gibi. Eksi koyduğun kelime ise sonuçlardan çıkıyor ya, jaguar hız -araba.
+
+Bence en iyisi filetype:pdf. PDF arama yapınca karşına sadece PDF geliyor, ders notu ararken valla bayılırsın.
+
+Dördü de Google'ın kendi yardım sayfasında var. Tek dikkat et: işaretle kelime arasına boşluk koyma, site: youtube.com çalışmıyor.
+
+Görseller: Google Arama Yardım (support.google.com) ekran görüntüsü + arama kutusu yeniden oluşturuldu
+
+#googlearama #googleipuçları #pratikbilgi #öğrenci #teknoloji

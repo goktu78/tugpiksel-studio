@@ -1,0 +1,27 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": ["tırnak.", "site", "eksi.", "filetype"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "shrug", "bg": "img/c_quote.png",
+   "items": ["img/c_site.png", "img/help_top.png", "img/c_file.png"]},
+  {"at": "Bir: tırnak.", "type": "broll", "pose": "point", "label": "1 · Tırnak", "credit": "Google Arama Yardım · support.google.com",
+   "shots": [{"path": "img/c_quote.png", "fit": "window", "focus": [0.5, 0.35], "zoom": [1.0, 1.12],
+              "cursor": [[0.42, 0.12, "Kelimeleri", true], [0.55, 0.88, "ifadeyi,", true]]}]},
+  {"at": "İki: site", "type": "broll", "pose": "fists", "label": "2 · site:", "credit": "Google Arama Yardım · support.google.com",
+   "shots": [{"path": "img/c_site.png", "fit": "window", "focus": [0.5, 0.35], "zoom": [1.0, 1.12],
+              "cursor": [[0.3, 0.12, "YouTube", true], [0.4, 0.86, "çıkmaz.", true]]}]},
+  {"at": "Üç: eksi.", "type": "broll", "pose": "point", "label": "3 · Eksi (-)", "credit": "Google Arama Yardım · support.google.com",
+   "shots": [{"path": "img/c_minus.png", "fit": "window", "focus": [0.5, 0.35], "zoom": [1.0, 1.12],
+              "cursor": [[0.45, 0.12, "İstemediğin", true]]}]},
+  {"at": "Dört: filetype", "type": "broll", "pose": "thumbs", "label": "4 · filetype:pdf", "credit": "Google Arama Yardım · support.google.com",
+   "shots": [{"path": "img/c_file.png", "fit": "window", "focus": [0.5, 0.35], "zoom": [1.0, 1.12],
+              "cursor": [[0.62, 0.12, "Karşına", true]]}]},
+  {"at": "Dördü de", "type": "broll", "pose": "point", "label": "Google aramalarını daraltma", "credit": "Google Arama Yardım · support.google.com",
+   "shots": [{"path": "img/help_top.png", "fit": "window", "focus": [0.5, 0.2], "zoom": [1.0, 1.08]}]},
+  {"at": "Bu dört işareti kaydet.", "type": "end", "pose": "wave", "items": ["img/c_quote.png", "img/c_site.png", "img/c_file.png"],
+   "bg": "img/help_top.png", "word": "KAYDET", "hl_at": "kaydet."}
+ ]
+}
