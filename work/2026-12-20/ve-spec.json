@@ -1,0 +1,98 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.0,
+ "music_db": -22,
+ "keywords": [
+  "Microsoft",
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "../mock/e_run.png",
+   "items": [
+    "../shots/ms_top.png",
+    "../mock/e_list.png",
+    "../mock/e_run.png"
+   ]
+  },
+  {
+   "at": "Sistem Bilgileri,",
+   "type": "broll",
+   "pose": "point",
+   "label": "5 yerleşik araç",
+   "credit": "komutlar Microsoft Destek / Learn",
+   "shots": [
+    {
+     "path": "../mock/e_list.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.02,
+      1.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hepsi bedava.",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Çalıştır › msinfo32",
+   "credit": "Microsoft Destek · support.microsoft.com",
+   "shots": [
+    {
+     "path": "../mock/e_run.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "keys": [
+      [
+       "Win + R",
+       "Hepsi"
+      ]
+     ]
+    },
+    {
+     "path": "../shots/ms_top.png",
+     "at": "Hangisinin",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "yoruma LİSTE",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "../mock/e_list.png",
+    "../shots/ms_top.png",
+    "../mock/e_run.png"
+   ],
+   "bg": "../mock/e_run.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}

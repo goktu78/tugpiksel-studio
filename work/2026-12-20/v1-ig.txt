@@ -1,0 +1,12 @@
+YouTube'da beş tuş var, videoyu fareye hiç dokunmadan yönetiyorsun. Bilgisayarda izlerken dene.
+
+J ve L: on saniye geri, on saniye ileri.
+Nokta ve virgül: video duraklamışken kare kare ilerliyorsun, maçtaki ofsayt pozisyonuna bakmak için birebir valla.
+Büyüktür ve küçüktür: hız.
+Rakamlar: 5'e basınca videonun ortasına, 0'a basınca başına gidiyorsun.
+C: altyazı.
+
+Hepsi YouTube Yardım'ın klavye kısayolları sayfasında yazıyor ama kimse o sayfayı açmıyor bence. Kaydet, lazım olacak.
+
+Görseller: YouTube Yardım (support.google.com/youtube, YouTube için klavye kısayolları); oynatıcı ekranları yeniden oluşturuldu. Fotoğraf: Adam Vradenburg / Unsplash
+#youtube #klavyekısayolları #pratikbilgi #teknoloji #bilgisayar

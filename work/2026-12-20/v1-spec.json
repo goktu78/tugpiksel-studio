@@ -1,0 +1,231 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "YouTube'da",
+  "J",
+  "C,"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "../mock/p_jump.png",
+   "items": [
+    "../shots/yt_rows.png",
+    "../mock/p_seek.png",
+    "../mock/p_cc.png"
+   ]
+  },
+  {
+   "at": "Bir: J ve L.",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · J ve L",
+   "credit": "yeniden oluşturuldu · kısayollar YouTube Yardım",
+   "shots": [
+    {
+     "path": "../mock/p_seek.png",
+     "fit": "window",
+     "focus": [
+      0.7,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "keys": [
+      [
+       "J",
+       "geri,"
+      ],
+      [
+       "L",
+       "ileri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: nokta",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · Nokta ve virgül",
+   "credit": "yeniden oluşturuldu + YouTube Yardım",
+   "shots": [
+    {
+     "path": "../mock/p_frame.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "keys": [
+      [
+       ".",
+       "nokta"
+      ],
+      [
+       ",",
+       "virgül."
+      ]
+     ]
+    },
+    {
+     "path": "../shots/yt_rows.png",
+     "at": "maçtaki",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.45
+     ],
+     "zoom": [
+      1.45,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: büyüktür",
+   "type": "broll",
+   "pose": "fists",
+   "label": "3 · > ve <",
+   "credit": "yeniden oluşturuldu · kısayollar YouTube Yardım",
+   "shots": [
+    {
+     "path": "../mock/p_speed.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "keys": [
+      [
+       ">",
+       "büyüktür"
+      ],
+      [
+       "<",
+       "küçüktür."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Dört: rakamlar,",
+   "type": "broll",
+   "pose": "point",
+   "label": "4 · Rakamlar 1–9",
+   "credit": "yeniden oluşturuldu · kısayollar YouTube Yardım",
+   "shots": [
+    {
+     "path": "../mock/p_jump.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.75
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "keys": [
+      [
+       "5",
+       "beşe"
+      ]
+     ]
+    },
+    {
+     "path": "../shots/yt_rows2.png",
+     "at": "ortasına",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.12
+     ],
+     "zoom": [
+      1.45,
+      1.6
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Beş: C,",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "5 · C",
+   "credit": "yeniden oluşturuldu · kısayollar YouTube Yardım",
+   "shots": [
+    {
+     "path": "../mock/p_cc.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "keys": [
+      [
+       "C",
+       "Türkçe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hepsi Google'ın",
+   "type": "broll",
+   "pose": "point",
+   "label": "YouTube Yardım",
+   "credit": "YouTube Yardım · support.google.com",
+   "shots": [
+    {
+     "path": "../shots/yt_title.png",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.35
+     ],
+     "zoom": [
+      1.3,
+      1.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Kaydet, lazım",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "../mock/p_seek.png",
+    "../shots/yt_rows.png",
+    "../mock/p_speed.png"
+   ],
+   "bg": "../mock/p_jump.png",
+   "word": "5 TUŞ",
+   "hl_at": "Kaydet,"
+  }
+ ]
+}

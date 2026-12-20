@@ -1,0 +1,15 @@
+CSS="""*{box-sizing:border-box;margin:0;padding:0}body{width:1200px;height:900px;font-family:'Segoe UI','Inter',sans-serif;overflow:hidden;position:relative}"""
+def page(b,bg): return f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body style='background:{bg}'>{b}</body></html>"
+rows=[("1","Sistem Bilgileri","msinfo32","Donanımın ve sürücülerin tam dökümü"),("2","Kaynak İzleyicisi","resmon","Hangi uygulama diski ve interneti yiyor"),("3","Windows Bellek Tanılama","mdsched","RAM'de hata var mı, yeniden başlatıp test eder"),("4","Pil raporu","powercfg /batteryreport","Dizüstünün pil sağlığı, HTML rapor"),("5","Karakter Eşlem","charmap","Klavyede olmayan her simge")]
+h="<div style='position:absolute;left:60px;top:50px;right:60px;background:#fff;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:40px 46px'><div style='font-size:24px;color:#2348e6;font-weight:700;letter-spacing:2px;margin-bottom:6px'>WINDOWS'TA ZATEN VAR</div><div style='font-size:42px;font-weight:800;color:#111;margin-bottom:26px'>5 yerleşik araç</div>"
+for n,a,c,d in rows:
+    h+=f"<div style='display:flex;align-items:center;gap:22px;padding:15px 0;border-top:1px solid #eee'><div style='width:52px;height:52px;border-radius:12px;background:#2348e6;color:#fff;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center'>{n}</div><div style='flex:1'><div style='font-size:28px;font-weight:700;color:#111'>{a}</div><div style='font-size:19px;color:#666;margin-top:2px'>{d}</div></div><div style='font-family:monospace;font-size:21px;background:#eef2ff;color:#2348e6;border-radius:8px;padding:8px 12px'>{c}</div></div>"
+h+="</div>"
+open('e_list.html','w').write(page(h,'#dfe6f7'))
+run="""<div style='position:absolute;left:0;top:0;width:1200px;height:900px;background:url(lake2.jpg) center/cover'></div>
+<div style='position:absolute;left:250px;top:260px;width:700px;background:#f3f3f3;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.45);font-size:19px;color:#1b1b1b'>
+<div style='height:50px;display:flex;align-items:center;padding:0 18px;justify-content:space-between'><span>▭ Çalıştır</span><span>✕</span></div>
+<div style='background:#fff;padding:26px 28px'><div style='display:flex;gap:20px;align-items:flex-start'><div style='font-size:46px'>🗔</div><div style='line-height:1.45'>Açmak istediğiniz programın, klasörün, belgenin veya İnternet kaynağının adını yazın; Windows sizin için açacaktır.</div></div>
+<div style='display:flex;align-items:center;gap:14px;margin-top:24px'><span>Aç:</span><div style='flex:1;border:1px solid #888;border-bottom:2px solid #005fb8;padding:8px 10px;background:#fff'>msinfo32<span style='border-left:2px solid #000;margin-left:2px'></span></div></div></div>
+<div style='display:flex;justify-content:flex-end;gap:12px;padding:18px 28px'><div style='background:#005fb8;color:#fff;border-radius:5px;padding:8px 34px'>Tamam</div><div style='background:#fff;border:1px solid #ccc;border-radius:5px;padding:8px 34px'>İptal</div><div style='background:#fff;border:1px solid #ccc;border-radius:5px;padding:8px 26px'>Gözat...</div></div></div>"""
+open('e_run.html','w').write(page(run,'#000'))

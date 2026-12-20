@@ -1,0 +1,10 @@
+Microsoft bu beş aracı Windows'un içine koymuş, çoğu kişi adlarını bile duymadı.
+
+Sistem Bilgileri, Kaynak İzleyicisi, Windows Bellek Tanılama, pil raporu ve Karakter Eşlem.
+
+Hepsi bedava. Bilgisayar kasınca önce Kaynak İzleyicisi'ni aç, hangi uygulama diski ya da interneti yiyor, hangisi arka planda boşuna çalışıyor, bir bakışta görüyorsun yani, bence en işe yarayanı bu. Gerisi? Komutlarıyla tek tek yazdım.
+
+👇 Yoruma LİSTE yaz, tam halini DM'den göndereyim.
+
+Görseller: Microsoft Destek (support.microsoft.com, Msinfo32); liste ve Çalıştır penceresi yeniden oluşturuldu. Fotoğraf: Daniel Jacob / Unsplash
+#windows #windows11 #bilgisayar #pratikbilgi #teknoloji

@@ -1,0 +1,10 @@
+Üç tuşa basıyorsun ve Windows ekranını kaydediyor. Program indirmiyorsun, bedava.
+
+Windows tuşu + Shift + R. Ekran Alıntısı Aracı kayıt moduna geçiyor, sen de kaydetmek istediğin alanı seçip Başlat'a basıyorsun. Anlatarak kaydedeceksen mikrofonu aç. Bitince Durdur.
+
+Video kendiliğinden Videolar > Ekran Kayıtları klasörüne düşüyor, yani kaydettiğin şeyi bilgisayarın her yerinde aramana gerek kalmıyor. İstersen Clipchamp'te düzenle ile kesip biçebiliyorsun.
+
+Ekran Alıntısı Aracı Windows 11'de zaten yüklü. Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin.
+
+Görseller: Microsoft Destek (support.microsoft.com, Ekran Alıntısı Aracı); kayıt ekranları yeniden oluşturuldu. Fotoğraf: Daniel Jacob / Unsplash
+#windows11 #ekrankaydı #pratikbilgi #teknoloji #bilgisayar

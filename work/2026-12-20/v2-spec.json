@@ -1,0 +1,25 @@
+{
+ "audio": "voice.mp3", "script": "script.txt", "tail": 2.2, "music_db": -22,
+ "keywords": ["Windows", "Shift", "Durdur."],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "../mock/r_rec.png",
+   "items": ["../shots/sn_hero.png", "../mock/r_rec.png", "../mock/r_folder.png"]},
+  {"at": "Windows tuşu,", "type": "broll", "pose": "point", "label": "Windows + Shift + R", "credit": "Microsoft Destek · support.microsoft.com",
+   "shots": [{"path": "../shots/sn_open.png", "fit": "window", "focus": [0.4, 0.6], "zoom": [1.0, 1.15],
+              "keys": [["Win + Shift + R", "Windows"]]}]},
+  {"at": "Alanı seç.", "type": "broll", "pose": "point", "label": "Alanı seç › Başlat", "credit": "yeniden oluşturuldu · adımlar Microsoft Destek",
+   "shots": [{"path": "../mock/r_select.png", "fit": "window", "focus": [0.5, 0.4], "zoom": [1.0, 1.08],
+              "cursor": [[0.766, 0.775, "seç.", true], [0.5, 0.0938, "Başlat.", true]]}]},
+  {"at": "Oyun anlatacaksan", "type": "broll", "pose": "thumbs", "label": "Mikrofon", "credit": "yeniden oluşturuldu · adımlar Microsoft Destek",
+   "shots": [{"path": "../mock/r_select.png", "fit": "window", "focus": [0.45, 0.1], "zoom": [1.1, 1.45],
+              "cursor": [[0.4305, 0.0938, "mikrofonu", true]]}]},
+  {"at": "Durdur.", "type": "broll", "pose": "point", "label": "Durdur", "credit": "yeniden oluşturuldu · adımlar Microsoft Destek",
+   "shots": [{"path": "../mock/r_rec.png", "fit": "window", "focus": [0.5, 0.1], "zoom": [1.05, 1.3],
+              "cursor": [[0.5625, 0.0925, "Durdur.", true]]}]},
+  {"at": "Video, Ekran", "type": "broll", "pose": "point", "label": "Videolar › Ekran Kayıtları", "credit": "yeniden oluşturuldu · Microsoft Destek",
+   "shots": [{"path": "../mock/r_folder.png", "fit": "window", "focus": [0.4, 0.3], "zoom": [1.0, 1.15]}]},
+  {"at": "Ekran Alıntısı Aracı bu,", "type": "end", "pose": "fists", "items": ["../shots/sn_hero.png", "../mock/r_select.png", "../mock/r_folder.png"],
+   "bg": "../mock/r_rec.png", "word": "PROGRAM YOK", "hl_at": "zaten"},
+  {"at": "Bu videoyu", "type": "sonra", "pose": "wave", "category": "İzle"}
+ ]
+}
