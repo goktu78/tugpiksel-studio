@@ -1,0 +1,94 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.0,
+ "music_db": -22,
+ "keywords": [
+  "ChatGPT",
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "shrug",
+   "bg": "c_after.png",
+   "items": [
+    "c_before.png",
+    "e_list.png",
+    "c_after.png"
+   ]
+  },
+  {
+   "at": "Kısaca.",
+   "type": "compare",
+   "pose": "thumbs",
+   "before": "c_before.png",
+   "after": "c_after.png",
+   "wipe_at": "Tablo",
+   "wipe_dur": 1.2,
+   "labels": [
+    "ÖNCESİ",
+    "SONRASI"
+   ],
+   "label": "2 · Tablo yap:",
+   "credit": "yeniden oluşturuldu · örnek sohbet"
+  },
+  {
+   "at": "Beş yaşındaymışım",
+   "type": "broll",
+   "pose": "point",
+   "label": "6 kısa kalıp",
+   "credit": "yeniden oluşturuldu · örnek",
+   "shots": [
+    {
+     "path": "e_list.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ve altıncı:",
+   "type": "broll",
+   "pose": "fists",
+   "label": "6 · Önce bana soru sor:",
+   "credit": "yeniden oluşturuldu · örnek sohbet",
+   "shots": [
+    {
+     "path": "c_ask.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "yoruma LİSTE",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "e_list.png",
+    "c_after.png",
+    "c_ask.png"
+   ],
+   "bg": "c_after.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}

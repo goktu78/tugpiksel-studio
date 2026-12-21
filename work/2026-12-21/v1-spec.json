@@ -1,0 +1,18 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+"keywords":["PowerToys","FancyZones."],
+"beats":[
+ {"at":"^","type":"hook","pose":"fists","bg":"fz2.png","items":["aot.png","cp_ed.png","fz1.png"]},
+ {"at":"Microsoft'un kendi","type":"broll","pose":"point","label":"PowerToys · Microsoft","credit":"microsoft/PowerToys · GitHub",
+  "shots":[{"path":"hero.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.12]}]},
+ {"at":"Bir: Always","type":"broll","pose":"point","label":"1 · Always On Top","credit":"Microsoft Learn · PowerToys",
+  "shots":[{"path":"aot.png","fit":"window","focus":[0.35,0.5],"zoom":[1.0,1.25],"keys":[["Win + Ctrl + T","Ctrl"]],"cursor":[[0.27,0.45,"çakılı",true]]}]},
+ {"at":"İki: Color","type":"broll","pose":"thumbs","label":"2 · Color Picker","credit":"Microsoft Learn · PowerToys",
+  "shots":[{"path":"cp_pick.png","fit":"window","focus":[0.55,0.5],"zoom":[1.0,1.3],"keys":[["Win + Shift + C","Shift"]]},
+           {"path":"cp_ed.png","at":"rengin","fit":"window","focus":[0.5,0.45],"zoom":[1.0,1.15]}]},
+ {"at":"Üç: düz","type":"broll","pose":"point","label":"3 · Düz metin yapıştır","credit":"Microsoft Learn · PowerToys Gelişmiş Yapıştırma",
+  "shots":[{"path":"ap1.png","fit":"window","focus":[0.45,0.5],"zoom":[1.0,1.2],"keys":[["Ctrl + Win + Alt + V","Alt"]],"cursor":[[0.45,0.49,"yapıştırma.",true]]}]},
+ {"at":"Dört, bence","type":"broll","pose":"fists","label":"4 · FancyZones","credit":"Microsoft Learn · PowerToys",
+  "shots":[{"path":"fz_ed.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.1]},
+           {"path":"fz1.png","at":"Shift'e","fit":"window","focus":[0.5,0.6],"zoom":[1.0,1.15],"keys":[["Shift","Shift'e"]],"cursor":[[0.48,0.52,"sürükle,",true]]}]},
+ {"at":"Kaydet,","type":"end","pose":"wave","items":["aot.png","cp_ed.png","fz1.png"],"bg":"fz2.png","word":"ÜCRETSİZ","hl_at":"Kaydet,"}
+]}

@@ -1,0 +1,178 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.6,
+ "music_db": -22,
+ "keywords": [
+  "Gemini",
+  "bildirim"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "rack.jpg",
+   "items": [
+    "live.png",
+    "lock.png",
+    "blog_hero.png"
+   ]
+  },
+  {
+   "at": "On dört Aralık",
+   "type": "broll",
+   "pose": "point",
+   "label": "Google · 14 Aralık 2026",
+   "credit": "blog.google",
+   "shots": [
+    {
+     "path": "blog_hero.png",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.18
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Gemini uygulamasını aç,",
+   "type": "broll",
+   "pose": "point",
+   "label": "Gemini › Live",
+   "credit": "Gemini Yardım TR · support.google.com",
+   "shots": [
+    {
+     "path": "help_tr.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.15
+     ],
+     "zoom": [
+      1.0,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "mesela",
+   "type": "broll",
+   "pose": "point",
+   "label": "Kamera › E-Tablolar",
+   "credit": "yeniden oluşturuldu · temsili ekran",
+   "shots": [
+    {
+     "path": "live.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Sonra kilitle.",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Kapat · kilitle",
+   "credit": "yeniden oluşturuldu · temsili ekran",
+   "shots": [
+    {
+     "path": "live.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.85
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.81,
+       0.904,
+       "kilitle.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "lock.png",
+     "at": "bitince",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "E-posta göndermek",
+   "type": "broll",
+   "pose": "point",
+   "label": "Önce izin istiyor",
+   "credit": "yeniden oluşturuldu · temsili ekran",
+   "shots": [
+    {
+     "path": "perm.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.75,
+       0.477,
+       "habersiz",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Android ve",
+   "type": "end",
+   "pose": "fists",
+   "items": [
+    "help_tr.png",
+    "live.png",
+    "lock.png"
+   ],
+   "bg": "rack.jpg",
+   "word": "BEDAVA",
+   "hl_at": "kademeli"
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

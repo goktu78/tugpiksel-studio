@@ -1,0 +1,11 @@
+Bilmenin illegal hissettirdiği dört PowerToys aracı, hepsi Microsoft'tan ve bedava.
+
+Always On Top (Win + Ctrl + T): pencere en üstte kalıyor, video açıkken not almak için birebir.
+Color Picker (Win + Shift + C): ekrandaki herhangi bir rengin kodu panoya geliyor.
+Düz metin yapıştırma (Ctrl + Win + Alt + V): Gelişmiş Yapıştırma'nın kısayolu, yazının biçimini siliyor.
+FancyZones: Shift'e basılı tutup pencereyi sürükle, ekrandaki bölgeye otursun. Düzeni Win + Shift + ` ile değiştiriyorsun.
+
+PowerToys açık kaynak, Microsoft Store'dan ya da winget ile kuruluyor. Ben en çok FancyZones'u kullanıyorum valla. Kaydet, lazım olacak.
+
+Görseller: Microsoft Learn (learn.microsoft.com/tr-tr/windows/powertoys), microsoft/PowerToys (GitHub, MIT)
+#powertoys #windows11 #windows #bilgisayar #pratikbilgi
