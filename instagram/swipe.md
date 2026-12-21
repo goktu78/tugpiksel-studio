@@ -85,3 +85,45 @@ Linklenebilir yeni carousel örneği yine BULUNAMADI. Kendi verimiz: 3 carousel'
 
 ### Eksik
 Hesap medyanı yok; sapma katı yalnız abone tabanlı ve 4 satırda. Göktuğ 5–6 Türk hesabın son 12 reels izlenmesini verirse gerçek sıralama yapılır.
+
+## 2026-12-21 · 17 örnek · teknoloji/yapay zekâ araçları nişi (EN 17; TR örneği bu tur bulunamadı)
+Yöntem: tarayıcı yok; WebSearch + Parallel web_search + web-fetch ile trend toplayıcı sayfalarından (tryvolume.app, trydistribute.com, viralvideosearch.com, vidrocket.ai, kreogrid.ai, tokenreporter.ai) birebir alındı. Sayılar o sayfalarınki (ölçüm 1–19 Ara 2026); hesap medyanı yalnız 4 satırda var (sayfanın verdiği "x kat" ya da izlenme/takipçi). `swipe.py` 15 satırın 12'sini sınıflayamadı (İngilizce kalıplar yeni). Güven: orta (kalıplar birden çok hesapta tekrar ediyor), sıralama değil. Formülü kopyala, videoyu asla.
+
+| platform | hesap | kanca (birebir) | sayı | formül | kaynak |
+|---|---|---|---|---|---|
+| TikTok | @techbyrena (16K) | i use claude code like they're gonna make AI illegal tomorrow | hesabın 50x'i | "illegal" abartı (#11 akrabası) | https://www.tiktok.com/@techbyrena/video/7707108966790221087 |
+| TikTok | @jeff.aihustles (4,7K) | Making YouTube Shorts with AI is getting crazy 🤯 | 366,8K · hesabın 428x'i | sınıflanamadı → "X çıldırdı" demo | https://tiktok.com/@jeff.aihustles/video/7700782741918420237 |
+| TikTok | @benkimball.ai | CLAUDE CAN NOW WATCH YOUTUBE ("Claude can literally watch entire YouTube tutorial videos…") | 464K · 1,6K yorum · 13,8x takipçi; repo adı saklanıp yoruma çağrıldı | Yenilik demosu ("X artık Y yapabiliyor") | https://tiktok.com/@benkimball.ai/video/7712346103240248606 |
+| TikTok | @saraev.clips | The engineers… (Anthropic'in 37 dk ücretsiz rehberi) | 249K · 45,6x takipçi | #8 İçeriden Bilgi / kaynak alarmı | https://tiktok.com/@saraev.clips/video/7712799925695794435 |
+| TikTok | @carterpcs | I'm scrolling Twitter and see chat. | 835K izlenme, 79K beğeni | #21 Cümle Ortasından | https://tiktok.com/@carterpcs/video/7719786113740639518 |
+| YT Shorts | CarterPCs | Can ChatGPT's SMARTEST AI model reconstruct this image?? | 2,9M (2 günde) | Meydan okuma testi (#16 soru + #18 demo) | https://youtube.com/shorts/K9CqZKsR8gs |
+| TikTok | @ryanreviews_ | It's not safe to copy and paste text anymore. | 618K, 43K beğeni | #22 Aykırı / güvenlik uyarısı | https://tiktok.com/@ryanreviews_/video/7719278867952749838 |
+| TikTok | @willfrancis24 | There are 7 connectors that everybody doing marketing should add in Claude and ChatGPT for an instant upgrade. | 411K | #11 + #14 Sesleniş ("pazarlamacılar") | https://tiktok.com/@willfrancis24/video/7712936811928063254 |
+| TikTok | @laeshaai | Comment "repo" for the link! | 369K | Kelime CTA'sı en başta | https://tiktok.com/@laeshaai/video/7719694710637415694 |
+| IG Reels | @thesurajverse | What if AI could manage your Instagram content for an entire week? 🤯 | 7,6M · niş ortalamasının 4,8x'i | #16 Soru / "ya … yapabilseydi" | https://instagram.com/reel/Dge9jr2itP3/ |
+| IG Reels | @mavgpt | Comment "Tools" and I'll send you my full AI stack 👇 The best AI tool for every job | 1,43M | #26 + kelime CTA'sı | https://instagram.com/reel/De5vyieK18M/ |
+| IG Reels | @biswash.ai | Someone just built a Claude team that teaches you the class you're failing, and it's already past 45,000 stars. | 527K | "Biri X yaptı, N yıldız" (GitHub sosyal kanıt) | https://instagram.com/reel/DgqtoSJi-wS/ |
+| IG Reels | @aiteasy | You can fix your photos in ChatGPT without changing your face, using 5 short codes. | 344K | "N kısa kod" | https://instagram.com/reel/DgsRIv7MKtS/ |
+| TikTok | @aiteasy1 | These 6 broken ChatGPT codes change the way it answers you. | 375K (6 sn video) | "N kırık/gizli kod" (#11 + illegal akrabası) | https://tiktok.com/@aiteasy1/video/7712784003387968807 |
+| IG Reels | @techayushyaduvanshi | Everyone is using Claude to edit their videos, but nobody is telling you exactly how to set it up. | 445K · 16K yorum | #3 Kimse Söylemiyor (FOMO + boşluk) | https://vidrocket.ai/viral/video/how-to-set-up-claude-on-desktop-to-automatically-e-techayushyaduvanshi-instagram-wxo2xmxw |
+| YouTube | Abhijay Arora | These 4 FREE GitHub Repos Replace Paid AI Tools 🤯 | 15,2K | #4 Yerine Geçen + #11 | https://youtube.com/watch?v=3QIkBgxbKhs |
+| TikTok | @dawn_flaherty (857K) | 🤯 How to turn 1 photo into a VIRAL TIKTOK 👀 | hesabın 359x'i (komşu niş: uygulama içi gizli düğme, kırmızı oklu ekran kaydı) | "Gizli düğme" uygulama turu | https://www.tiktok.com/@dawn_flaherty/video/7711013269498039583 |
+
+### Tekrar eden kalıplar
+1. **Yenilik demosu "X artık Y yapabiliyor" + kanıt ekranı** — benkimball (464K), jeff.aihustles (428x), carterpcs testi (2,9M). Sonuç ilk saniyede ekranda. Bizim 20 Ara "Üç tuşa basıyorsun ve Windows ekranını kaydediyor" (2,1x) aynı şekil → gündem ve 19:00 için ana şablon.
+2. **"N kısa/kırık/gizli kod"** — aiteasy iki hesapta (344K + 375K). Kopyala-yapıştır prompt kısaltmaları; bizim ETK prompt paketlerinin (en çok yorum alan içerik) daha kısa, sayılı hâli.
+3. **Kelime CTA'sı + bilgiyi saklama** — laeshaai, mavgpt, benkimball (1,6K yorum), techayush (16K yorum). Not: bizde aynı CTA bu hafta 0 yorum aldı; fark: onlar CTA'yı ödülün (repo adı) TAM ÖNÜNE koyuyor, biz her gönderide genel "LİSTE" istiyoruz.
+4. **GitHub sosyal kanıt** — "Biri X yaptı, zaten 45.000 yıldız" (biswash) ve "4 bedava GitHub reposu ücretli araçların yerine" → carousel ve GITHUB teması için.
+5. **Güvenlik uyarısı "Artık X yapmak güvenli değil"** — ryanreviews 618K. Bizde #2 Olumsuz Emir ile örtüşür; "Sen…" olmadan.
+- Yapısal: tutan kancalar 6–12 kelime, ilk kelime araç adı ya da şaşırtıcı fiil; "you/sen" ile açılan büyük örnek yalnız 1 (aiteasy).
+
+### Carousel
+Linklenebilir carousel örneği yine yok; trend sayfaları yalnız video listeliyor.
+
+### SENİN VERSİYONUN
+- Yenilik demosu: "Gemini Live artık sen telefonu kapatınca da çalışıyor, hem de bedava." (GÜNDEM, resmi duyuru 14 Ara)
+- N kod: "ChatGPT'yi değiştiren altı kısa kod. Birini yazınca cevaplar yarıya iniyor." (ETK; her kod gerçekten çalışmalı)
+- GitHub sosyal kanıt: "Biri öğretmenin yerine geçen bir yapay zekâ yaptı, GitHub'da on yedi bin yıldız." (yalnız depo doğrulanırsa)
+
+### Eksik
+Türk hesaplardan bu tur linklenebilir örnek çıkmadı; hesap medyanı çoğu satırda yok. Göktuğ Kaydedilenler'den 5 Türk reels verirse TR tarafı tamamlanır.
