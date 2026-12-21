@@ -5,7 +5,7 @@ Color Picker (Win + Shift + C): ekrandaki herhangi bir rengin kodu panoya geliyo
 Düz metin yapıştırma (Ctrl + Win + Alt + V): Gelişmiş Yapıştırma'nın kısayolu, yazının biçimini siliyor.
 FancyZones: Shift'e basılı tutup pencereyi sürükle, ekrandaki bölgeye otursun. Düzeni Win + Shift + ` ile değiştiriyorsun.
 
-PowerToys açık kaynak, Microsoft Store'dan ya da winget ile kuruluyor. Ben en çok FancyZones'u kullanıyorum valla. Kaydet, lazım olacak.
+PowerToys açık kaynak, Microsoft Store'dan ya da winget ile kuruluyor. Bence en iyisi FancyZones valla. Kaydet, lazım olacak.
 
 Görseller: Microsoft Learn (learn.microsoft.com/tr-tr/windows/powertoys), microsoft/PowerToys (GitHub, MIT)
 #powertoys #windows11 #windows #bilgisayar #pratikbilgi
