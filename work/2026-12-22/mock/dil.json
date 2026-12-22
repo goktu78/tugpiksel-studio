@@ -1,0 +1,1 @@
+{"template": "ios", "title": "Dil ve Bölge", "back": "Genel", "sections": [{"header": "Tercih Edilen Diller", "rows": [{"label": "Türkçe", "value": "iPhone Dili", "icon": null, "chev": false, "hl": true}, {"label": "English", "value": "", "chev": false}]}, {"header": "", "rows": [{"label": "Bölge", "value": "Türkiye", "chev": true}]}]}

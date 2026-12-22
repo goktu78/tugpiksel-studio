@@ -1,0 +1,1 @@
+{"template": "ios", "title": "Siri", "back": "Ayarlar", "sections": [{"header": "", "rows": [{"label": "Dil", "value": "Türkçe (Türkiye)", "chev": true, "hl": true}, {"label": "Ses", "value": "", "chev": true}]}], "footer": "Aygıt dili ve Siri dili aynı dile ayarlanmış olmalıdır."}

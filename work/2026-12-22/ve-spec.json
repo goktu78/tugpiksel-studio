@@ -1,0 +1,14 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+"keywords":["prompt.","LİSTE"],
+"beats":[
+ {"at":"^","type":"hook","pose":"fists","bg":"e_list.png","items":["e_quiz.png","e_list.png","e_feyn.png"]},
+ {"at":"Bir, notlarını","type":"broll","pose":"point","label":"1 · Soru-cevap","credit":"yeniden oluşturuldu · örnek",
+  "shots":[{"path":"e_list.png","fit":"window","focus":[0.5,0.3],"zoom":[1.0,1.15]}]},
+ {"at":"İki, Feynman","type":"broll","pose":"thumbs","label":"2 · Feynman tekniği","credit":"yeniden oluşturuldu · örnek sohbet",
+  "shots":[{"path":"e_feyn.png","fit":"window","focus":[0.5,0.3],"zoom":[1.0,1.12]}]},
+ {"at":"Üç, deneme","type":"broll","pose":"point","label":"3 · Deneme sınavı","credit":"yeniden oluşturuldu · örnek sohbet",
+  "shots":[{"path":"e_quiz.png","fit":"window","focus":[0.5,0.35],"zoom":[1.0,1.12]}]},
+ {"at":"Dört, yanlışlarını","type":"broll","pose":"point","label":"4–5 · Hata analizi · Tekrar planı","credit":"yeniden oluşturuldu · örnek",
+  "shots":[{"path":"e_list.png","fit":"window","focus":[0.5,0.7],"zoom":[1.0,1.2]}]},
+ {"at":"Tam hallerini","type":"end","pose":"wave","items":["e_list.png","e_quiz.png","e_feyn.png"],"bg":"e_list.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}
