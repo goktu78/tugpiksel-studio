@@ -1,0 +1,17 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": ["bedava.", "NanaZip."],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "twinkle.png", "items": ["ear.png", "nana_menu.png", "twinkle.png"]},
+  {"at": "Bir: EarTrumpet.", "type": "broll", "pose": "point", "label": "1 · EarTrumpet", "credit": "File-New-Project/EarTrumpet · GitHub",
+   "shots": [{"path": "ear.png", "fit": "window", "focus": [0.8, 0.5], "zoom": [1.0, 1.35], "cursor": [[0.76, 0.56, "kısıyorsun,", true], [0.82, 0.82, "müzik", true]]}]},
+  {"at": "İki: Twinkle", "type": "broll", "pose": "point", "label": "2 · Twinkle Tray", "credit": "xanderfrangos/twinkle-tray · GitHub",
+   "shots": [{"path": "twinkle.png", "fit": "window", "focus": [0.82, 0.75], "zoom": [1.0, 1.4], "cursor": [[0.83, 0.7, "kaydırarak", true]]}]},
+  {"at": "Üç, bence", "type": "broll", "pose": "fists", "label": "3 · NanaZip", "credit": "M2Team/NanaZip · GitHub",
+   "shots": [{"path": "nana_menu.png", "fit": "window", "focus": [0.35, 0.6], "zoom": [1.0, 1.2], "cursor": [[0.17, 0.905, "sağ", true], [0.6, 0.245, "açıyor;", true]]}]},
+  {"at": "Kaydet,", "type": "end", "pose": "wave", "items": ["ear.png", "nana_win.png", "twinkle.png"], "bg": "twinkle.png", "word": "ÜCRETSİZ", "sub": "Microsoft Store", "hl_at": "Kaydet,"}
+ ]
+}
