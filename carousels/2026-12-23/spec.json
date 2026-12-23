@@ -1,0 +1,30 @@
+{
+ "template": "carousel4",
+ "title": "Bilgisayarında bedava ve internetsiz çalışan 5 yapay zekâ programı",
+ "cover": {
+  "shots": ["img/jan.png", "img/buzz.png", "img/subtitleedit.png"],
+  "bg": "img/jan.png",
+  "pose": "fists",
+  "lines": [["5 BEDAVA PROGRAM,", null], ["SIFIR ABONELİK:", null], ["YAPAY ZEKÂ ARTIK", 1], ["İNTERNETSİZ ÇALIŞIYOR.", 1]]
+ },
+ "items": [
+  {"name": "Jan", "meta": "CHATGPT YERİNE · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "janhq/jan", "license": "Apache-2.0", "image": "img/jan.png",
+   "desc": "Llama, Gemma, Qwen gibi açık modelleri bir kere indirirsin, sonra internet olmadan sohbet edersin. Yazdıkların bilgisayarından çıkmaz.", "url": "https://jan.ai"},
+  {"name": "Buzz", "meta": "OTTER YERİNE · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "chidiwilliams/buzz", "license": "MIT", "image": "img/buzz.png",
+   "desc": "Ders kaydını, röportajı ya da videoyu Whisper ile çevrimdışı yazıya döker; Türkçe de çalışır. Windows uyarısında Ek bilgi › Yine de çalıştır.", "url": "https://github.com/chidiwilliams/buzz"},
+  {"name": "Subtitle Edit", "meta": "OTOMATİK ALTYAZI · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "SubtitleEdit/subtitleedit", "license": "MIT", "image": "img/subtitleedit.png",
+   "desc": "Videonun sesinden altyazıyı Whisper ile kendisi çıkarır. Zamanlamayı düzeltirsin, SRT olarak kaydedip videona eklersin.", "url": "https://github.com/SubtitleEdit/subtitleedit"},
+  {"name": "Handy", "meta": "SESLE YAZMA · ÜCRETSİZ · WIN · MAC · LINUX", "repo": "cjpais/Handy", "license": "MIT", "image": "img/handy.png",
+   "desc": "Kısayola bas, konuş, bırak: söylediğin, imlecin olduğu yere yazılır. Tamamen çevrimdışı. Windows'ta: winget install cjpais.Handy", "url": "https://handy.computer"},
+  {"name": "GPT4All", "meta": "BELGELERİNLE SOHBET · ÜCRETSİZ · WIN · MAC · UBUNTU", "repo": "nomic-ai/gpt4all", "license": "MIT", "image": "img/gpt4all.png",
+   "desc": "LocalDocs ile kendi PDF ve notlarının klasörünü gösterirsin, sorularını onlara bakarak cevaplar. Ekran kartı gerekmez.", "url": "https://www.nomic.ai/gpt4all"}
+ ],
+ "end": {
+  "shots": ["img/handy.png", "img/gpt4all.png", "img/buzz.png"],
+  "bg": "img/subtitleedit.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [["Sohbet, yazıya dökme, altyazı, sesle yazma ve belgelerle soru-cevap için", null], ["5 bedava ve çevrimdışı program", 1], ["bu seride.", null]]
+ }
+}

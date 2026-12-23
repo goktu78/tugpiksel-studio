@@ -1,0 +1,11 @@
+Beş bedava program, sıfır abonelik: yapay zekâ artık internetsiz bilgisayarında çalışıyor.
+
+Bak. Jan ile ChatGPT gibi sohbet ediyorsun ama yazdığın hiçbir şey dışarı gitmiyor, çünkü model senin bilgisayarında dönüyor. Buzz 40 dakikalık ders kaydını Whisper ile yazıya döküyor, Subtitle Edit de videonun SRT altyazısını kendisi çıkarıyor. Handy mi? Sen konuş, o yazsın. GPT4All ise senin PDF'lerini okuyup sorularını onlara bakarak cevaplıyor, notlarınla sohbet etmek gibi.
+
+Windows, Mac ve Linux'ta çalışıyorlar. Tek şart: modeli bir kere indirmek. Sonra hesap yok. Abonelik yok. İnternet bile gerekmiyor, uçakta da, köyde de, kampüsün çekmeyen kütüphanesinde de çalışır.
+
+👇 Yoruma LİSTE yaz, beşinin indirme linklerini DM'den göndereyim.
+
+Görseller: janhq/jan, chidiwilliams/buzz, SubtitleEdit/subtitleedit, cjpais/Handy, nomic-ai/gpt4all (GitHub ve resmi site)
+
+#yapayzeka #ücretsizprogram #açıkkaynak #bilgisayar #pratikbilgi
