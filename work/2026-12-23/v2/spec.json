@@ -1,0 +1,212 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.6,
+ "music_db": -22,
+ "keywords": [
+  "PDF",
+  "Temizle"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "photo.jpg",
+   "items": [
+    "cam.png",
+    "review.png",
+    "save.png"
+   ]
+  },
+  {
+   "at": "Android'de Drive",
+   "type": "broll",
+   "pose": "point",
+   "label": "Google Drive · Android",
+   "credit": "yeniden oluşturuldu · temsili",
+   "shots": [
+    {
+     "path": "home.png",
+     "fit": "cover",
+     "focus": [
+      0.7,
+      0.75
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.871,
+       0.784,
+       "kamera",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "telefonu belgeye",
+   "type": "broll",
+   "pose": "point",
+   "label": "Mavi çizgi = kırpma alanı",
+   "credit": "yeniden oluşturuldu · temsili",
+   "shots": [
+    {
+     "path": "cam.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.5,
+       0.885,
+       "Çek.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Temizle ile",
+   "type": "broll",
+   "pose": "point",
+   "label": "Temizle · Ekle · Bitti",
+   "credit": "yeniden oluşturuldu · temsili",
+   "shots": [
+    {
+     "path": "review.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.86
+     ],
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.447,
+       0.86,
+       "lekeyi,",
+       true
+      ],
+      [
+       0.125,
+       0.94,
+       "Artıya",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bitti, PDF",
+   "type": "broll",
+   "pose": "point",
+   "label": ".pdf · Kaydet",
+   "credit": "yeniden oluşturuldu · temsili",
+   "shots": [
+    {
+     "path": "save.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.21,
+       0.29,
+       "seç,",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "save.png",
+     "at": "Kaydet.",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.88
+     ],
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.81,
+       0.92,
+       "Kaydet.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üstelik içinde",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Google Drive Yardım",
+   "credit": "support.google.com/drive",
+   "shots": [
+    {
+     "path": "help1.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.25
+     ]
+    }
+   ]
+  },
+  {
+   "at": "hiçbir ücreti",
+   "type": "end",
+   "pose": "fists",
+   "items": [
+    "cam.png",
+    "review.png",
+    "save.png"
+   ],
+   "bg": "photo.jpg",
+   "word": "ÜCRETSİZ",
+   "sub": "Drive › sağ alttaki kamera",
+   "hl_at": "ücreti"
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

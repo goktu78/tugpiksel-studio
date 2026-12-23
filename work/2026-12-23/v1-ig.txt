@@ -1,0 +1,11 @@
+Bilmenin illegal hissettirdiği üç minik Windows programı, üçü de bedava.
+
+EarTrumpet ile her uygulamanın sesi ayrı oluyor, yani oyun bağırırken müziği görev çubuğundan tek kaydırmayla kısıyorsun. Bence en büyük rahatlık bu. Twinkle Tray? Harici monitörün parlaklığını o kör tuşlarla uğraşmadan ayarlıyor. Bitti. NanaZip de 7-Zip'in modern hali; ZIP ve RAR dosyaları Windows 11'in sağ tık menüsünde direkt açılıyor, "daha fazla seçenek göster" derdi yok.
+
+Üçü de açık kaynak. GitHub'da 12 bin, 9,7 bin ve 17 bin yıldız. Hepsi Microsoft Store'da ücretsiz.
+
+Kaydet, bir gün lazım olacak 📌
+
+Görseller: File-New-Project/EarTrumpet, xanderfrangos/twinkle-tray, M2Team/NanaZip (GitHub)
+
+#windows11 #bilgisayar #ücretsizprogram #pratikbilgi #teknoloji

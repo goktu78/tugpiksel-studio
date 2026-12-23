@@ -1,0 +1,21 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": ["bedava", "LİSTE"],
+ "beats": [
+  {"at": "^", "type": "hook", "pose": "fists", "bg": "coolors.png", "items": ["undraw.png", "coolors.png", "phosphor.png"]},
+  {"at": "Yazı tipi", "type": "broll", "pose": "point", "label": "1 · Google Fonts", "credit": "temsili önizleme · fonts.google.com",
+   "shots": [{"path": "fonts.png", "fit": "window", "focus": [0.4, 0.5], "zoom": [1.0, 1.15]}]},
+  {"at": "Fotoğraf için", "type": "broll", "pose": "point", "label": "2 · Unsplash", "credit": "unsplash.com",
+   "shots": [{"path": "unsplash.png", "fit": "window", "focus": [0.4, 0.5], "zoom": [1.0, 1.15]}]},
+  {"at": "İkon için", "type": "broll", "pose": "point", "label": "3 · Phosphor Icons", "credit": "phosphoricons.com",
+   "shots": [{"path": "phosphor.png", "fit": "window", "focus": [0.5, 0.5], "zoom": [1.0, 1.12]}]},
+  {"at": "Renk paleti", "type": "broll", "pose": "point", "label": "4 · Coolors", "credit": "coolors.co",
+   "shots": [{"path": "coolors.png", "fit": "window", "focus": [0.6, 0.5], "zoom": [1.0, 1.15]}]},
+  {"at": "Ve bence", "type": "broll", "pose": "fists", "label": "5 · unDraw", "credit": "undraw.co",
+   "shots": [{"path": "undraw.png", "fit": "window", "focus": [0.5, 0.4], "zoom": [1.0, 1.15]}]},
+  {"at": "Linkleri ve", "type": "end", "pose": "wave", "items": ["undraw.png", "coolors.png", "fonts.png"], "bg": "coolors.png", "word": "YORUMA “LİSTE” YAZ", "sub": "Tam listeyi DM'den göndereyim", "hl_at": "LİSTE"}
+ ]
+}
