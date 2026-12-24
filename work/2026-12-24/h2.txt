@@ -1,0 +1,5 @@
+Otuz saniye: yirmi dakikalık YouTube videosunu izlemeden özetini aldım, bedava.
+Yirmi dakikalık videoyu ben izlemiyorum, Gemini izleyip özetliyor.
+YouTube'da uzun videoların süresini Gemini otuz saniyeye indiriyor.
+YouTube linkini kopyala, Gemini'ye yapıştır: video özeti hazır.
+Google, Gemini'ye YouTube videosu izleme özelliği eklemiş, kimse kullanmıyor.

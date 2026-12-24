@@ -1,0 +1,9 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,"keywords":["özetle","Etkinliği Sakla"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"help.png","items":["share.png","paste.png","ask.png"]},
+{"at":"Basit.","type":"broll","pose":"point","label":"YouTube › Paylaş","credit":"yeniden oluşturuldu · temsili","shots":[{"path":"share.png","fit":"cover","focus":[0.45,0.5],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.467,0.427,"Paylaş'a",true],[0.114,0.609,"kopyala.",true]]}]},
+{"at":"Sonra Gemini'yi","type":"broll","pose":"point","label":"Gemini › yapıştır + özetle","credit":"yeniden oluşturuldu · temsili","shots":[{"path":"paste.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.5,0.925,"yapıştır,",true]]},{"path":"paste.png","at":"birkaç","fit":"cover","focus":[0.5,0.42],"zoom":[1.08,1.22]}]},
+{"at":"Soru da","type":"broll","pose":"thumbs","label":"Videoya soru sor","credit":"yeniden oluşturuldu · temsili","shots":[{"path":"ask.png","fit":"cover","focus":[0.5,0.3],"zoom":[1.05,1.2]}]},
+{"at":"Tek şart,","type":"broll","pose":"point","label":"Gemini Yardım","credit":"support.google.com/gemini","shots":[{"path":"help.png","fit":"window","focus":[0.3,0.65],"zoom":[1.0,1.35],"cursor":[[0.155,0.763,"Etkinliği",true]]}]},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}
