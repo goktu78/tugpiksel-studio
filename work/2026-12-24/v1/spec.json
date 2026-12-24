@@ -1,0 +1,183 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "bedava",
+  "Deep Research."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "cv.png",
+   "items": [
+    "bec.png",
+    "sub.png",
+    "dr.png"
+   ]
+  },
+  {
+   "at": "Bak, üçü",
+   "type": "broll",
+   "pose": "point",
+   "label": "Ücretsiz plan · Türkiye",
+   "credit": "gemini.google/subscriptions",
+   "shots": [
+    {
+     "path": "sub.png",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.85
+     ],
+     "zoom": [
+      1.0,
+      1.5
+     ],
+     "cursor": [
+      [
+       0.19,
+       0.835,
+       "ücretsiz",
+       true
+      ],
+      [
+       0.15,
+       0.95,
+       "açık.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bir: Beceriler.",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Beceriler",
+   "credit": "yeniden oluşturuldu · temsili",
+   "shots": [
+    {
+     "path": "bec.png",
+     "fit": "window",
+     "focus": [
+      0.47,
+      0.62
+     ],
+     "zoom": [
+      1.25,
+      1.7
+     ],
+     "keys": [
+      [
+       "/",
+       "eğik"
+      ]
+     ],
+     "cursor": [
+      [
+       0.34,
+       0.62,
+       "seçiyorsun;",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: Canvas.",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · Canvas",
+   "credit": "gemini.google + temsili ekran",
+   "shots": [
+    {
+     "path": "cv.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ]
+    },
+    {
+     "path": "canvas.png",
+     "at": "Dosya",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.6
+     ],
+     "zoom": [
+      1.15,
+      1.35
+     ],
+     "cursor": [
+      [
+       0.1,
+       0.956,
+       "menüsünden",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç, bence",
+   "type": "broll",
+   "pose": "fists",
+   "label": "3 · Deep Research",
+   "credit": "gemini.google + temsili ekran",
+   "shots": [
+    {
+     "path": "drh.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ]
+    },
+    {
+     "path": "dr.png",
+     "at": "Konuyu",
+     "fit": "window",
+     "focus": [
+      0.62,
+      0.3
+     ],
+     "zoom": [
+      1.2,
+      1.45
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Günlük sınırı",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "bec.png",
+    "canvas.png",
+    "dr.png"
+   ],
+   "bg": "cv.png",
+   "word": "ÜCRETSİZ",
+   "sub": "gemini.google.com",
+   "hl_at": "bedava."
+  }
+ ]
+}
