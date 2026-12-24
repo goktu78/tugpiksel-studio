@@ -1,0 +1,10 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.5,"music_db":-22,"keywords":["bedava.","LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"liste.png","items":["wa.png","liste.png","ios.png"]},
+{"at":"Bir, WhatsApp.","type":"broll","pose":"point","label":"1 · WhatsApp","credit":"temsili · yol: WhatsApp Yardım","shots":[{"path":"wa.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.27,0.3,"WhatsApp.",true]]}]},
+{"at":"İki, Google","type":"broll","pose":"point","label":"2 · Google Fotoğraflar","credit":"temsili · yol: Google Fotoğraflar Yardım","shots":[{"path":"gp.png","fit":"cover","focus":[0.5,0.45],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.81,0.53,"Fotoğraflar.",true]]}]},
+{"at":"Üç, iPhone","type":"broll","pose":"point","label":"3 · iPhone Saklama Alanı","credit":"temsili · yol: Apple Destek","shots":[{"path":"ios.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.84,0.24,"Alanı.",true]]}]},
+{"at":"Dört, Files","type":"broll","pose":"point","label":"4 · Files › Temizle","credit":"temsili · yol: Files by Google Yardım","shots":[{"path":"files.png","fit":"cover","focus":[0.5,0.3],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.32,0.37,"dosyalar.",true]]}]},
+{"at":"Beş, Chrome","type":"broll","pose":"point","label":"5 · Chrome önbelleği","credit":"temsili · yol: Chrome Yardım","shots":[{"path":"chrome.png","fit":"cover","focus":[0.5,0.35],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.08,0.4,"önbelleği.",true]]}]},
+{"at":"Bak, hepsi","type":"end","pose":"wave","items":["wa.png","files.png","chrome.png"],"bg":"liste.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

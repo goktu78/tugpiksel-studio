@@ -1,0 +1,10 @@
+Otuz saniye: yirmi dakikalık YouTube videosunu izlemeden özetini aldım, bedava.
+
+Ben şöyle yapıyorum: YouTube'da videonun altındaki Paylaş, sonra Kopyala, ardından Gemini'yi açıp bağlantıyı yapıştırıyorum ve yanına tek kelime ekliyorum, "özetle". Ana fikirler madde madde geliyor.
+
+Soru da soruluyor. Tarif videosunda malzemeler, ders videosunda sınav soruları.
+
+Bir şart var. Gemini'de Etkinliği Sakla ayarı kapalıysa bu özellik çalışmıyor. Bu videoyu da Sonra'ya kaydet 📌
+
+Görsel: Gemini Uygulamaları Yardım (support.google.com/gemini) + temsili ekranlar
+#gemini #youtube #yapayzeka #pratikbilgi #teknoloji
