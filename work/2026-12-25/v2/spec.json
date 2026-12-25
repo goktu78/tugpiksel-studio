@@ -1,0 +1,17 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,"keywords":["Metin Değişimi'ne","Kişisel sözlük."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"apple.png","items":["t1.png","add.png","gb.png"]},
+{"at":"otuz","type":"compare","pose":"point","before":"t1c.png","after":"t2c.png","wipe_at":"kendiliğinden","wipe_dur":1.4,"labels":["“ep” YAZDIM","ADRES HAZIR"],"label":"iki harf → tam adres","credit":"temsili ekran"},
+{"at":"Klavye ayarı","type":"broll","pose":"point","label":"Metin Değişimi","credit":"support.apple.com/tr-tr","shots":[
+ {"path":"apple.png","fit":"window","focus":[0.4,0.3],"zoom":[1.0,1.2]}]},
+{"at":"iPhone'da","type":"broll","pose":"point","label":"iPhone › Klavye","credit":"temsili · adımlar: Apple Destek","shots":[
+ {"path":"klav.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.25,0.198,"Değişimi'ne",true]]},
+ {"path":"mdl.png","at":"sağ","fit":"cover","focus":[0.5,0.2],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.94,0.092,"artıya",true]]},
+ {"path":"add.png","at":"İfade","fit":"cover","focus":[0.5,0.22],"zoom":[1.05,1.15],"touch":true,"cursor":[[0.6,0.155,"adresini,",true],[0.4,0.215,"ep.",true]]}]},
+{"at":"Bitti.","type":"broll","pose":"thumbs","label":"Kullanımı","credit":"temsili ekran","shots":[
+ {"path":"t1.png","fit":"cover","focus":[0.5,0.62],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.6,0.628,"Bitti.",true]]}]},
+{"at":"Android'de","type":"broll","pose":"point","label":"Android › Gboard","credit":"temsili · Gboard Kişisel sözlük","shots":[
+ {"path":"gb.png","fit":"cover","focus":[0.5,0.2],"zoom":[1.0,1.1]}]},
+{"at":"Adres, IBAN,","type":"end","pose":"wave","items":["t2.png","add.png","gb.png"],"bg":"apple.png","word":"ÜCRETSİZ","sub":"iPhone · Android","hl_at":"ücretsiz"},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}

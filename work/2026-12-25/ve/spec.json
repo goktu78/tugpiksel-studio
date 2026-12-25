@@ -1,0 +1,13 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,"keywords":["bedava.","LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"liste.png","items":["chat.png","liste.png","plan.png"]},
+{"at":"Bir, yılını","type":"broll","pose":"point","label":"1 · Yılını değerlendir","credit":"temsili sohbet","shots":[
+ {"path":"chat.png","fit":"cover","focus":[0.5,0.22],"zoom":[1.0,1.08]}]},
+{"at":"İki, üç","type":"broll","pose":"point","label":"5 prompt","credit":"temsili","shots":[
+ {"path":"liste.png","fit":"cover","focus":[0.5,0.32],"zoom":[1.0,1.05],"touch":true,"cursor":[[0.13,0.368,"hedef",true]]},
+ {"path":"plan.png","at":"aylara","fit":"cover","focus":[0.5,0.3],"zoom":[1.0,1.06]},
+ {"path":"liste.png","at":"Dört,","fit":"cover","focus":[0.5,0.4],"zoom":[1.05,1.1],"touch":true,"cursor":[[0.13,0.5,"alışkanlık",true],[0.13,0.566,"pazar",true]]}]},
+{"at":"Valla","type":"broll","pose":"thumbs","label":"ChatGPT · Gemini","credit":"temsili sohbet","shots":[
+ {"path":"plan.png","fit":"cover","focus":[0.5,0.35],"zoom":[1.05,1.15]}]},
+{"at":"Tam halini","type":"end","pose":"wave","items":["chat.png","liste.png","plan.png"],"bg":"liste.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

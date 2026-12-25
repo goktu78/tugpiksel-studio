@@ -1,0 +1,267 @@
+{
+"audio": "voice.mp3",
+"script": "script.txt",
+"tail": 1.2,
+"music_db": -22,
+"keywords": [
+"bedava.",
+"Mesafe ölç."
+],
+"beats": [
+{
+"at": "^",
+"type": "hook",
+"pose": "fists",
+"bg": "offhelp.png",
+"items": [
+"off.png",
+"meas.png",
+"sv2.png"
+]
+},
+{
+"at": "Bir: çevrimdışı",
+"type": "broll",
+"pose": "point",
+"label": "1 · Çevrimdışı haritalar",
+"credit": "temsili · adımlar: Google Haritalar Yardım",
+"shots": [
+{
+"path": "off.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.3
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.87,
+0.085,
+"resmine",
+true
+],
+[
+0.37,
+0.368,
+"Çevrimdışı haritalar,",
+true
+]
+]
+},
+{
+"path": "off2.png",
+"at": "bölgeni",
+"fit": "cover",
+"focus": [
+0.5,
+0.55
+],
+"zoom": [
+1.0,
+1.05
+],
+"touch": true,
+"cursor": [
+[
+0.84,
+0.94,
+"İndir;",
+true
+]
+]
+},
+{
+"path": "offhelp.png",
+"at": "valla",
+"fit": "window",
+"focus": [
+0.4,
+0.72
+],
+"zoom": [
+1.0,
+1.3
+]
+}
+]
+},
+{
+"at": "İki: Konum",
+"type": "broll",
+"pose": "point",
+"label": "2 · Konum paylaşımı",
+"credit": "temsili · adımlar: Google Haritalar Yardım",
+"shots": [
+{
+"path": "off.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.3
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.37,
+0.303,
+"paylaşımı.",
+true
+]
+]
+},
+{
+"path": "share.png",
+"at": "Yeni",
+"fit": "cover",
+"focus": [
+0.5,
+0.57
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.08,
+0.545,
+"süreyi",
+true
+],
+[
+0.83,
+0.778,
+"görsün.",
+true
+]
+]
+}
+]
+},
+{
+"at": "Üç: haritaya",
+"type": "broll",
+"pose": "point",
+"label": "3 · Mesafe ölç",
+"credit": "temsili · adımlar: Google Haritalar Yardım",
+"shots": [
+{
+"path": "pin.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.45
+],
+"zoom": [
+1.0,
+1.05
+],
+"touch": true,
+"cursor": [
+[
+0.53,
+0.33,
+"basılı",
+true
+],
+[
+0.27,
+0.932,
+"Mesafe",
+true
+]
+]
+},
+{
+"path": "meas.png",
+"at": "Kuş",
+"fit": "cover",
+"focus": [
+0.5,
+0.4
+],
+"zoom": [
+1.0,
+1.08
+]
+}
+]
+},
+{
+"at": "Dört, bence",
+"type": "broll",
+"pose": "fists",
+"label": "4 · Street View geçmişi",
+"credit": "temsili · adımlar: Google Haritalar Yardım",
+"shots": [
+{
+"path": "sv.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.5
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.28,
+0.475,
+"Daha",
+true
+]
+]
+},
+{
+"path": "sv2.png",
+"at": "Sokağının",
+"fit": "cover",
+"focus": [
+0.5,
+0.78
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.88,
+0.9,
+"önceki",
+true
+]
+]
+}
+]
+},
+{
+"at": "Kaydet, lazım",
+"type": "end",
+"pose": "wave",
+"items": [
+"offhelp.png",
+"svhelp.png",
+"meashelp.png"
+],
+"bg": "meas.png",
+"word": "ÜCRETSİZ",
+"sub": "support.google.com/maps",
+"hl_at": "Kaydet,"
+}
+]
+}
