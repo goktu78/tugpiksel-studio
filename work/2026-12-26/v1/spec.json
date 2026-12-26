@@ -1,0 +1,11 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,
+"keywords":["bedava","Desmos."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"gac.png","items":["khan.png","desmos.png","wolfram.png"]},
+{"at":"Bir: Khan","type":"broll","pose":"point","label":"1 · Khan Academy","credit":"tr.khanacademy.org","shots":[{"path":"khan.png","fit":"window","focus":[0.25,0.35],"zoom":[1.0,1.35],"cursor":[[0.30,0.36,"ücretsiz.",true]]}]},
+{"at":"İki: freeCodeCamp.","type":"broll","pose":"point","label":"2 · freeCodeCamp","credit":"freecodecamp.org","shots":[{"path":"fcc.png","fit":"window","focus":[0.5,0.3],"zoom":[1.0,1.25],"cursor":[[0.5,0.17,"sertifikası",true]]}]},
+{"at":"Üç: Desmos.","type":"broll","pose":"point","label":"3 · Desmos","credit":"desmos.com · grafik temsili","shots":[{"path":"desmos.png","fit":"window","focus":[0.3,0.3],"zoom":[1.0,1.2],"cursor":[[0.12,0.1,"Denklemi",true]]}]},
+{"at":"Dört: Wolfram","type":"broll","pose":"thumbs","label":"4 · Wolfram|Alpha","credit":"wolframalpha.com","shots":[{"path":"wolfram.png","fit":"window","focus":[0.45,0.45],"zoom":[1.0,1.3],"cursor":[[0.35,0.345,"integrali",true]]}]},
+{"at":"Beş: Google","type":"broll","pose":"fists","label":"5 · Google Arts & Culture","credit":"artsandculture.google.com","shots":[{"path":"gac.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.2]}]},
+{"at":"Kaydet, lazım","type":"end","pose":"wave","items":["khan.png","fcc.png","desmos.png"],"bg":"wolfram.png","word":"ÜCRETSİZ","sub":"5 öğrenme sitesi","hl_at":"Kaydet,"}
+]}

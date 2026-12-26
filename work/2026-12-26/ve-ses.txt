@@ -1,0 +1,1 @@
+Excelde beş formül var, çoğu kişi beşincisini hiç duymadı, saatlik işi bitiriyor. Bir, Eğerhata. İki, Metinbirleştir. Üç, Sırala. Dört, Benzersiz. Ve beş, en güçlüsü Filtre: bin satırlık tabloyu tek hücrede süzüyor, sen sadece ölçütü yazıyorsun. Hepsi Excelin web sürümünde de var. Örnekleriyle tam halini istiyorsan yoruma liste yaz, sana mesajla göndereyim.
