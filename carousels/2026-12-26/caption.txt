@@ -1,0 +1,15 @@
+Claude'un illegal özelliklerini açıyormuş gibi hissettiren 6 skill. Hepsi Anthropic'in kendi deposundan, bedava.
+
+1. xlsx: dağınık bir fiş listesini at, formüllü ve grafikli Excel dosyası olarak geri alıyorsun.
+2. docx: Word belgesi.
+3. pptx: makaleyi ver, konuşmacı notları bile hazır gelen düzenlenebilir bir sunum çıkıyor.
+4. pdf: birleştir, böl, sayfa sil.
+5. theme-factory: on hazır tema var, sunumunu tek cümleyle baştan giydiriyor.
+6. algorithmic-art: kaydırıcıyla oynadığın kod çizimleri.
+
+Bak, ilk dördünü Claude zaten kendisi kullanıyor, ücretsiz planda da açık. Yani ekstra bir şey kurmuyorsun. Tek şart var. Cidden. Settings › Capabilities'te "Code execution and file creation" açık olacak, o kadar. Son ikisini skill listesinden sen açıyorsun. Ben en çok pdf'i kullanıyorum ve açıkçası o reklam dolu PDF sitelerine kimlik fotokopisi, dekont, sözleşme gibi dosyaları yüklemeyi de çoktan bıraktım, hiç özlemedim.
+
+Yoruma LİSTE yaz, altı skill'in linklerini ve açma adımlarını DM'den göndereyim 👇
+
+Görseller: anthropics/skills (GitHub, Apache-2.0) + temsili ekranlar
+#claude #yapayzeka #claudeai #pratikbilgi #teknoloji

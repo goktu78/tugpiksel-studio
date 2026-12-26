@@ -1,0 +1,32 @@
+{
+ "template": "carousel4",
+ "title": "Claude'un illegal özelliklerini açıyormuş gibi hissettiren 6 skill",
+ "cover": {
+  "shots": ["img/xlsx.png", "img/art.png", "img/pptx.png"],
+  "bg": "img/theme.png",
+  "pose": "fists",
+  "lines": [["CLAUDE'UN İLLEGAL", null], ["ÖZELLİKLERİNİ AÇIYORMUŞ", null], ["GİBİ HİSSETTİREN", 1], ["6 SKILL.", 1]]
+ },
+ "items": [
+  {"name": "xlsx", "meta": "EXCEL · ÜCRETSİZ PLANDA DA · ANTHROPIC SKILL", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/xlsx.png",
+   "desc": "Fiş listesini ya da dağınık bir tabloyu ver: formülleri, kâr sütunu ve grafiği hazır, indirilebilir Excel dosyası olarak geri gelir.", "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"},
+  {"name": "docx", "meta": "WORD · ÜCRETSİZ PLANDA DA · ANTHROPIC SKILL", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/docx.png",
+   "desc": "Notlarından başlıklı, içindekiler tablolu ve sayfa numaralı Word belgesi yazar. Staj raporu, dilekçe, CV için birebir.", "url": "https://github.com/anthropics/skills/tree/main/skills/docx"},
+  {"name": "pptx", "meta": "POWERPOINT · ÜCRETSİZ PLANDA DA · ANTHROPIC SKILL", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/pptx.png",
+   "desc": "Bir makaleyi ya da ders notunu ver, slaytları ve konuşmacı notlarını hazırlayıp düzenlenebilir .pptx dosyası verir.", "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"},
+  {"name": "pdf", "meta": "PDF ARAÇLARI · ÜCRETSİZ PLANDA DA · ANTHROPIC SKILL", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/pdf.png",
+   "desc": "PDF birleştirir, böler, sayfa siler, tablo ve metin çıkarır, form doldurur. Ayrı bir PDF sitesine dosya yüklemene gerek kalmaz.", "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"},
+  {"name": "theme-factory", "meta": "10 HAZIR TEMA · ÖRNEK SKILL · AYARLARDAN AÇILIR", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/theme.png",
+   "desc": "Sunumuna, belgene ya da sayfana on hazır renk ve yazı tipi temasından birini uygular; istersen yenisini kendisi üretir.", "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"},
+  {"name": "algorithmic-art", "meta": "ÜRETKEN SANAT · ÖRNEK SKILL · AYARLARDAN AÇILIR", "repo": "anthropics/skills", "license": "Apache-2.0", "image": "img/art.png",
+   "desc": "Kodla, kaydırıcılarla oynayabildiğin özgün çizimler yapar: akış alanları, parçacıklar. Duvar kâğıdı ya da kapak için ideal.", "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"}
+ ],
+ "end": {
+  "shots": ["img/docx.png", "img/pdf.png", "img/theme.png"],
+  "bg": "img/art.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [["Excel, Word, PowerPoint, PDF, tema ve çizim için", null], ["6 resmi Claude skill'i", 1], ["Settings › Capabilities'ten açılıyor.", null]]
+ }
+}
