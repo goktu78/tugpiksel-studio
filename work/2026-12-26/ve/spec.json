@@ -1,0 +1,9 @@
+{"audio":"voice.mp3","script":"script.txt","tail":0.6,"music_db":-22,
+"keywords":["FİLTRE:","LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"liste.png","items":["bc.png","liste.png","ms.png"]},
+{"at":"Bir, EĞERHATA.","type":"broll","pose":"point","label":"5 formül","credit":"temsili · adlar: Microsoft Destek","shots":[{"path":"liste.png","fit":"window","focus":[0.35,0.45],"zoom":[1.0,1.12],"cursor":[[0.22,0.18,"EĞERHATA.",true],[0.25,0.31,"METİNBİRLEŞTİR.",true],[0.2,0.44,"SIRALA.",true],[0.22,0.57,"BENZERSİZ.",true],[0.2,0.70,"güçlüsü",true]]}]},
+{"at":"FİLTRE:","type":"broll","pose":"fists","label":"FİLTRE","credit":"temsili tablo","shots":[{"path":"ac.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.08],"cursor":[[0.507,0.364,"tek",true]]},{"path":"bc.png","at":"süzüyor,","fit":"window","focus":[0.6,0.3],"zoom":[1.05,1.2]}]},
+{"at":"Hepsi Excel'in","type":"broll","pose":"thumbs","label":"Microsoft Destek","credit":"support.microsoft.com/tr-tr","shots":[{"path":"ms.png","fit":"window","focus":[0.4,0.2],"zoom":[1.0,1.15]}]},
+{"at":"Örnekleriyle","type":"end","pose":"wave","items":["bc.png","liste.png","ms.png"],"bg":"liste.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}
