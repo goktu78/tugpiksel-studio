@@ -1,0 +1,15 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,
+"keywords":["Tüm cihazları yönet.","Oturumu kapat."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"devhelp.png","items":["lst.png","seccheck.png","det.png"]},
+{"at":"Hesabı, Güvenlik","type":"broll","pose":"point","label":"Google Hesabı","credit":"temsili · adımlar: Google Hesabı Yardım","shots":[
+ {"path":"home.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.05],"touch":true,"cursor":[[0.92,0.128,"Güvenlik",true]]},
+ {"path":"sec.png","at":"Cihazlarınız","fit":"cover","focus":[0.5,0.35],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.25,0.54,"yönet.",true]]}]},
+{"at":"Bak,","type":"broll","pose":"shrug","label":"Tüm cihazlar","credit":"temsili · örnek cihazlar","shots":[
+ {"path":"lst.png","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.5,0.38,"Dokun,",true]]},
+ {"path":"det.png","at":"Oturumu","fit":"cover","focus":[0.5,0.3],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.5,0.42,"kapat.",true]]}]},
+{"at":"Sonra Güvenlik","type":"broll","pose":"thumbs","label":"Güvenlik Kontrolü","credit":"myaccount.google.com","shots":[
+ {"path":"seccheck.png","fit":"window","focus":[0.55,0.55],"zoom":[1.0,1.25],"cursor":[[0.645,0.68,"geç.",true]]}]},
+{"at":"Ücretsiz.","type":"end","pose":"wave","items":["seccheck.png","lst.png","devhelp.png"],"bg":"sec.png","word":"ÜCRETSİZ","sub":"myaccount.google.com","hl_at":"Ücretsiz."},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}
