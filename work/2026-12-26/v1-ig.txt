@@ -1,0 +1,12 @@
+Beş site, sıfır kurs parası: matematikten kodlamaya her şeyi bedava öğreniyorsun.
+
+1. Khan Academy (tr.khanacademy.org): matematik ve fen dersleri Türkçe, tamamen ücretsiz.
+2. freeCodeCamp: kodlamayı sıfırdan öğretiyor, sertifikası da bedava. Arayüz İngilizce.
+3. Desmos: grafik.
+4. Wolfram Alpha: integrali, denklemi yaz, cevap gelsin. Adım adım çözüm Pro'da.
+5. Google Arts and Culture: dünyanın en büyük müzelerinin koleksiyonlarını, tablolarını ve sanal turlarını evden, telefonundan gezebiliyorsun.
+
+Bak, beşinin de uygulaması ya da sitesi var, kurs parası yok. Bence en tehlikelisi beşincisi, bir tabloya bakarken saatler geçiyor. Desmos'u da ödevde dene. Cidden. Kaydet, lazım olacak 📌
+
+Görseller: tr.khanacademy.org, freecodecamp.org, desmos.com, wolframalpha.com, artsandculture.google.com
+#ücretsizeğitim #öğrenci #pratikbilgi #teknoloji #ders

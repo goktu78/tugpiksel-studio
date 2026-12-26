@@ -1,0 +1,14 @@
+Excel'de beş formül var, çoğu kişi beşincisini hiç duymadı, saatlik işi bitiriyor.
+
+1. EĞERHATA: hata yazısı yerine boş hücre ya da kendi notun.
+2. METİNBİRLEŞTİR: bir sütunu virgülle tek hücrede topluyor.
+3. SIRALA: tabloyu formülle sıralıyor, asıl veri bozulmuyor.
+4. BENZERSİZ: tekrarları atıyor.
+5. FİLTRE: bin satırlık tablodan sadece "İzmir" yazanları tek hücreyle çekiyorsun, şartı yazman yeterli, gerisini kendisi diziyor. Valla sihir gibi.
+
+Hepsi Microsoft 365'te ve Excel'in web sürümünde var, yani bilgisayarında Excel yoksa bile tarayıcıdan deneyebilirsin. Bak, bir şey daha. Türkçe Excel'de ayraç noktalı virgül, sen virgül yazarsan çalışmaz. Cidden.
+
+👇 Yoruma LİSTE yaz, her formülün örnekli tam halini DM'den göndereyim.
+
+Görseller: Microsoft Destek (support.microsoft.com) + temsili tablo
+#excel #exceltips #ofis #pratikbilgi #teknoloji

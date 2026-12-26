@@ -1,0 +1,1 @@
+Excel'de beş formül var, beşincisi saatlik işi tek hücrede bitiriyor.
