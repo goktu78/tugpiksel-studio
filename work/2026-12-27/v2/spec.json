@@ -1,0 +1,15 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,
+"keywords":["Akıllı Depolama.","Akıllı Depolama'yı"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"sense.png","items":["h_ms.png","stor_on.png","h_msui.png"]},
+{"at":"Adı Akıllı","type":"broll","pose":"point","label":"Akıllı Depolama","credit":"support.microsoft.com","shots":[
+ {"path":"h_ms.png","fit":"window","focus":[0.45,0.3],"zoom":[1.0,1.15]}]},
+{"at":"Ayarlar, Sistem,","type":"broll","pose":"point","label":"Ayarlar › Sistem › Depolama","credit":"temsili · adımlar: Microsoft Destek","shots":[
+ {"path":"stor_off.png","fit":"window","focus":[0.6,0.7],"zoom":[1.0,1.35],"cursor":[[0.924,0.715,"aç.",true]]},
+ {"path":"stor_on.png","at":"Sonra üstüne","fit":"window","focus":[0.6,0.7],"zoom":[1.3,1.35],"cursor":[[0.35,0.70,"tıkla.",true]]}]},
+{"at":"Geçici dosyalar,","type":"broll","pose":"thumbs","label":"Akıllı Depolama ayarları","credit":"temsili · seçenekler: Microsoft Destek","shots":[
+ {"path":"sense.png","fit":"window","focus":[0.6,0.35],"zoom":[1.1,1.25],"cursor":[[0.286,0.146,"Geçici",true],[0.88,0.44,"unuttukların,",true],[0.88,0.523,"aylardır",true]]},
+ {"path":"menu.png","at":"Ne sıklıkla","fit":"window","focus":[0.7,0.4],"zoom":[1.2,1.3],"cursor":[[0.814,0.44,"seç.",true]]}]},
+{"at":"Windows on","type":"end","pose":"wave","items":["h_msui.png","sense.png","h_ms.png"],"bg":"stor_on.png","word":"ÜCRETSİZ","sub":"Windows 10 ve 11","hl_at":"ücretsiz."},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}

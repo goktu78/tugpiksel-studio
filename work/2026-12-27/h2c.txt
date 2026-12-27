@@ -1,0 +1,4 @@
+Microsoft bu düğmeyi kapalı bırakmış: açınca Windows çöpünü her hafta kendi siliyor, bedava.
+Microsoft'un kapalı bıraktığı tek düğme: Windows çöpünü kendi siliyor, sen hiçbir şey yapmıyorsun.
+Windows'ta kapalı gelen tek düğme, açınca diskindeki çöpü sen fark etmeden siliyor.
+Microsoft bu düğmeyi kapalı bırakmış, açınca Windows diskini kendi boşaltıyor.

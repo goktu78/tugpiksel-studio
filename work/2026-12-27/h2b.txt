@@ -1,0 +1,4 @@
+Microsoft bu düğmeyi kapalı bırakmış: açınca Windows gigabaytlarca çöpü kendi siliyor.
+Microsoft bu ayarı kapalı saklıyor, açınca bilgisayarın her ay kendini temizliyor, bedava.
+Windows bu temizliği yapabiliyor ama Microsoft düğmeyi kapalı bırakmış, hemen aç.
+Microsoft'un kapalı bıraktığı tek düğme: Windows çöpü kendi siliyor, program yok.

@@ -1,0 +1,17 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.4,"music_db":-22,
+"keywords":["Göz At.","LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"pb.png","items":["h_apple2.png","liste.png","ql.png"]},
+{"at":"Boşluk: Göz","type":"broll","pose":"point","label":"1 · Göz At","credit":"temsili · kısayollar: Apple Destek","shots":[
+ {"path":"ql.png","fit":"window","focus":[0.45,0.45],"zoom":[1.0,1.1],"keys":[["Boşluk","Boşluk:"]]}]},
+{"at":"Shift Komut G","type":"broll","pose":"point","label":"2 · Klasöre Git","credit":"temsili · kısayollar: Apple Destek","shots":[
+ {"path":"go.png","fit":"window","focus":[0.5,0.3],"zoom":[1.05,1.2],"keys":[["⇧ ⌘ G","Shift"]]}]},
+{"at":"Option Komut P:","type":"broll","pose":"thumbs","label":"3 · Yol çubuğu","credit":"temsili · kısayollar: Apple Destek","shots":[
+ {"path":"pb.png","fit":"window","focus":[0.4,0.85],"zoom":[1.1,1.35],"keys":[["⌥ ⌘ P","Option"]]}]},
+{"at":"Option Komut V:","type":"broll","pose":"point","label":"4 · Taşı","credit":"temsili · kısayollar: Apple Destek","shots":[
+ {"path":"mv.png","fit":"window","focus":[0.4,0.45],"zoom":[1.05,1.15],"keys":[["⌥ ⌘ V","kopyaladığını"]]}]},
+{"at":"Kontrol Komut N","type":"broll","pose":"fists","label":"5 · Yeni klasör","credit":"temsili · kısayollar: Apple Destek","shots":[
+ {"path":"nf.png","fit":"window","focus":[0.4,0.4],"zoom":[1.05,1.15],"keys":[["⌃ ⌘ N","Kontrol"]]},
+ {"path":"h_apple2.png","at":"klasöre","fit":"window","focus":[0.4,0.85],"zoom":[1.0,1.15]}]},
+{"at":"Tam listeyi","type":"end","pose":"wave","items":["h_apple2.png","liste.png","pb.png"],"bg":"liste.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

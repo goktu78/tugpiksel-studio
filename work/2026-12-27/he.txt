@@ -1,0 +1,5 @@
+Mac kullanıcıları: beş kısayol Finder'ı bambaşka bir uygulamaya çeviriyor.
+Mac'te beş Finder kısayolu var, beşincisi dosyaları tek hamlede klasörlüyor.
+Apple bu beş Finder kısayolunu yardım sayfasının dibine koymuş.
+Beş tuş: Mac'te dosya yönetimi iki kat hızlanıyor.
+Finder'ı aç ve boşluk tuşuna bas: ilk kısayol bu.

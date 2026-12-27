@@ -1,0 +1,5 @@
+Microsoft bu düğmeyi kapalı bırakmış: açınca Windows çöpünü kendi temizliyor.
+Windows'ta bir düğme var, açınca gereksiz dosyaları her ay kendisi siliyor.
+Ayarlar'ı aç ve bu düğmeyi aç: Windows çöpünü kendi temizlesin.
+Bir düğme, sıfır program: Windows çöpünü kendi temizliyor.
+Windows'un gizli temizlikçisi varsayılan olarak kapalı geliyor.
