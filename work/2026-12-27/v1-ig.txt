@@ -1,0 +1,11 @@
+Google Fotoğraflar'da dört gizli özellik var, dördüncüsü fotoğraftaki fazlalığı siliyor.
+
+1. Kilitli Klasör: Koleksiyonlar › Kilitli › Kilitli Klasör oluştur. İçindekiler fotoğraf akışında, aramada ve albümlerde görünmez, ekran kilidinle açılıyor.
+2. Fotoğraftaki yazıyı kopyala: fotoğrafı aç › Diğer › Google Lens, kelimelere dokun. Elle yazmaya gerek yok.
+3. Yazıyla ara: arama kutusuna tırnak içinde "fatura" yaz, üstünde o kelime yazan fotoğraflar çıkıyor.
+4. Sihirli Silgi: Düzenle › Sihirli Silgi, fazlalığın etrafına daire çiz, Sil, Bitti. Kopya olarak kaydedersen asıl fotoğraf da kalır.
+
+Bence en çok işe yarayan üçüncüsü. Ekran görüntüsü yığınında aradığın faturayı, uçak biletini, ne varsa saniyede buluyorsun, galeride dakikalarca kaydırıp durmuyorsun. Hepsi bedava. Cidden. Kaydet, lazım olacak 📌
+
+Görseller: support.google.com/photos (Google Fotoğraflar Yardım) + temsili ekranlar
+#googlefotoğraflar #android #iphone #pratikbilgi #teknoloji

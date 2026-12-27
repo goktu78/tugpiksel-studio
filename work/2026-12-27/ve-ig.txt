@@ -1,0 +1,14 @@
+Mac kullanıcıları: beş gizli kısayol, Finder'da saatlerini geri veriyor.
+
+Boşluk: Göz At
+Shift + Komut + G: Klasöre Git
+Option + Komut + P: yol çubuğu
+Option + Komut + V: kopyaladığın dosyayı buraya taşı
+Kontrol + Komut + N: seçtiklerinle yeni klasör
+
+Hepsi Apple'ın kendi kısayol listesinde duruyor. Kimse açıp okumuyor tabii. Bence en kullanışlısı dördüncüsü: dosyayı Komut + C ile kopyalıyorsun, gideceği klasörü açıyorsun, Option + Komut + V'ye basınca eski yerinden kalkıp buraya geliyor, sürükle bırakla hiç uğraşmıyorsun.
+
+👇 Yoruma LİSTE yaz, tam halini ve daha fazlasını DM'den göndereyim.
+
+Görseller: support.apple.com/tr-tr (Apple Destek) + temsili ekranlar
+#mac #macbook #macos #pratikbilgi #teknoloji

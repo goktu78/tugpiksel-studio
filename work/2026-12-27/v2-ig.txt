@@ -1,0 +1,12 @@
+Microsoft'un kapalı bıraktığı tek düğme: Windows çöpünü kendi siliyor, program yok.
+
+Adı Akıllı Depolama. Yol şu: Ayarlar › Sistem › Depolama › Akıllı Depolama'yı aç. Sonra üstüne tıkla, ayarları orada.
+
+Geçici dosyaları siliyor. Geri Dönüşüm Kutusu'nda belirli bir süreden uzun kalanları siliyor. İstersen İndirilenler'de aylardır açmadığın dosyaları da temizliyor, ama o seçenek sen açmadıkça çalışmaz, yani dosyaların izinsiz gitmez. Ne sıklıkla çalışacağını da sen seçiyorsun: her gün, her hafta, her ay ya da disk dolmaya başlayınca.
+
+Windows 10 ve 11'de var, ücretsiz. Valla bir kere açıp unutuyorsun.
+
+Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin 📌
+
+Görseller: support.microsoft.com (Microsoft Destek) + temsili ekranlar
+#windows #windows11 #bilgisayar #pratikbilgi #teknoloji
