@@ -1,0 +1,192 @@
+{
+"audio": "voice.mp3",
+"script": "script.txt",
+"tail": 1.2,
+"music_db": -22,
+"keywords": [
+"Kilitli Klasör.",
+"Google Lens,",
+"Sihirli Silgi."
+],
+"beats": [
+{
+"at": "^",
+"type": "hook",
+"pose": "fists",
+"bg": "after.png",
+"items": [
+"h_lock.png",
+"lens.png",
+"h_lens.png"
+]
+},
+{
+"at": "Bir: Kilitli",
+"type": "broll",
+"pose": "point",
+"label": "1 · Kilitli Klasör",
+"credit": "temsili · adımlar: Google Fotoğraflar Yardım",
+"shots": [
+{
+"path": "coll.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.6
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.5,
+0.73,
+"Kilitli,",
+true
+]
+]
+},
+{
+"path": "lock.png",
+"at": "oluştur.",
+"fit": "cover",
+"focus": [
+0.5,
+0.45
+],
+"zoom": [
+1.0,
+1.06
+],
+"touch": true,
+"cursor": [
+[
+0.5,
+0.56,
+"Özel",
+true
+]
+]
+}
+]
+},
+{
+"at": "İki: fotoğraftaki",
+"type": "broll",
+"pose": "shrug",
+"label": "2 · Yazıyı kopyala",
+"credit": "support.google.com/photos",
+"shots": [
+{
+"path": "h_lens.png",
+"fit": "window",
+"focus": [
+0.4,
+0.6
+],
+"zoom": [
+1.0,
+1.2
+]
+},
+{
+"path": "lens.png",
+"at": "Diğer,",
+"fit": "cover",
+"focus": [
+0.5,
+0.2
+],
+"zoom": [
+1.0,
+1.05
+]
+},
+{
+"path": "lens.png",
+"at": "kelimelere",
+"fit": "cover",
+"focus": [
+0.5,
+0.9
+],
+"zoom": [
+1.0,
+1.04
+],
+"touch": true,
+"cursor": [
+[
+0.37,
+0.935,
+"dokun.",
+true
+]
+]
+}
+]
+},
+{
+"at": "Üç: yazıyla",
+"type": "broll",
+"pose": "point",
+"label": "3 · Yazıyla ara",
+"credit": "temsili · örnek fotoğraflar",
+"shots": [
+{
+"path": "search.png",
+"fit": "cover",
+"focus": [
+0.5,
+0.14
+],
+"zoom": [
+1.0,
+1.08
+],
+"touch": true,
+"cursor": [
+[
+0.3,
+0.08,
+"fatura",
+true
+]
+]
+}
+]
+},
+{
+"at": "Dört, bence",
+"type": "compare",
+"pose": "thumbs",
+"before": "before.png",
+"after": "after.png",
+"wipe_at": "çiz, Sil.",
+"wipe_dur": 1.0,
+"labels": [
+"ÖNCESİ",
+"SONRASI"
+],
+"label": "4 · Sihirli Silgi",
+"label_at": "Dört,",
+"credit": "temsili · adımlar: Google Fotoğraflar Yardım"
+},
+{
+"at": "Bedava.",
+"type": "end",
+"pose": "wave",
+"items": [
+"h_lock.png",
+"lens.png",
+"after.png"
+],
+"bg": "coll.png",
+"word": "BEDAVA",
+"sub": "Google Fotoğraflar",
+"hl_at": "Bedava."
+}
+]
+}
