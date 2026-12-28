@@ -1,0 +1,5 @@
+Yılbaşı mesajını herkese aynı atmak bitti: beş prompt, beş farklı mesaj.
+Beş prompt, beş farklı yılbaşı mesajı: hiçbiri kopyala yapıştır gibi durmuyor.
+Aileye, patrona, eski arkadaşa: yılbaşı mesajını beş promptla yaz, bedava.
+ChatGPT'ye bu beş promptu ver, yılbaşı mesajların kişiye özel çıksın.
+Kopyala yapıştır yılbaşı mesajı herkesin gözüne batıyor, beş prompt yeter.

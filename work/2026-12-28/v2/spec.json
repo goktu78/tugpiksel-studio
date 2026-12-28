@@ -1,0 +1,212 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.6,
+ "music_db": -22,
+ "keywords": [
+  "Translate,",
+  "Stil",
+  "siz"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "blog_hero.png",
+   "items": [
+    "s3w.png",
+    "s6c.png",
+    "blog_doc.png"
+   ]
+  },
+  {
+   "at": "Adı Proton",
+   "type": "broll",
+   "pose": "point",
+   "label": "Proton Translate",
+   "credit": "proton.me/blog",
+   "shots": [
+    {
+     "path": "blog_hero.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Metni yapıştır,",
+   "type": "broll",
+   "pose": "point",
+   "label": "translate.proton.me",
+   "credit": "translate.proton.me",
+   "shots": [
+    {
+     "path": "s1c.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "cursor": [
+      [
+       0.42,
+       0.35,
+       "yapıştır,",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "s3c.png",
+     "at": "sağda",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "cursor": [
+      [
+       0.09,
+       0.09,
+       "Türkçe'yi",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Asıl fark",
+   "type": "broll",
+   "pose": "fists",
+   "label": "Stil › Formal",
+   "credit": "translate.proton.me",
+   "shots": [
+    {
+     "path": "s4c.png",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.2
+     ],
+     "zoom": [
+      1.0,
+      1.2
+     ],
+     "cursor": [
+      [
+       0.905,
+       0.11,
+       "Stil",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "s5c.png",
+     "at": "Resmi",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "zoom": [
+      1.1,
+      1.25
+     ],
+     "cursor": [
+      [
+       0.55,
+       0.39,
+       "Resmi",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "s6c.png",
+     "at": "sen yerine",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "zoom": [
+      1.1,
+      1.4
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hesapsız",
+   "type": "broll",
+   "pose": "point",
+   "label": "PDF · Word · fotoğraf",
+   "credit": "proton.me/blog",
+   "shots": [
+    {
+     "path": "s3c.png",
+     "fit": "window",
+     "focus": [
+      0.25,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "path": "blog_doc.png",
+     "at": "bedava",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Yazdıkların",
+   "type": "end",
+   "pose": "thumbs",
+   "items": [
+    "s3c.png",
+    "blog_doc.png",
+    "s6c.png"
+   ],
+   "bg": "blog_hero.png",
+   "word": "ÜCRETSİZ",
+   "sub": "translate.proton.me",
+   "hl_at": "Yazdıkların"
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

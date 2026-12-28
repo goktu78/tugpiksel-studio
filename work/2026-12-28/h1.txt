@@ -1,0 +1,5 @@
+Bilmenin illegal hissettirdiği üç minik Windows programı: ikinci tur, üçü de bedava.
+Üç bedava Windows programı, ikisi Windows aramasını tamamen gereksiz yapıyor.
+Windows'un arama kutusu yavaş, bu üç bedava program onu emekliye ayırıyor.
+İki harf yazdım, bilgisayardaki dosya anında çıktı: üç bedava Windows programı.
+Microsoft'un yapmadığını üç bedava program yapıyor, üçüncüsü gece kendiliğinden açılıyor.

@@ -1,0 +1,132 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.0,
+ "music_db": -22,
+ "keywords": [
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "liste.png",
+   "items": [
+    "chat.png",
+    "liste.png",
+    "komik.png"
+   ]
+  },
+  {
+   "at": "Bir, aileye.",
+   "type": "broll",
+   "pose": "point",
+   "label": "5 prompt",
+   "credit": "temsili",
+   "shots": [
+    {
+     "path": "liste_w.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.13,
+       0.27,
+       "aileye.",
+       true
+      ],
+      [
+       0.13,
+       0.405,
+       "iş",
+       true
+      ],
+      [
+       0.13,
+       0.56,
+       "uzun",
+       true
+      ],
+      [
+       0.13,
+       0.71,
+       "müşteriye.",
+       true
+      ],
+      [
+       0.13,
+       0.85,
+       "komik.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Her prompt",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Aileye",
+   "credit": "temsili sohbet",
+   "shots": [
+    {
+     "path": "chat.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Valla",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "5 · Kısa ve komik",
+   "credit": "temsili sohbet",
+   "shots": [
+    {
+     "path": "komik.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Tam halini",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "chat.png",
+    "liste.png",
+    "komik.png"
+   ],
+   "bg": "liste.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}
