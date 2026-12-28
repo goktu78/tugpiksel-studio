@@ -1,0 +1,10 @@
+Üç bedava Windows programı daha, kaydet: kurunca bilgisayarı başka biri kullanıyormuşsun gibi hissettiriyor.
+
+1. Everything (voidtools): dosyanın adını yazmaya başladığın anda bilgisayardaki her dosyayı buluyor. Windows aramasından çok daha hızlı, ücretsiz.
+2. Flow Launcher: Alt + Boşluk ile açılan tek kutu; program, dosya, site, ayar, hepsi oradan. GitHub'da on altı bin yıldızlı, açık kaynak. Kurulum: winget install "Flow Launcher"
+3. Auto Dark Mode: güneş batınca Windows koyu temaya, sabah açık temaya kendisi geçiyor. Microsoft Store'da ücretsiz ya da winget install autodarkmode
+
+Bence en çok işe yarayan ikincisi, iki gün sonra Başlat menüsünü açmayı unutuyorsun. Kaydet, lazım olacak 📌
+
+Görseller: voidtools.com · Flow-Launcher/Flow.Launcher (GitHub, MIT) · AutoDarkMode/Windows-Auto-Night-Mode (GitHub, GPL-3.0)
+#windows #bedavaprogram #pratikbilgi #teknoloji #github

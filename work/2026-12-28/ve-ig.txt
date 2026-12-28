@@ -1,0 +1,13 @@
+Yılbaşı mesajını herkese aynı atma: bu beş prompt her kişiye farklı mesaj yazdırıyor.
+
+1. Aileye
+2. İş arkadaşına
+3. Uzun zamandır konuşmadığın arkadaşa
+4. Müşteriye
+5. Kısa ve komik
+
+Her prompt o kişiyle ilgili iki bilgi istiyor, mesela annenin bu yıl emekli olması. ChatGPT'nin de Gemini'nin de bedava sürümünde çalışıyor.
+
+👇 Yoruma LİSTE yaz, beş promptun tam halini DM'den göndereyim.
+
+#yılbaşı #yılbaşımesajı #chatgpt #yapayzeka #pratikbilgi
