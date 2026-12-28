@@ -127,3 +127,44 @@ Linklenebilir carousel örneği yine yok; trend sayfaları yalnız video listeli
 
 ### Eksik
 Türk hesaplardan bu tur linklenebilir örnek çıkmadı; hesap medyanı çoğu satırda yok. Göktuğ Kaydedilenler'den 5 Türk reels verirse TR tarafı tamamlanır.
+
+## 2026-12-28 · 16 örnek · teknoloji/yapay zekâ araçları nişi (EN 16; TR örneği yine bulunamadı)
+Yöntem: tarayıcı yok; WebSearch + web-fetch ile trend toplayıcı sayfalarından birebir: tryvolume.app/working/tech-and-ai (ölçüm 26 Ara 2026), /hooks ve /slideshows (27 Ara), lightreel.ai ai-prosumer raporu (19–26 Ara). "Sapma" sütunu sayfanın verdiği "x their usual" (o hesabın kendi son gönderilerine göre); izlenme sayısı sayfada yok, uydurulmadı. `swipe.py` 14 satırın 10'unu sınıflayamadı. Kaynaklar satıcı pazarlama sayfaları: sayılar onların iddiası. Güven: orta (formatlar 3–7 hesapta tekrar ediyor), sıralama değil. Formülü kopyala, videoyu asla.
+
+| platform | hesap (takipçi) | kanca (birebir) | sapma | format (sayfadaki ad) | kaynak |
+|---|---|---|---|---|---|
+| TikTok | @will.ai.m (13K) | Claude just launched widgets, and people are already making some amazing things | 284x | Yeni çıkan özellik + çok örnek (3 hesap, tipik 38x) | https://www.tiktok.com/@will.ai.m/photo/7719637521503767822 |
+| TikTok | @callmerem_ (27K) | You ordered DoorDash. Now hackers might know where you live. | 219x | Güvenlik korkusunu herkesin uygulamasına bağla (3 hesap, tipik 50x) | https://www.tiktok.com/@callmerem_/video/7715575095409839373 |
+| IG | @travisbuilds.mp4 (8K) | A date is $150. Claude Max is $200 a month. Claude actually texts back. Do the math. | 162x | Fiyat karşılaştırma şakası | https://www.instagram.com/p/Df0DLbKuYd3/ |
+| TikTok | @khayam.mobile.tip (174K) | Want to make your iPhone look more stylish and unique? Here's a simple trick you probably don't know about. | 60x | iPhone kişiselleştirme | https://www.tiktok.com/@khayam.mobile.tip/video/7709512707761868054 |
+| TikTok | @unrealtoreal (43K) | tiny ways to customize your MacBook part 3 | 58x | Seri ("part N") | https://www.tiktok.com/@unrealtoreal/video/7712285254093999390 |
+| TikTok | @cybersecuritygirl (651K) | If you've gotten this alert. Do this immediately | 50x | Güvenlik korkusu (#10) | https://www.tiktok.com/@cybersecuritygirl/video/7716063745419545869 |
+| IG | @custom_adventurist (290K) | If someone steals your iPhone, you can text it a secret code and it'll send a photo of their face. | 49x | Sonuç ilk saniyede (7 hesap, tipik 15x) | https://www.instagram.com/p/DgwgF0jt2kw/ |
+| TikTok | @theaiimpact (57K) | 8 INSANE NEW CHATGPT UPDATES | 43x | Yeni çıkan özellik listesi (#11) | https://www.tiktok.com/@theaiimpact/video/7721640357112417542 |
+| IG | @itricksmark (111K) | Add your Passport to the Apple Wallet 🤯 | 42x | Sonuç ilk saniyede / emir | https://www.instagram.com/p/DgAdDbhMai-/ |
+| TikTok | @quicktutorials_official (23K) | All right, I'm going to show you an easy way to move multiple apps at once | 37x | Sonuç ilk saniyede | https://www.tiktok.com/@quicktutorials_official/video/7707301932842437901 |
+| TikTok | @maverickgpt (637K) | Claude doubled my Wi-Fi speed 🤯 | 34x | Sonuç önce (iddia + kanıt) | https://www.tiktok.com/@maverickgpt/video/7708456356520496414 |
+| TikTok | @nathanhodgson.ai (161K) | Claude Code plugins | 33x | Her madde için özel animasyonlu mockup (4 hesap, tipik 21x) | https://www.tiktok.com/@nathanhodgson.ai/video/7708088448371985686 |
+| IG | @drtechcto (325K) | IF YOU WORK IN IT NOT KNOWING THESE 5 COMMANDS IS A BIG MISTAKE | 27x | Risk altındaki grubu çağır (6 hesap, tipik 10x) | https://www.instagram.com/p/DgSN0ujh1aW/ |
+| IG | @sam_hlab (27K) | Math Notes | 23x | Ekran kaydı, gizli özellik | https://www.instagram.com/p/DgYDgccy5el/ |
+| TikTok | @benkimball.ai (32K) | THE TOP AI MODELS FOR $0 | 8,5x | Liste + mockup | https://www.tiktok.com/@benkimball.ai/video/7712352123047988510 |
+| TikTok | @lilytewolde | I automated my whole life so it could run basically by itself. | – (lightreel, sayı yok) | "Hayatımı değiştirdi" + numaralı envanter | https://www.tiktok.com/@lilytewolde/video/7722238977952009486 |
+
+### Tekrar eden kalıplar (adlandırıldı)
+1. **"Sonuç birinci saniyede"** (tryvolume'da niş birincisi, 7 hesap, tipik 15x): kanca = sonucun kendisi ("çalınan iPhone hırsızın fotoğrafını yolluyor", "Claude Wi-Fi hızımı ikiye katladı"). Bizim 23 Ara 13:00 (4.023) ve 20 Ara 19:00 (1.262) aynı şekil → PLAYBOOK tip 1 Demo'nun kanıtı.
+2. **"Az önce çıktı + N örnek"** (284x / 43x): yeni özellik + insanların onunla yaptığı şeylerin listesi → GÜNDEM videolarının kalıbı ("Claude'un bedava sürümü değişti, işte üç şey").
+3. **"Güvenlik korkusu + herkesin uygulaması + hemen yap"** (3 hesap, tipik 50x; 219x): "X'i kullandın. Şimdi Y olabilir. Hemen şunu yap." "Sen…" ile açmadan Türkçesi: "WhatsApp'ta konum attıysan…" değil → "Kargo uygulamasına adres yazdın: şu ayarı hemen kapat."
+4. **"Risk altındaki grup"** (6 hesap, 10x): "IT'de çalışıp bu 5 komutu bilmemek büyük hata" → bizim tip 2 Kitle seçme ("Öğrenciler: …", "Excel kullananlar: …").
+5. **Her madde için özel ekran/mockup** (4 hesap, 21x): liste videosunda her madde kendi gerçek ekranıyla — bizim STİL v4 tam bu.
+- Yapısal: kazanan kancalar sonucu ya da riski ilk cümlede söylüyor; "you" ile açan büyük örnek yine az (yalnız güvenlik korkusunda "You ordered…").
+
+### Carousel
+tryvolume slideshows: teknoloji nişinde 2+ gönderide tutan carousel formatı YOK (sayfanın kendi notu). Komşu nişte tutanlar: "Tarihe/aya bağlanmış tavsiye" (11 hesap, 9x; "How to Get Your Life Together Before 2027" 9,3x) ve "Kopyala-yapıştır metin ekranda" (8 hesap, 7x). → Yılbaşı haftası carousel'i için: "2027'ye girmeden kur" çerçevesi.
+
+### SENİN VERSİYONUN
+- Sonuç birinci saniyede: "Bu program bilgisayarın her uygulamasının sesini ayrı ayrı kısıyor, bedava." (13:00 program listesinin ilk maddesi olarak)
+- Az önce çıktı: "Claude'un bedava sürümü geçen hafta yeni modele geçti: bir PDF'teki hataları böyle buluyor." (GÜNDEM, 21 Ara resmi duyuru)
+- Güvenlik korkusu: "Telefonunu kaybettin. Şu an bu ayar kapalıysa bulamazsın, iki dakikada aç." (Cihazımı Bul / Bul — Türkiye'de açık, ücretsiz)
+
+### Eksik
+Türk hesaplardan linklenebilir örnek bu tur da çıkmadı. Göktuğ Kaydedilenler'den 5 Türk reels verirse TR tarafı tamamlanır.
