@@ -1,0 +1,20 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,
+"keywords":["PairDrop.","Ninite."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"pdf24.png","items":["pdf24.png","drawio_s.png","ninite.png"]},
+{"at":"Bir: PDF","type":"broll","pose":"point","label":"1 · PDF24 Tools","credit":"tools.pdf24.org","shots":[
+ {"path":"pdf24.png","fit":"window","focus":[0.4,0.4],"zoom":[1.0,1.2],"cursor":[[0.073,0.40,"Birleştirme,",true],[0.357,0.40,"sıkıştırma,",true],[0.784,0.40,"Word'e",true]]}]},
+{"at":"İki: PairDrop.","type":"broll","pose":"point","label":"2 · PairDrop","credit":"schlagmichdoch/pairdrop · GitHub","shots":[
+ {"path":"pd_phone.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.08],"touch":true},
+ {"path":"pairdrop_c.png","at":"bilgisayarda","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.12],"cursor":[[0.5,0.71,"at.",true]]}]},
+{"at":"Üç: draw.io.","type":"broll","pose":"point","label":"3 · draw.io","credit":"drawio.com","shots":[
+ {"path":"drawio_s.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.15]},
+ {"path":"drawio.png","at":"hesap","fit":"window","focus":[0.25,0.6],"zoom":[1.0,1.2],"cursor":[[0.196,0.749,"hesap",true]]}]},
+{"at":"Dört: Diffchecker.","type":"broll","pose":"point","label":"4 · Diffchecker","credit":"diffchecker.com","shots":[
+ {"path":"diff.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]},
+ {"path":"diff_ill.png","at":"değişen","fit":"window","focus":[0.5,0.55],"zoom":[1.0,1.15]}]},
+{"at":"Beş, en iyisi:","type":"broll","pose":"fists","label":"5 · Ninite","credit":"ninite.com","shots":[
+ {"path":"ninite.png","fit":"window","focus":[0.3,0.65],"zoom":[1.0,1.25],"cursor":[[0.0185,0.570,"Programları",true],[0.217,0.609,"işaretle,",true],[0.416,0.742,"tek",true]]},
+ {"path":"ninite.png","at":"hepsini","fit":"window","focus":[0.23,0.25],"zoom":[1.1,1.35]}]},
+{"at":"Kaydet, lazım","type":"end","pose":"wave","items":["pdf24.png","drawio_s.png","ninite.png"],"bg":"pairdrop.png","word":"ÜCRETSİZ","sub":"5 site · üyelik yok","hl_at":"Kaydet,"}
+]}

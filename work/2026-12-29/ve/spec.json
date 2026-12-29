@@ -1,0 +1,12 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.0,"music_db":-22,
+"keywords":["LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"shrug","bg":"liste.png","items":["chat.png","liste.png","mulakat.png"]},
+{"at":"Bir, deneyimini","type":"broll","pose":"point","label":"5 prompt","credit":"temsili","shots":[
+ {"path":"liste_w.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.13,0.36,"deneyimini",true],[0.13,0.462,"ilana",true],[0.13,0.562,"ön",true],[0.13,0.664,"LinkedIn",true],[0.13,0.767,"mülakat",true]]}]},
+{"at":"Her prompt","type":"broll","pose":"thumbs","label":"1 · Deneyimi maddeye çevir","credit":"temsili sohbet","shots":[
+ {"path":"chat.png","fit":"cover","focus":[0.5,0.22],"zoom":[1.0,1.08]}]},
+{"at":"ChatGPT'de de","type":"broll","pose":"point","label":"5 · Mülakat provası","credit":"temsili sohbet","shots":[
+ {"path":"mulakat.png","fit":"cover","focus":[0.5,0.2],"zoom":[1.0,1.08]}]},
+{"at":"Tam halini","type":"end","pose":"wave","items":["chat.png","liste.png","mulakat.png"],"bg":"liste.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

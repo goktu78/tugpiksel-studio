@@ -1,0 +1,12 @@
+Beş bedava site, sıfır üyelik: beşincisi on programı tek seferde kuruyor.
+
+1. PDF24 Tools (tools.pdf24.org): birleştirme, sıkıştırma, Word'e çevirme; onlarca PDF aracı, sınırsız ve ücretsiz.
+2. PairDrop (pairdrop.net): telefonda ve bilgisayarda aynı siteyi aç, dosyayı kablosuz at. Açık kaynak.
+3. draw.io (app.diagrams.net): akış şeması, zihin haritası. Hesap yok, kart yok.
+4. Diffchecker (diffchecker.com): iki metni yapıştır, değişen her satır boyanıyor. Karşılaştırmak için üyelik gerekmiyor.
+5. Ninite (ninite.com): Chrome, VLC, 7-Zip gibi programları işaretle, tek kurulum dosyası hepsini sırayla kuruyor. Windows için, evde kullanım ücretsiz.
+
+Bence en çok işe yarayan beşincisi, yeni bilgisayara geçince yarım saat kazandırıyor. Kaydet, lazım olacak 📌
+
+Görseller: tools.pdf24.org · pairdrop.net + schlagmichdoch/pairdrop (GitHub, GPL) · drawio.com · diffchecker.com · ninite.com
+#bedavasite #pdf #windows #pratikbilgi #teknoloji

@@ -1,0 +1,5 @@
+Claude'un bedava sürümü geçen hafta değişti, üçüncü fark en işe yarayanı.
+Hatalı bir belgeyi Claude'un bedava sürümüne ver, yeni model hataları tek tek işaretliyor.
+Claude'un bedava sürümü artık Sonnet beş nokta altı kullanıyor, üç fark var.
+Anthropic bedava Claude'a yeni modeli sessizce koydu, üç şey değişti.
+Uzun belge kontrol edenler: Claude'un bedava sürümü geçen hafta güçlendi.

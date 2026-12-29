@@ -1,0 +1,18 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,
+"keywords":["Sonnet","doksan","Ücretsiz."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"hero.png","items":["hero.png","ans_c.png","free.png"]},
+{"at":"Yirmi bir","type":"broll","pose":"point","label":"Claude Sonnet 5.6","credit":"anthropic.com","shots":[
+ {"path":"hero.png","fit":"window","focus":[0.75,0.5],"zoom":[1.0,1.2]},
+ {"path":"para.png","at":"ücretsiz","fit":"window","focus":[0.6,0.65],"zoom":[1.0,1.15],"cursor":[[0.70,0.69,"Sonnet",true]]}]},
+{"at":"Bir: daha","type":"broll","pose":"point","label":"1 · Ücretsiz plan","credit":"claude.com/pricing","shots":[
+ {"path":"free.png","fit":"window","focus":[0.2,0.35],"zoom":[1.0,1.3],"cursor":[[0.067,0.17,"para",true]]}]},
+{"at":"İki: cevaplar","type":"broll","pose":"thumbs","label":"2 · Daha net cevap","credit":"anthropic.com","shots":[
+ {"path":"para.png","fit":"window","focus":[0.6,0.6],"zoom":[1.05,1.25],"cursor":[[0.62,0.6,"okunması",true]]}]},
+{"at":"Üç: uzun","type":"broll","pose":"fists","label":"3 · Hata yakalama","credit":"anthropic.com","shots":[
+ {"path":"test.png","fit":"window","focus":[0.45,0.7],"zoom":[1.0,1.3],"cursor":[[0.46,0.84,"doksan",true]]}]},
+{"at":"Belgeni yükle,","type":"broll","pose":"point","label":"claude.ai · temsili","credit":"temsili ekran","shots":[
+ {"path":"ask_c.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.1],"cursor":[[0.12,0.91,"yükle,",true],[0.93,0.92,"yaz.",true]]},
+ {"path":"ans_c.png","at":"hataları","fit":"window","focus":[0.4,0.6],"zoom":[1.0,1.2]}]},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}

@@ -1,0 +1,14 @@
+Claude'un bedava sürümü geçen hafta yükseltildi: üç fark var, sonuncusu herkesin işine yarar.
+
+Anthropic 21 Aralık 2026'da ücretsiz planın varsayılan modelini Claude Sonnet 5.6 yaptı. Türkiye'den claude.ai'da açık, para ödemeden.
+
+1. Daha akıllı model: Anthropic'e göre Sonnet 5.5'ten belirgin şekilde daha iyi.
+2. Cevaplar daha net: ilk test edenler cevapları okumanın daha kolay olduğunu söylüyor.
+3. Uzun belgede hata yakalama: Anthropic'in paylaştığı bir dış testte 540 sayfalık belgelerde saklanan hataların %94'ünü buldu, Sonnet 5.5 %65'te kalmış.
+
+Nasıl denenir: belgeni yükle, "hataları ve çelişen yerleri sayfa numarasıyla listele" yaz. Ücretsiz planda kullanım sınırı var; Opus 5.6 ve 3D Builds ücretli planlarda.
+
+Bu videoyu Sonra'ya kaydet, senin yerine otomatik kategorilesin.
+
+Görseller: anthropic.com duyurusu, claude.com/pricing; sohbet ekranı temsili
+#claude #yapayzeka #ücretsiz #pratikbilgi #teknoloji
