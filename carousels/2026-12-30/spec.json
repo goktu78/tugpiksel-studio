@@ -1,0 +1,32 @@
+{
+ "template": "carousel4",
+ "title": "Kod öğrenmek isteyenler: GitHub'daki 6 bedava ders deposu",
+ "cover": {
+  "shots": ["img/ciu.png", "img/web.png", "img/fpb.png"],
+  "bg": "img/pbl.png",
+  "pose": "fists",
+  "lines": [["KOD ÖĞRENMEK", null], ["İSTEYENLER: GITHUB'DA", null], ["6 BEDAVA DERS DEPOSU,", 1], ["1,5 MİLYON YILDIZ.", 1]]
+ },
+ "items": [
+  {"name": "developer-roadmap", "meta": "YOL HARİTASI · ÜCRETSİZ · WEB · 375K YILDIZ", "repo": "nilbuild/developer-roadmap", "license": "roadmap.sh", "image": "img/roadmap.png",
+   "desc": "Frontend, backend, yapay zekâ, DevOps: hangi meslek için neyi hangi sırayla öğreneceğini kutu kutu gösteren haritalar. roadmap.sh'te kutuya tıkla, kaynaklar açılır.", "url": "https://roadmap.sh"},
+  {"name": "free-programming-books", "meta": "BEDAVA KİTAP VE KURS · TÜRKÇE LİSTESİ VAR · 405K YILDIZ", "repo": "EbookFoundation/free-programming-books", "license": "CC-BY", "image": "img/fpb.png",
+   "desc": "Onlarca dilde ücretsiz programlama kitabı ve kursu. Türkçe listesinde Python, Java, Git, Linux ve yapay zekâ kitapları var.", "url": "https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-tr.md"},
+  {"name": "coding-interview-university", "meta": "ÇALIŞMA PLANI · ÜCRETSİZ · 366K YILDIZ", "repo": "jwasham/coding-interview-university", "license": "CC-BY-SA", "image": "img/ciu.png",
+   "desc": "Büyük bir şirkette yazılım mühendisi olmak için aylar süren, adım adım bilgisayar bilimi planı: veri yapıları, algoritmalar, mülakat hazırlığı.", "url": "https://github.com/jwasham/coding-interview-university"},
+  {"name": "project-based-learning", "meta": "PROJE YAPARAK ÖĞREN · ÜCRETSİZ · 293K YILDIZ", "repo": "practical-tutorials/project-based-learning", "license": "MIT", "image": "img/pbl.png",
+   "desc": "Kendi yorumlayıcını, komut satırını ya da oyununu sıfırdan yazdıran eğitimlerin listesi. C#'tan Rust'a, dillere göre ayrılmış.", "url": "https://github.com/practical-tutorials/project-based-learning"},
+  {"name": "Web-Dev-For-Beginners", "meta": "MICROSOFT · 12 HAFTA · 24 DERS · 97K YILDIZ", "repo": "microsoft/Web-Dev-For-Beginners", "license": "MIT", "image": "img/web.png",
+   "desc": "Microsoft'un HTML, CSS ve JavaScript müfredatı. Her derste quiz ve ödev var; terraryum, tarayıcı eklentisi ve uzay oyunu yaparak öğreniyorsun.", "url": "https://github.com/microsoft/Web-Dev-For-Beginners"},
+  {"name": "ML-For-Beginners", "meta": "MICROSOFT · 12 HAFTA · 26 DERS · ÜCRETSİZ", "repo": "microsoft/ML-For-Beginners", "license": "MIT", "image": "img/mlapp.png",
+   "desc": "Python ile klasik makine öğrenmesi, dünyanın farklı yerlerinden verilerle. Her dersin öncesinde ve sonrasında quiz; bir derste malzemeye göre mutfak öneren web uygulaması yapıyorsun.", "url": "https://github.com/microsoft/ML-For-Beginners"}
+ ],
+ "end": {
+  "shots": ["img/ciu.png", "img/mlapp.png", "img/web.png"],
+  "bg": "img/fpb.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [["Yol haritası, kitap, plan, proje ve", null], ["2 Microsoft kursu", 1], ["hepsi ücretsiz, hepsi GitHub'da.", null]]
+ }
+}

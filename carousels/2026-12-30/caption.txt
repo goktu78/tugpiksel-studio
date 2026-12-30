@@ -1,0 +1,16 @@
+Kod öğrenmek için kursa para verme. Ben olsam şu altı GitHub deposuyla başlardım: toplamda bir buçuk milyondan fazla yıldız almışlar ve hepsi bedava.
+
+1. developer-roadmap: hangi meslek için neyi hangi sırayla öğreneceğini gösteren haritalar (roadmap.sh)
+2. free-programming-books: ücretsiz kitap ve kurs listesi, Türkçe bölümü de var
+3. coding-interview-university: yazılım mühendisliği için aylar süren çalışma planı
+4. project-based-learning: kendi oyununu, kabuğunu, yorumlayıcını yazdıran eğitimler
+5. Web-Dev-For-Beginners: Microsoft'un on iki haftalık web kursu
+6. ML-For-Beginners: Microsoft'un makine öğrenmesi kursu, yirmi altı ders
+
+Yeni yıla bir programlama dili öğrenme hedefiyle giriyorsan, açıkçası ilk haritaya bakmadan başlama. Neyi hangi sırayla çalışacağını görünce iş çok kolaylaşıyor. Sonra istediğin kitabı ve projeyi seçersin.
+
+👇 Yoruma LİSTE yaz, altı deponun linklerini DM'den göndereyim.
+
+Görseller: GitHub sayfalarının ekran görüntüleri (nilbuild/developer-roadmap, EbookFoundation/free-programming-books, jwasham/coding-interview-university, practical-tutorials/project-based-learning, microsoft/Web-Dev-For-Beginners, microsoft/ML-For-Beginners)
+
+#yazılım #kodlama #github #programlama #ücretsizkurs
