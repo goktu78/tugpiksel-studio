@@ -1,0 +1,17 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,
+"keywords":["KDE","Toolbox.","FUTO"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"kde_site.png","items":["kde1.png","itb1.png","futo_hero.png"]},
+{"at":"Bir: KDE","type":"broll","pose":"point","label":"1 · KDE Connect","credit":"kdeconnect.kde.org · KDE","shots":[
+ {"path":"kde_site.png","fit":"window","focus":[0.5,0.45],"zoom":[1.0,1.15]},
+ {"path":"kde1.png","at":"dosyayı","fit":"cover","focus":[0.5,0.25],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.25,0.07,"dosyayı",true],[0.72,0.07,"kopyaladığın",true]]},
+ {"path":"kdefg.png","at":"Bilgisayara da","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.1]}]},
+{"at":"İki: Image","type":"broll","pose":"point","label":"2 · Image Toolbox","credit":"T8RIN/ImageToolbox · GitHub","shots":[
+ {"path":"itb3.png","fit":"cover","focus":[0.5,0.62],"zoom":[1.0,1.1]},
+ {"path":"itb1.png","at":"arka","fit":"cover","focus":[0.5,0.72],"zoom":[1.0,1.1],"touch":true,"cursor":[[0.4,0.79,"siliyor,",true]]},
+ {"path":"itb2.png","at":"yapay","fit":"cover","focus":[0.5,0.72],"zoom":[1.0,1.1]}]},
+{"at":"Üç, en","type":"broll","pose":"fists","label":"3 · FUTO Voice Input","credit":"voiceinput.futo.org · FUTO","shots":[
+ {"path":"futo_hero.png","fit":"window","focus":[0.66,0.5],"zoom":[1.0,1.2]},
+ {"path":"futo_play.png","at":"Konuşuyorsun,","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.1],"touch":true,"cursor":[[0.47,0.73,"Konuşuyorsun,",true]]}]},
+{"at":"Kaydet, lazım","type":"end","pose":"wave","items":["kde1.png","itb1.png","futo_hero.png"],"bg":"kde_site.png","word":"ÜCRETSİZ","sub":"3 uygulama · reklam yok","hl_at":"Kaydet,"}
+]}

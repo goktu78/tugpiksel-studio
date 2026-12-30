@@ -1,0 +1,10 @@
+Üç bedava Android uygulaması, üçünde de reklam yok. Kurduktan sonra telefonu ilk aldığın günkü gibi keşfediyorsun.
+
+1. KDE Connect: telefondaki bildirimler bilgisayara düşüyor, dosyayı ve kopyaladığın yazıyı kablosuz atıyorsun. Bilgisayara da kurman lazım (Windows, Mac, Linux). Play Store'da ücretsiz, açık kaynak.
+2. Image Toolbox: fotoğrafı küçültme, arka plan silme, yapay zekâyla netleştirme, format dönüştürme; hepsi tek uygulamada. Play Store'da ücretsiz, açık kaynak.
+3. FUTO Voice Input: konuşuyorsun, Türkçe yazıya döküyor ve ses kaydın telefondan dışarı çıkmıyor. Ücretsiz kullanılıyor; istersen bir kerelik lisansla destek oluyorsun.
+
+Bence en çok şaşırtan üçüncüsü, dil modelini bir kez indirdikten sonra internet kapalıyken bile yazıyor. Kaydet, lazım olacak 📌
+
+Görseller: kdeconnect.kde.org · KDE/kdeconnect-android (GitHub, GPL) · T8RIN/ImageToolbox (GitHub, Apache-2.0) · voiceinput.futo.org · Google Play
+#android #bedavauygulama #pratikbilgi #teknoloji #açıkkaynak
