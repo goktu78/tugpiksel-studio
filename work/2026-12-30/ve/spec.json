@@ -1,0 +1,16 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,
+"keywords":["LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"shrug","bg":"i_acc.png","items":["i_back.png","i_sound.png","i_bg.png"]},
+{"at":"Bir: Arkaya","type":"broll","pose":"point","label":"1 · Arkaya Dokun","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_back.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.5,0.15,"Dokun.",true]]}]},
+{"at":"İki: Arka","type":"broll","pose":"point","label":"2 · Arka Plan Sesleri","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_bg.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.9,0.15,"Sesleri.",true]]}]},
+{"at":"Üç: Ekranı","type":"broll","pose":"point","label":"3 · Ekranı Seslendir","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_speak.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.5,0.188,"Seslendir.",true]]}]},
+{"at":"Dört: Büyüteç.","type":"broll","pose":"point","label":"4 · Büyüteç","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_acc.png","fit":"cover","focus":[0.5,0.2],"zoom":[1.0,1.08],"touch":true,"cursor":[[0.4,0.217,"Büyüteç.",true]]}]},
+{"at":"Beş: Ses","type":"broll","pose":"fists","label":"5 · Ses Tanıma","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_sound.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.9,0.15,"Tanıma,",true]]}]},
+{"at":"Nerede olduklarını","type":"end","pose":"wave","items":["i_back.png","i_sound.png","i_bg.png"],"bg":"i_acc.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

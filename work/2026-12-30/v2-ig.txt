@@ -1,0 +1,10 @@
+Telefonunu kaybedersen onu bulduran ayar büyük ihtimalle yarım açık. İki dakikada tam açıyorsun.
+
+Android: Ayarlar › Google › Tüm Hizmetler › Cihaz Takip Merkezi › Çevrimdışı cihazlarınızı bulun › "Ağı her yerde kullan". Ekran kilidi (PIN, desen ya da şifre) açık olmalı. Böylece telefon internete bağlı değilken bile yakındaki Android cihazlar yerini şifreli olarak bildiriyor. Kaybolunca android.com/find adresine gir.
+
+iPhone: Ayarlar › adın › Bul › iPhone'umu Bul. "Bul ağı" ve "Son Konumu Gönderme" açık olsun.
+
+Bir kere ayarla, unut. Ücretsiz, ek uygulama gerekmiyor. Kaydet, lazım olacak 📌
+
+Adımlar: Android Yardım (Kaybedilen bir Android cihazı bulmaya hazır olma) ve Apple iPhone Kullanma Kılavuzu. Ekranlar yeniden oluşturuldu.
+#android #iphone #pratikbilgi #telefon #güvenlik

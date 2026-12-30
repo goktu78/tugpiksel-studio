@@ -1,0 +1,5 @@
+Telefonunu al: kaybolursa onu bulduran ayar büyük ihtimalle yarım açık.
+Telefonunu al: kaybolursa bulmanı sağlayan bu ayar kapalı olabilir, iki dakikada aç.
+Android kullananlar: kayıp telefonu internetsiz bile bulduran ayar burada.
+Google, kayıp telefon ayarının en iyi seçeneğini bir alt menüye saklamış.
+İki dakika: telefonun kaybolursa, kapalıyken bile yerini görebilirsin.

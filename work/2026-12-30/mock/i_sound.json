@@ -1,0 +1,1 @@
+{"template": "ios", "title": "Ses Tanıma", "back": "Ses ve Ad Tanıma", "sections": [{"rows": [{"label": "Ses Tanıma", "toggle": true}]}, {"rows": [{"label": "Sesler", "chev": true}]}], "footer": "iPhone belirli sesleri sürekli dinleyip tanıdığı sesler olduğunda size bildirir."}

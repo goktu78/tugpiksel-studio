@@ -1,0 +1,15 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+"keywords":["Cihaz","Takip","Merkezi."],
+"beats":[
+{"at":"^","type":"hook","pose":"shrug","bg":"findhub.png","items":["a_off.png","findhub.png","i_find.png"]},
+{"at":"Android'de Ayarlar,","type":"broll","pose":"point","label":"Android · Ayarlar","credit":"yeniden oluşturma · Android Yardım","shots":[
+ {"path":"a_set.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.25,0.13,"Google,",true]]},
+ {"path":"a_svc.png","at":"Tüm","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.35,0.19,"Merkezi.",true]]},
+ {"path":"a_fh.png","at":"Çevrimdışı","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.3,0.16,"bulun'a",true]]},
+ {"path":"a_off.png","at":"Ağı","fit":"cover","focus":[0.5,0.26],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.4,0.298,"seç.",true]]}]},
+{"at":"Telefon internetsizken","type":"broll","pose":"fists","label":"Cihaz Takip Merkezi ağı","credit":"android.com/find · Google","shots":[
+ {"path":"findhub.png","fit":"window","focus":[0.35,0.4],"zoom":[1.0,1.15]}]},
+{"at":"iPhone'da Ayarlar,","type":"broll","pose":"point","label":"iPhone · Bul","credit":"yeniden oluşturma · Apple Destek","shots":[
+ {"path":"i_find.png","fit":"cover","focus":[0.5,0.15],"zoom":[1.0,1.06],"touch":true,"cursor":[[0.9,0.15,"iPhone'umu",true],[0.9,0.188,"ağı",true],[0.9,0.226,"Gönderme",true]]}]},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}

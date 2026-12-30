@@ -1,0 +1,1 @@
+{"template": "ios", "title": "Arka Plan Sesleri", "back": "Ses ve Görsel", "sections": [{"rows": [{"label": "Arka Plan Sesleri", "toggle": true}]}, {"rows": [{"label": "Ses", "chev": true}, {"label": "Ortam Oynatılırken Kullan", "toggle": false}]}, {"rows": [{"label": "Ekolayzer", "chev": true}, {"label": "Sesi Sayaç ile Durdur", "chev": true}]}]}
