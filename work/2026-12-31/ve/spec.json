@@ -1,0 +1,19 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,
+"keywords":["LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"wheel.png","items":["gartic.png","skribbl.png","tad.png"]},
+{"at":"Gartic Phone.","type":"broll","pose":"point","label":"1 · Gartic Phone","credit":"garticphone.com","shots":[
+ {"path":"gartic.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.1],"cursor":[[0.42,0.74,"Phone.",true]]}]},
+{"at":"Skribbl.","type":"broll","pose":"point","label":"2 · skribbl.io","credit":"skribbl.io","shots":[
+ {"path":"skribbl.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.1]}]},
+{"at":"Codenames.","type":"broll","pose":"thumbs","label":"3 · Codenames Online","credit":"codenames.game","shots":[
+ {"path":"codenames.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.08]}]},
+{"at":"Wheel","type":"broll","pose":"fists","label":"4 · Wheel of Names","credit":"wheelofnames.com","shots":[
+ {"path":"wheel.png","fit":"window","focus":[0.38,0.6],"zoom":[1.0,1.15]}]},
+{"at":"timeanddate","type":"broll","pose":"point","label":"5 · timeanddate geri sayım","credit":"timeanddate.com","shots":[
+ {"path":"tad.png","fit":"window","focus":[0.5,0.5],"zoom":[1.0,1.12]}]},
+{"at":"Hangisi","type":"broll","pose":"shrug","label":"Kaç kişi? Üyelik?","credit":"garticphone.com · skribbl.io","shots":[
+ {"path":"gartic.png","fit":"window","focus":[0.75,0.45],"zoom":[1.1,1.25]},
+ {"path":"skribbl.png","at":"üyelik","fit":"window","focus":[0.5,0.3],"zoom":[1.1,1.25]}]},
+{"at":"hepsinin","type":"end","pose":"wave","items":["gartic.png","codenames.png","wheel.png"],"bg":"tad.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

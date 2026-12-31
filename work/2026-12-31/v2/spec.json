@@ -1,0 +1,164 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "WhatsApp",
+  "Mesaj",
+  "planla"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "og.png",
+   "items": [
+    "wa_chat.png",
+    "wa_sheet.png",
+    "wa_list.png"
+   ]
+  },
+  {
+   "at": "Nasıl mı?",
+   "type": "broll",
+   "pose": "point",
+   "label": "Gönder tuşuna basılı tut",
+   "credit": "yeniden oluşturma · WhatsApp Blog",
+   "shots": [
+    {
+     "path": "wa_chat.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.9
+     ],
+     "zoom": [
+      1.08,
+      1.16
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.92,
+       0.948,
+       "basılı",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Açılan",
+   "type": "broll",
+   "pose": "point",
+   "label": "Mesaj planla",
+   "credit": "yeniden oluşturma · WhatsApp Blog",
+   "shots": [
+    {
+     "path": "wa_sheet2.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.74
+     ],
+     "zoom": [
+      1.0,
+      1.06
+     ],
+     "touch": true,
+     "cursor": [
+      [
+       0.45,
+       0.7,
+       "yarın,",
+       true
+      ],
+      [
+       0.5,
+       0.88,
+       "yapıyorsun.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "On dakikadan",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Resmi ekranlar · WhatsApp",
+   "credit": "blog.whatsapp.com · WhatsApp",
+   "shots": [
+    {
+     "path": "wa_sheet.png",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "path": "wa_list.png",
+     "at": "grupta",
+     "fit": "cover",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Telefon kapalıysa",
+   "type": "broll",
+   "pose": "fists",
+   "label": "WhatsApp Blog · 25 Kasım",
+   "credit": "blog.whatsapp.com · WhatsApp",
+   "shots": [
+    {
+     "path": "wa_blog.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    },
+    {
+     "path": "og.png",
+     "at": "Menü",
+     "fit": "window",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.8,"music_db":-22,
+"keywords":["Rectangle.","Maccy.","AltTab.","Stats.","Ice."],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"alttab.png","items":["maccy_menu.png","stats.png","ice_drag.png"]},
+{"at":"Bir: Rectangle.","type":"broll","pose":"point","label":"1 · Rectangle","credit":"rectangleapp.com · rxhanson/Rectangle","shots":[
+ {"path":"rect_hero.png","fit":"window","focus":[0.5,0.4],"zoom":[1.0,1.12]},
+ {"path":"rect_win.png","at":"kısayolla","fit":"window","focus":[0.6,0.22],"zoom":[1.0,1.15],"cursor":[[0.66,0.2,"yarısına",true]],"keys":[["Control + Option + ←","yarısına"]]}]},
+{"at":"İki: Maccy.","type":"broll","pose":"point","label":"2 · Maccy","credit":"p0deje/Maccy · GitHub","shots":[
+ {"path":"maccy_menu.png","fit":"window","focus":[0.55,0.4],"zoom":[1.0,1.25],"cursor":[[0.5,0.33,"arayıp",true]]},
+ {"path":"maccy.png","at":"saniyesinde","fit":"window","focus":[0.5,0.45],"zoom":[1.0,1.08]}]},
+{"at":"Üç: AltTab.","type":"broll","pose":"thumbs","label":"3 · AltTab","credit":"alt-tab.app · lwouis/alt-tab-macos","shots":[
+ {"path":"alttab.png","fit":"window","focus":[0.72,0.45],"zoom":[1.0,1.35]}]},
+{"at":"Dört: Stats.","type":"broll","pose":"point","label":"4 · Stats","credit":"exelban/stats · GitHub","shots":[
+ {"path":"stats.png","fit":"window","focus":[0.5,0.15],"zoom":[1.05,1.4]}]},
+{"at":"Beş: Ice.","type":"broll","pose":"fists","label":"5 · Ice","credit":"icemenubar.app · jordanbaird/Ice","shots":[
+ {"path":"ice_bar.png","fit":"window","focus":[0.6,0.4],"zoom":[1.0,1.2]},
+ {"path":"ice_drag.png","at":"Simgeleri","fit":"window","focus":[0.55,0.45],"zoom":[1.0,1.12],"cursor":[[0.62,0.6,"gizler,",true]]}]},
+{"at":"Para","type":"end","pose":"wave","items":["maccy_menu.png","stats.png","ice_drag.png"],"bg":"alttab.png","word":"ÜCRETSİZ","hl_at":"Yok,"}
+]}

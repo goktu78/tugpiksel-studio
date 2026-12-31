@@ -1,0 +1,14 @@
+Beş bedava Mac programı var, beşincisi menü çubuğunu tamamen temizliyor.
+
+Beşi de açık kaynak ve temel özellikleri ücretsiz. GitHub sayfasından indirip Uygulamalar'a sürüklüyorsun, o kadar.
+
+1. Rectangle: Control + Option + ← ile pencere ekranın sol yarısına yapışıyor. Sağ yarı, dört köşe, tam ekran, ekranın üçte biri, hepsinin ayrı kısayolu var ve istersen pencereyi kenara sürükleyip bırakman da yetiyor. macOS 14 ve sonrası.
+2. Maccy: kopyaladığın her şeyi saklıyor. Shift + Command + C ile açıp yazarak arıyorsun. GitHub ya da Homebrew sürümü ücretsiz (App Store'daki ücretli).
+3. AltTab: Windows'taki Alt + Tab gibi, aynı uygulamanın pencereleri dahil hepsini önizlemeyle gösteriyor. Temel özellikler ücretsiz, arama gibi ekler Pro'da.
+4. Stats: işlemci, bellek, disk, ağ, pil. Hepsi menü çubuğunda.
+5. Ice: menü çubuğundaki simgeleri gizli bir bölüme alıyorsun, fareyi menü çubuğuna götürünce geri açılıyor. macOS 14 ve sonrası.
+
+Bence en çok işe yarayan Maccy. Bir kez alışınca kopyaladığın şeyi bir daha aramıyorsun, yani resmen ikinci bir hafıza. Kaydet, lazım olacak 📌
+
+Görseller: rectangleapp.com · p0deje/Maccy · alt-tab.app · exelban/stats · icemenubar.app (GitHub)
+#mac #macos #pratikbilgi #bedavaprogram #açıkkaynak
