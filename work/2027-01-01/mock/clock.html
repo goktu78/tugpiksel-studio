@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;height:640px;background:#eef2f7;font-family:'Segoe UI','Inter',sans-serif;color:#1b1b1b;overflow:hidden}
+.win{position:absolute;inset:0;background:#f3f3f3;display:flex;flex-direction:column}
+.title{height:48px;display:flex;align-items:center;padding:0 18px;font-size:15px;color:#333;gap:12px}
+.title .ic{width:18px;height:18px;border-radius:50%;border:2.5px solid #0067c0;position:relative}
+.title .ic:after{content:'';position:absolute;left:6px;top:2px;width:2px;height:6px;background:#0067c0}
+.title .ctl{margin-left:auto;display:flex;gap:46px;font-size:16px;color:#444;padding-right:12px}
+.body{flex:1;display:flex}
+.nav{width:300px;padding:10px 8px}
+.nav .it{height:44px;display:flex;align-items:center;gap:16px;padding:0 16px;border-radius:6px;font-size:16px;margin-bottom:4px;position:relative}
+.nav .it.sel{background:#e5e8ec}
+.nav .it.sel:before{content:'';position:absolute;left:0;top:12px;width:3px;height:20px;border-radius:2px;background:#0067c0}
+.nav .g{width:20px;height:20px;border:2px solid #444;border-radius:5px}
+.main{flex:1;padding:26px 36px;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:22px;align-content:start}
+.card{background:#fbfbfb;border:1px solid #e3e3e3;border-radius:10px;padding:28px}
+.card h2{font-size:22px;font-weight:600;margin-bottom:22px}
+.timer{display:flex;align-items:center;justify-content:center;gap:34px;margin:20px 0 26px}
+.num{font-size:96px;font-weight:600;line-height:1}.unit{font-size:22px;color:#555;margin-top:6px;text-align:center}
+.arr{display:flex;flex-direction:column;gap:14px}.arr div{width:48px;height:40px;border:1px solid #d0d0d0;border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;color:#333}
+.chk{display:flex;align-items:center;gap:12px;justify-content:center;font-size:17px;margin-bottom:26px}.chk span{width:22px;height:22px;border:2px solid #777;border-radius:4px;background:#fff}
+.btn{margin:0 auto;display:flex;align-items:center;gap:12px;justify-content:center;background:#0067c0;color:#fff;font-size:18px;font-weight:600;border-radius:6px;height:52px;width:360px}
+.btn i{width:0;height:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.sp{display:flex;flex-direction:column;align-items:center;gap:18px;padding-top:10px}
+.sp .logo{width:74px;height:74px;border-radius:50%;background:#1ed760;position:relative}
+.sp .logo:before,.sp .logo:after{content:'';position:absolute;left:16px;right:16px;border-top:5px solid #111;border-radius:50%}
+.sp .logo:before{top:24px}.sp .logo:after{top:38px;left:20px;right:20px}
+.sp .b2{border:1px solid #cfcfcf;background:#fff;border-radius:6px;padding:12px 26px;font-size:17px;font-weight:600}
+.task{display:flex;align-items:center;gap:14px;font-size:17px;padding:12px 0;border-bottom:1px solid #eee}.task span{width:20px;height:20px;border:2px solid #888;border-radius:50%}
+</style></head><body><div class="win">
+<div class="title"><div class="ic"></div>Saat<div class="ctl"><span>—</span><span>☐</span><span>✕</span></div></div>
+<div class="body"><div class="nav">
+<div class="it sel"><div class="g"></div>Odaklanma oturumları</div>
+<div class="it"><div class="g" style="border-radius:50%"></div>Zamanlayıcı</div>
+<div class="it"><div class="g" style="border-radius:50% 50% 6px 6px"></div>Alarm</div>
+<div class="it"><div class="g" style="border-radius:50%"></div>Kronometre</div>
+<div class="it"><div class="g" style="border-radius:50%"></div>Dünya saati</div>
+</div><div class="main">
+<div class="card" style="grid-row:span 2"><h2>Odaklanma oturumları</h2>
+<div class="timer"><div><div class="num">30</div><div class="unit">dakika</div></div><div class="arr"><div>▲</div><div>▼</div></div></div>
+<div class="chk"><span></span>Molaları atla</div>
+<div class="btn"><i></i>Odaklanma oturumunu başlat</div></div>
+<div class="card"><h2>Spotify</h2><div class="sp"><div class="b2">Spotify'ı bağla</div></div></div>
+<div class="card"><h2>Görevler</h2><div class="task"><span></span>Sunumu bitir</div><div class="task"><span></span>İngilizce tekrar</div><div class="task"><span></span>Rapor taslağı</div></div>
+</div></div></div></body></html>

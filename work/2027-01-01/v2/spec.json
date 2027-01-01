@@ -1,0 +1,181 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 2.6,
+ "music_db": -22,
+ "keywords": [
+  "Saat",
+  "Odaklanma"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "clock.png",
+   "items": [
+    "tips_hero.png",
+    "clock.png",
+    "sup_steps.png"
+   ]
+  },
+  {
+   "at": "Hem de bedava.",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "Microsoft · Odaklanma Oturumları",
+   "credit": "microsoft.com/tr-tr · Microsoft",
+   "shots": [
+    {
+     "path": "tips_hero.png",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Başlat'a",
+   "type": "broll",
+   "pose": "point",
+   "label": "Başlat › Saat",
+   "credit": "yeniden oluşturma · Microsoft Destek",
+   "shots": [
+    {
+     "path": "start.png",
+     "fit": "window",
+     "focus": [
+      0.4,
+      0.25
+     ],
+     "zoom": [
+      1.1,
+      1.25
+     ],
+     "cursor": [
+      [
+       0.32,
+       0.27,
+       "yaz,",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "clock.png",
+     "at": "soldan",
+     "fit": "window",
+     "focus": [
+      0.33,
+      0.35
+     ],
+     "zoom": [
+      1.35,
+      1.5
+     ],
+     "cursor": [
+      [
+       0.09,
+       0.125,
+       "oturumları'nı",
+       true
+      ],
+      [
+       0.47,
+       0.29,
+       "ayarla,",
+       true
+      ],
+      [
+       0.385,
+       0.49,
+       "işaretle",
+       true
+      ],
+      [
+       0.42,
+       0.59,
+       "bas.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bitti.",
+   "type": "broll",
+   "pose": "fists",
+   "label": "Microsoft Destek · Saat uygulamasından",
+   "credit": "support.microsoft.com/tr-tr",
+   "shots": [
+    {
+     "path": "sup_steps.png",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "path": "tips_how.png",
+     "at": "Süre",
+     "fit": "window",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Spotify'ı",
+   "type": "broll",
+   "pose": "point",
+   "label": "Spotify'ı bağla",
+   "credit": "yeniden oluşturma · Microsoft Destek",
+   "shots": [
+    {
+     "path": "clock.png",
+     "fit": "window",
+     "focus": [
+      0.8,
+      0.3
+     ],
+     "zoom": [
+      1.3,
+      1.45
+     ],
+     "cursor": [
+      [
+       0.81,
+       0.43,
+       "bağlarsan",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bu videoyu",
+   "type": "sonra",
+   "pose": "wave",
+   "category": "İzle"
+  }
+ ]
+}

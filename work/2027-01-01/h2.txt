@@ -1,0 +1,5 @@
+Microsoft, Saat uygulamasına bir odak zamanlayıcısı saklamış, çoğu kişi hiç açmadı.
+Windows'un Saat uygulamasında gizli bir çalışma zamanlayıcısı var, hem de bedava.
+Yirmi beş dakika odak, beş dakika mola: Windows bunu kendisi yapıyor.
+Windows'ta Saat uygulamasını aç, sol menüdeki ilk sekme asıl hazine.
+Ders çalışanlar: Windows'un Saat uygulamasında gizli bir odak zamanlayıcısı var.

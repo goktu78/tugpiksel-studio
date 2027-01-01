@@ -1,0 +1,212 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.8,
+ "music_db": -22,
+ "keywords": [
+  "Czkawka.",
+  "HandBrake.",
+  "ImageGlass."
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "ig_win2.png",
+   "items": [
+    "kr_list.png",
+    "hb_main.png",
+    "ig_win3.png"
+   ]
+  },
+  {
+   "at": "Bir: Czkawka.",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · Czkawka / Krokiet",
+   "credit": "qarmin/czkawka · GitHub",
+   "shots": [
+    {
+     "path": "gh_cz_top.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": [
+      1.3,
+      1.45
+     ],
+     "cursor": [
+      [
+       0.94,
+       0.325,
+       "Czkawka.",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "kr_list.png",
+     "at": "Kopya",
+     "fit": "window",
+     "focus": [
+      0.18,
+      0.45
+     ],
+     "zoom": [
+      1.7,
+      2.0
+     ],
+     "cursor": [
+      [
+       0.06,
+       0.215,
+       "Kopya",
+       true
+      ],
+      [
+       0.06,
+       0.49,
+       "fotoğrafları,",
+       true
+      ],
+      [
+       0.06,
+       0.27,
+       "klasörleri",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "cz_app2.png",
+     "at": "sen",
+     "fit": "window",
+     "focus": [
+      0.2,
+      0.55
+     ],
+     "zoom": [
+      1.5,
+      1.7
+     ],
+     "cursor": [
+      [
+       0.08,
+       0.62,
+       "seçiyorsun.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "İki: HandBrake.",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · HandBrake",
+   "credit": "handbrake.fr · HandBrake/HandBrake",
+   "shots": [
+    {
+     "path": "hb_site.png",
+     "fit": "window",
+     "focus": [
+      0.22,
+      0.3
+     ],
+     "zoom": [
+      1.6,
+      1.75
+     ]
+    },
+    {
+     "path": "hb_main.png",
+     "at": "Koca",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.2
+     ],
+     "cursor": [
+      [
+       0.27,
+       0.085,
+       "küçültüyor.",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Bence",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "2 · HandBrake",
+   "credit": "HandBrake/handbrake-docs · GitHub",
+   "shots": [
+    {
+     "path": "hb_main.png",
+     "fit": "window",
+     "focus": [
+      0.82,
+      0.4
+     ],
+     "zoom": [
+      1.1,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üç: ImageGlass.",
+   "type": "broll",
+   "pose": "point",
+   "label": "3 · ImageGlass",
+   "credit": "imageglass.org · d2phap/ImageGlass",
+   "shots": [
+    {
+     "path": "ig_win2.png",
+     "fit": "window",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "cursor": [
+      [
+       0.24,
+       0.6,
+       "tıkladın",
+       true
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Üçü de",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "kr_list.png",
+    "hb_main.png",
+    "ig_win3.png"
+   ],
+   "bg": "ig_win2.png",
+   "word": "ÜCRETSİZ",
+   "hl_at": "reklam"
+  }
+ ]
+}

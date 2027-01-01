@@ -1,0 +1,183 @@
+{
+ "audio": "voice.mp3",
+ "script": "script.txt",
+ "tail": 1.2,
+ "music_db": -22,
+ "keywords": [
+  "LİSTE"
+ ],
+ "beats": [
+  {
+   "at": "^",
+   "type": "hook",
+   "pose": "fists",
+   "bg": "gutenberg_c.png",
+   "items": [
+    "goodreads_c.png",
+    "storygraph_c.png",
+    "openlibrary_c.png"
+   ]
+  },
+  {
+   "at": "1000Kitap.",
+   "type": "broll",
+   "pose": "point",
+   "label": "1 · 1000Kitap",
+   "credit": "1000kitap.com",
+   "shots": [
+    {
+     "path": "binkitap_c.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Goodreads.",
+   "type": "broll",
+   "pose": "point",
+   "label": "2 · Goodreads",
+   "credit": "goodreads.com",
+   "shots": [
+    {
+     "path": "goodreads_c.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The StoryGraph.",
+   "type": "broll",
+   "pose": "thumbs",
+   "label": "3 · The StoryGraph",
+   "credit": "thestorygraph.com",
+   "shots": [
+    {
+     "path": "storygraph_c.png",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Open Library.",
+   "type": "broll",
+   "pose": "point",
+   "label": "4 · Open Library",
+   "credit": "openlibrary.org",
+   "shots": [
+    {
+     "path": "openlibrary_c.png",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.12
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Ve Project",
+   "type": "broll",
+   "pose": "fists",
+   "label": "5 · Project Gutenberg",
+   "credit": "gutenberg.org",
+   "shots": [
+    {
+     "path": "gutenberg_c.png",
+     "fit": "window",
+     "focus": [
+      0.3,
+      0.15
+     ],
+     "zoom": [
+      1.1,
+      1.3
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hangisi okuma",
+   "type": "broll",
+   "pose": "shrug",
+   "label": "Hedef? Ödünç? Türkçe?",
+   "credit": "openlibrary.org · 1000kitap.com",
+   "shots": [
+    {
+     "path": "openlibrary_c.png",
+     "fit": "window",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "zoom": [
+      1.2,
+      1.35
+     ],
+     "cursor": [
+      [
+       0.5,
+       0.33,
+       "hedefini",
+       true
+      ]
+     ]
+    },
+    {
+     "path": "binkitap_c.png",
+     "at": "Türkçe?",
+     "fit": "window",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Hepsinin",
+   "type": "end",
+   "pose": "wave",
+   "items": [
+    "goodreads_c.png",
+    "storygraph_c.png",
+    "gutenberg_c.png"
+   ],
+   "bg": "openlibrary_c.png",
+   "word": "YORUMA “LİSTE” YAZ",
+   "sub": "Tam listeyi DM'den göndereyim",
+   "hl_at": "LİSTE"
+  }
+ ]
+}
