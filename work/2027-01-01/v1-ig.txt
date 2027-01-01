@@ -1,0 +1,12 @@
+Bilmenin illegal hissettirdiği 3 bedava GitHub programı, bilgisayarını yeni yıla hazırlıyor.
+
+Üçü de açık kaynak ve reklamsız. Windows'ta da Mac'te de Linux'ta da çalışıyorlar, yani hangi bilgisayarın varsa kurabilirsin.
+
+1. Czkawka (yeni arayüzü Krokiet): kopya dosyaları, birbirine benzeyen fotoğrafları, boş klasörleri ve büyük dosyaları tek taramada buluyor. Hangisinin silineceğini sen seçiyorsun. GitHub'da 37 bin yıldız.
+2. HandBrake: telefonda çektiğin koca videoyu kaliteyi neredeyse bozmadan küçültüyor. Hazır ayarlardan birini seç, Start Encode, o kadar.
+3. ImageGlass: 90'dan fazla formatı açan hızlı fotoğraf görüntüleyici. Classic sürümü ücretsiz, siteden indir (Microsoft Store'daki Pro sürümü ücretli).
+
+Bence en çok işe yarayan HandBrake, WhatsApp'a sığmayan videolar için birebir. Kaydet, lazım olacak 📌
+
+Görseller: qarmin/czkawka (GitHub) · handbrake.fr · HandBrake/handbrake-docs · imageglass.org / ImageGlass/releases
+#github #bedavaprogram #açıkkaynak #pratikbilgi #bilgisayar
