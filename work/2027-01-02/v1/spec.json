@@ -1,0 +1,16 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.6,"music_db":-22,"keywords":["TurboScribe.","Consensus,","Suno.","Lovable,","Podcast,"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"suno_price.png","items":["turbo_hero.png","lovable_c.png","adobe_c.png"]},
+{"at":"Bir: TurboScribe.","type":"broll","pose":"point","label":"1 · TurboScribe","label_at":"TurboScribe.","credit":"turboscribe.ai","shots":[
+ {"path":"turbo_hero.png","fit":"window","focus":[0.5,0.45],"zoom":[1.0,1.12]},
+ {"path":"turbo_try.png","at":"yazıya","fit":"window","focus":[0.5,0.5],"zoom":[1.05,1.15],"cursor":[[0.5,0.48,"yazıya",true]]}]},
+{"at":"İki: Consensus,","type":"broll","pose":"point","label":"2 · Consensus","label_at":"Consensus,","credit":"consensus.app","shots":[
+ {"path":"consensus_c.png","fit":"window","focus":[0.5,0.45],"zoom":[1.05,1.25],"cursor":[[0.5,0.42,"yazıyorsun",true]]}]},
+{"at":"Üç: Suno.","type":"broll","pose":"thumbs","label":"3 · Suno","label_at":"Suno.","credit":"suno.com/pricing","shots":[
+ {"path":"suno_price.png","fit":"window","focus":[0.15,0.35],"zoom":[1.25,1.5]}]},
+{"at":"Dört: Lovable,","type":"broll","pose":"point","label":"4 · Lovable","label_at":"Lovable,","credit":"lovable.dev","shots":[
+ {"path":"lovable_c.png","fit":"window","focus":[0.5,0.5],"zoom":[1.05,1.2],"cursor":[[0.45,0.55,"anlattığın",true]]}]},
+{"at":"Beş, bence","type":"broll","pose":"fists","label":"5 · Adobe Podcast","label_at":"Podcast,","credit":"podcast.adobe.com","shots":[
+ {"path":"adobe_c.png","fit":"window","focus":[0.3,0.55],"zoom":[1.05,1.25],"cursor":[[0.19,0.76,"cızırtılı",true]]}]},
+{"at":"Kaydet,","type":"end","pose":"wave","items":["turbo_hero.png","suno_price.png","adobe_c.png"],"bg":"lovable_c.png","word":"BEŞİ DE BEDAVA","hl_at":"bedava."}
+]}

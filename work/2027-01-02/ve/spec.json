@@ -1,0 +1,12 @@
+{"audio":"voice.mp3","script":"script.txt","tail":1.2,"music_db":-22,"keywords":["LİSTE"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"g_undo.png","items":["gm_undo_c.png","g_send.png","gm_mute_c.png"]},
+{"at":"Gizli mod.","type":"broll","pose":"point","label":"1 · Gizli mod","credit":"support.google.com/mail · Gmail Yardım","shots":[{"path":"gm_conf_c.png","fit":"window","focus":[0.3,0.25],"zoom":[1.1,1.25]}]},
+{"at":"Gönderme zamanı","type":"broll","pose":"point","label":"2 · Gönderme zamanı planla","credit":"yeniden oluşturma · Gmail Yardım","shots":[{"path":"g_send.png","fit":"window","focus":[0.6,0.75],"zoom":[1.3,1.5],"cursor":[[0.58,0.95,"zamanı",true],[0.64,0.866,"planla.",true]]}]},
+{"at":"Yoksay.","type":"broll","pose":"thumbs","label":"3 · Yoksay","credit":"support.google.com/mail · Gmail Yardım","shots":[{"path":"gm_mute_c.png","fit":"window","focus":[0.3,0.25],"zoom":[1.1,1.25]}]},
+{"at":"Filtre oluştur.","type":"broll","pose":"point","label":"4 · Filtre oluştur","credit":"support.google.com/mail · Gmail Yardım","shots":[{"path":"gm_filter_c.png","fit":"window","focus":[0.35,0.3],"zoom":[1.1,1.25]}]},
+{"at":"Ve sonuncusu,","type":"broll","pose":"fists","label":"5 · Göndermeyi Geri Al","credit":"yeniden oluşturma · Gmail Yardım","shots":[
+ {"path":"g_undo.png","fit":"window","focus":[0.55,0.4],"zoom":[1.3,1.5],"cursor":[[0.618,0.437,"otuz",true]]},
+ {"path":"g_toast.png","at":"yanlış","fit":"window","focus":[0.25,0.85],"zoom":[1.4,1.6],"cursor":[[0.19,0.93,"çekiyorsun.",true]]}]},
+{"at":"Adım adım","type":"end","pose":"wave","items":["g_send.png","gm_undo_c.png","g_toast.png"],"bg":"g_undo.png","word":"YORUMA “LİSTE” YAZ","sub":"Tam listeyi DM'den göndereyim","hl_at":"LİSTE"}
+]}

@@ -1,0 +1,17 @@
+{"audio":"voice.mp3","script":"script.txt","tail":2.6,"music_db":-22,"keywords":["Chrome","Grubu"],
+"beats":[
+{"at":"^","type":"hook","pose":"fists","bg":"c3.png","items":["tips_menu.png","c3.png","c4.png"]},
+{"at":"Bir sekmeye","type":"broll","pose":"point","label":"Sağ tık › Sekmeyi yeni gruba ekle","credit":"google.com.tr/chrome/tips · Google","shots":[
+ {"path":"tips_menu.png","fit":"window","focus":[0.3,0.3],"zoom":[1.15,1.35],"cursor":[[0.15,0.06,"tıkla.",true],[0.25,0.165,"ekle,",true]]}]},
+{"at":"Adını","type":"broll","pose":"point","label":"Ad + renk","credit":"yeniden oluşturma · Chrome Yardım","shots":[
+ {"path":"c2.png","fit":"window","focus":[0.2,0.15],"zoom":[1.4,1.6],"cursor":[[0.16,0.137,"yaz,",true],[0.078,0.214,"seç,",true]]},
+ {"path":"c3.png","at":"sonra","fit":"window","focus":[0.5,0.1],"zoom":[1.3,1.45],"cursor":[[0.58,0.045,"tutup",true],[0.41,0.045,"sürükle.",true]]}]},
+{"at":"Adına tıkla.","type":"broll","pose":"thumbs","label":"Grubu daralt","credit":"yeniden oluşturma · Chrome Yardım","shots":[
+ {"path":"c3.png","fit":"window","focus":[0.2,0.1],"zoom":[1.4,1.55],"cursor":[[0.03,0.045,"tıkla.",true]]},
+ {"path":"c4.png","at":"Hepsi","fit":"window","focus":[0.2,0.1],"zoom":[1.4,1.5]}]},
+{"at":"Sağ tıklayıp","type":"broll","pose":"point","label":"Grubu kapat","credit":"yeniden oluşturma · Chrome Yardım","shots":[
+ {"path":"c5.png","fit":"window","focus":[0.2,0.2],"zoom":[1.4,1.6],"cursor":[[0.03,0.045,"tıklayıp",true],[0.09,0.295,"kapat",true]]},
+ {"path":"c6.png","at":"yer","fit":"window","focus":[0.2,0.15],"zoom":[1.4,1.55],"cursor":[[0.09,0.19,"açıyorsun.",true]]}]},
+{"at":"Bedava.","type":"end","pose":"thumbs","items":["tips_menu.png","c3.png","c6.png"],"bg":"c4.png","word":"BEDAVA","hl_at":"Bedava."},
+{"at":"Bu videoyu","type":"sonra","pose":"wave","category":"İzle"}
+]}
