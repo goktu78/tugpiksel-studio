@@ -1,0 +1,10 @@
+Chrome'da kırk sekme açıksa bunu bir dene: iki tıkla hepsi renkli gruplara iniyor.
+
+Bir sekmeye sağ tıkla, Sekmeyi yeni gruba ekle. Grubun adını yaz, rengini seç, diğer sekmeleri gruba sürükle. Grubun adına tıklayınca hepsi tek etikete iniyor, sekme çubuğu nefes alıyor.
+
+En sevdiğim kısmı şu: gruba sağ tıklayıp Grubu kapat dersen silinmiyor, yer işareti çubuğunda ya da ⋮ › Sekme grupları menüsünde saklanıyor. Ertesi gün tek tıkla geri açıyorsun. Bilgisayardaki her Chrome'da bedava.
+
+Bu videoyu da Sonra'ya kaydet, senin yerine otomatik kategorilesin.
+
+Görseller: google.com.tr/chrome/tips (Google) + Chrome sekme ekranlarının yeniden oluşturması
+#chrome #googlechrome #bilgisayar #pratikbilgi #verimlilik
