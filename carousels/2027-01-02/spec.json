@@ -1,0 +1,136 @@
+{
+ "template": "carousel4",
+ "title": "Bilmenin illegal hissettirdiği 6 Windows ayarı, hiçbiri program istemiyor",
+ "cover": {
+  "shots": [
+   "img/voice.png",
+   "img/dinamik.png",
+   "img/night.png"
+  ],
+  "bg": "img/startup.png",
+  "pose": "fists",
+  "lines": [
+   [
+    "BİLMENİN İLLEGAL",
+    null
+   ],
+   [
+    "HİSSETTİRDİĞİ",
+    null
+   ],
+   [
+    "6 WINDOWS AYARI,",
+    1
+   ],
+   [
+    "HİÇBİRİ PROGRAM İSTEMİYOR.",
+    1
+   ]
+  ]
+ },
+ "items": [
+  {
+   "name": "DİNAMİK KİLİT",
+   "meta": "HESAPLAR › OTURUM AÇMA · BLUETOOTH · ÜCRETSİZ",
+   "repo": "Hesaplar › Oturum açma seçenekleri",
+   "license": "Win 10/11",
+   "image": "img/dinamik.png",
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "desc": "Telefonunu Bluetooth ile bilgisayara eşle, Dinamik kilit'i aç. Telefonla masadan uzaklaştığında Windows bir dakika içinde kendini kilitliyor.",
+   "url": "https://support.microsoft.com/tr-tr/accounts-billing/security/sign-in-options-in-windows"
+  },
+  {
+   "name": "SESLE YAZMA",
+   "meta": "WINDOWS + H · TÜRKÇE DESTEKLİ · ÜCRETSİZ",
+   "repo": "Windows + H",
+   "license": "Win 10/11",
+   "image": "img/voice.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "desc": "Bir yazı kutusuna tıkla, Windows + H'ye bas ve konuş. Söylediğin Türkçe cümle yazıya dönüyor. İnternet bağlantısı gerekiyor.",
+   "url": "https://support.microsoft.com/tr-tr/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc"
+  },
+  {
+   "name": "YAKIN PAYLAŞIM",
+   "meta": "SİSTEM › YAKIN PAYLAŞIM · USB BELLEK YOK · ÜCRETSİZ",
+   "repo": "Ayarlar › Sistem › Yakın paylaşım",
+   "license": "Win 11",
+   "image": "img/nearby.png",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "desc": "İki bilgisayar arasında kablosuz dosya at: Bluetooth ya da aynı Wi-Fi ağı üzerinden. İki bilgisayarda da açman yeterli.",
+   "url": "https://support.microsoft.com/tr-tr/windows/experience/connectivity-networking/share-things-with-nearby-devices-in-windows"
+  },
+  {
+   "name": "GECE IŞIĞINI ZAMANLA",
+   "meta": "SİSTEM › EKRAN › GECE IŞIĞI · ÜCRETSİZ",
+   "repo": "Ayarlar › Sistem › Ekran › Gece ışığı",
+   "license": "Win 10/11",
+   "image": "img/night.png",
+   "focus": [
+    0.6,
+    0.25
+   ],
+   "desc": "Gece ışığını zamanla'yı aç, Gün batımından gün doğumuna'yı seç. Akşam ekran kendiliğinden sıcak renge geçiyor, sabah normale dönüyor.",
+   "url": "https://support.microsoft.com/tr-tr/windows/hardware/display-graphics/change-display-brightness-and-color-in-windows"
+  },
+  {
+   "name": "CİHAZIMI BUL",
+   "meta": "GİZLİLİK VE GÜVENLİK › CİHAZIMI BUL · MICROSOFT HESABI",
+   "repo": "Gizlilik ve güvenlik › Cihazımı bul",
+   "license": "Win 10/11",
+   "image": "img/find.png",
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "desc": "Dizüstün kaybolursa account.microsoft.com/devices adresinden haritada gör ve uzaktan kilitle. Bunun için ayarın önceden açık olması gerekiyor.",
+   "url": "https://support.microsoft.com/tr-tr/accounts-billing/manage/find-and-lock-a-lost-windows-pc"
+  },
+  {
+   "name": "BAŞLANGIÇ UYGULAMALARI",
+   "meta": "UYGULAMALAR › BAŞLANGIÇ · DAHA HIZLI AÇILIŞ",
+   "repo": "Ayarlar › Uygulamalar › Başlangıç",
+   "license": "Win 10/11",
+   "image": "img/startup.png",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "desc": "Bilgisayar açılırken kendiliğinden çalışan programları tek düğmeyle kapat. Program silinmiyor, sadece sen açınca çalışıyor.",
+   "url": "https://support.microsoft.com/tr-tr/windows/experience/startup-boot/configure-startup-applications-in-windows"
+  }
+ ],
+ "end": {
+  "shots": [
+   "img/find.png",
+   "img/voice.png",
+   "img/nearby.png"
+  ],
+  "bg": "img/night.png",
+  "question": "BU LİSTENİN LİNKLERİNİ Mİ İSTİYORSUN?",
+  "keyword": "LİSTE",
+  "after": "HEPSİNİ DM'DEN GÖNDEREYİM.",
+  "summary": [
+   [
+    "Kilit, sesle yazma, paylaşım, gece ışığı,",
+    null
+   ],
+   [
+    "kayıp cihaz ve hızlı açılış",
+    1
+   ],
+   [
+    "hepsi Ayarlar'da, hepsi bedava.",
+    null
+   ]
+  ]
+ }
+}

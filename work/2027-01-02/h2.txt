@@ -1,0 +1,5 @@
+Chrome kullananlar: yüz sekmeyi tek tıkla toparlayan gizli düğme burada.
+Google, Chrome'un sekmesine sağ tıklayınca çıkan bir düzen saklamış.
+İki tık: Chrome'daki kırk sekmem renkli iki gruba indi.
+Kırk sekmeyi kapatma, Chrome onları grup yapıp saklıyor.
+Şimdi Chrome'da bir sekmeye sağ tıkla, şu satırı seç.

@@ -1,0 +1,16 @@
+Windows'ta program kurmadan açabileceğin altı ayar var ve çoğu yıllardır Ayarlar'ın içinde bekliyor.
+
+1. Dinamik kilit. Telefonunla masadan kalktığında bilgisayar bir dakika içinde kendini kilitliyor, ofiste ya da kütüphanede çok işime yarıyor.
+2. Sesle yazma. Windows + H.
+3. Yakın paylaşım, iki bilgisayar arasında kablosuz dosya.
+4. Gece ışığını zamanla.
+5. Cihazımı bul. Kaybolan dizüstünü haritada görüp uzaktan kilitliyorsun.
+6. Başlangıç uygulamaları: açılışı yavaşlatanları kapat.
+
+Ben olsam ilk Cihazımı bul'a bakardım. Bilgisayar kaybolduktan sonra açamıyorsun, yani şimdi açık mı diye kontrol et.
+
+👇 Yoruma LİSTE yaz, altı ayarın adım adım yollarını DM'den göndereyim.
+
+Görseller: Microsoft Destek (Oturum açma seçenekleri ekran görüntüsü) + Windows Ayarlar ekranlarının yeniden oluşturması
+
+#windows11 #windows #bilgisayar #pratikbilgi #teknoloji
